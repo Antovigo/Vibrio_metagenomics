@@ -1,0 +1,1263 @@
+﻿v_string	context	strand	effect	codon_ref	codon_alt	cat	target_type	aa_ref	aa_pos	aa_alt	product
+NZ_CP009977_18082_T_G_0.0	rpoB	>	I435S	ATC	AGC	missense	protein_coding	I	435	S	DNA-directed RNA polymerase subunit beta
+NZ_CP009977_18373_C_T_0.0	rpoB	>	A532V	GCA	GTA	missense	protein_coding	A	532	V	DNA-directed RNA polymerase subunit beta
+NZ_CP009977_21180_A_C_0.0	rpoC	>	K96Q	AAA	CAA	missense	protein_coding	K	96	Q	DNA-directed RNA polymerase subunit beta'
+NZ_CP009977_29301_T_G_0.0	PN96_RS00150	<	R150S	AGA	AGC	missense	protein_coding	R	150	S	D-2-hydroxyacid dehydrogenase
+NZ_CP009977_32172_T_G_0.0	PN96_RS00170	>	M1R	ATG	AGG	missense	protein_coding	M	1	R	DUF1481 domain-containing protein
+NZ_CP009977_35604_T_C_0.0	purH	<	I146V	ATC	GTC	missense	protein_coding	I	146	V	bifunctional phosphoribosylaminoimidazolecarboxamide formyltransferase/IMP cyclohydrolase
+NZ_CP009977_40739_C_A_0.0	PN96_RS00205/PN96_RS00210	>/>				intergenic	intergenic				16S ribosomal RNA/23S ribosomal RNA
+NZ_CP009977_49636___0.0	PN96_RS00245/PN96_RS23650	>/>	reversion			reversion	intergenic				tRNA-Asp/frameshifted
+NZ_CP009977_49636_CCTAGTCGAAAG__-12.0	PN96_RS00245/PN96_RS23650	>/>				intergenic	intergenic				tRNA-Asp/frameshifted
+NZ_CP009977_67922_G_A_0.0	csrD	>	E273K	GAA	AAA	missense	protein_coding	E	273	K	RNase E specificity factor CsrD
+NZ_CP009977_69004__TCGCTATT_8.0	csrD	>	G633::8	GGT	GGT	frameshift	protein_coding	G	633	::8	RNase E specificity factor CsrD
+NZ_CP009977_69012__TCGCTATT_8.0	csrD	>	F636::8	TTC	TTC	frameshift	protein_coding	F	636	::8	RNase E specificity factor CsrD
+NZ_CP009977_70384_C_T_0.0	PN96_RS00315	>	R420*	CGA	TGA	nonsense	protein_coding	R	420	*	hypothetical protein
+NZ_CP009977_78909_TGCTT...GTGCA (601 bp)__-601.0	PN96_RS00355/PN96_RS00360	>/>	δPN96_RS00360, δPN96_RS00365, δPN96_RS15535			large_deletion	intergenic				hypothetical protein/type II secretion system protein
+NZ_CP009977_78921_G_A_0.0	PN96_RS00355/PN96_RS00360	>/>				intergenic	intergenic				hypothetical protein/type II secretion system protein
+NZ_CP009977_79768_C_T_0.0	PN96_RS00365/PN96_RS00370	>/>				intergenic	intergenic				type II secretion system protein/Tfp pilus assembly protein FimT/FimU
+NZ_CP009977_80150__A_1.0	PN96_RS00370	>	T105::1	ACT	AAC	frameshift	protein_coding	T	105	::1	Tfp pilus assembly protein FimT/FimU
+NZ_CP009977_82345___0.0	PN96_RS00390	>	reversion	GAC	GAC	reversion	protein_coding	D	94	D	DUF6701 domain-containing protein
+NZ_CP009977_82345__CGATGT_6.0	PN96_RS00390	>	D94::6	GAC	GAC	aa_indel	protein_coding	D	94	::6	DUF6701 domain-containing protein
+NZ_CP009977_82351__CGATGT_6.0	PN96_RS00390	>	V96::6	GTC	GTC	aa_indel	protein_coding	V	96	::6	DUF6701 domain-containing protein
+NZ_CP009977_82821_T_C_0.0	PN96_RS00390	>	L253P	CTG	CCG	missense	protein_coding	L	253	P	DUF6701 domain-containing protein
+NZ_CP009977_82902_G_T_0.0	PN96_RS00390	>	G280V	GGC	GTC	missense	protein_coding	G	280	V	DUF6701 domain-containing protein
+NZ_CP009977_88208_T_C_0.0	mreD	>	V70A	GTC	GCC	missense	protein_coding	V	70	A	rod shape-determining protein MreD
+NZ_CP009977_105639_T_G_0.0	yjgA	<	E47A	GAA	GCA	missense	protein_coding	E	47	A	ribosome biogenesis factor YjgA
+NZ_CP009977_108634_G_A_0.0	mgtE	<	H11H	CAC	CAT	synonymous	protein_coding	H	11	H	magnesium transporter
+NZ_CP009977_109839_CCAGT...CTTTT (30 bp)__-30.0	rapZ	<	E72Δ30	GAA	AAA	aa_indel	protein_coding	E	72	Δ30	RNase adapter RapZ
+NZ_CP009977_110442_G_A_0.0	ptsN	<	L25F	CTT	TTT	missense	protein_coding	L	25	F	PTS IIA-like nitrogen regulatory protein PtsN
+NZ_CP009977_112213_T_G_0.0	PN96_RS00495	<	T30P	ACC	CCC	missense	protein_coding	T	30	P	RNA polymerase factor sigma-54
+NZ_CP009977_112436_T_A_0.0	lptB	<	H214L	CAC	CTC	missense	protein_coding	H	214	L	LPS export ABC transporter ATP-binding protein
+NZ_CP009977_112919_A_G_0.0	lptB	<	V53A	GTG	GCG	missense	protein_coding	V	53	A	LPS export ABC transporter ATP-binding protein
+NZ_CP009977_115984_C_T_0.0	PN96_RS00520	<	D63N	GAT	AAT	missense	protein_coding	D	63	N	calcium/sodium antiporter
+NZ_CP009977_116879_G_A_0.0	mlaF	>	K84K	AAG	AAA	synonymous	protein_coding	K	84	K	phospholipid ABC transporter ATP-binding protein MlaF
+NZ_CP009977_119102_A_G_0.0	PN96_RS00540	>	T133A	ACG	GCG	missense	protein_coding	T	133	A	phospholipid-binding protein MlaC
+NZ_CP009977_120878_T_C_0.0	murA	>	M316T	ATG	ACG	missense	protein_coding	M	316	T	UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+NZ_CP009977_126092_A_C_0.0	arcA	<	D205E	GAT	GAG	missense	protein_coding	D	205	E	arginine deiminase
+NZ_CP009977_127766_C_T_0.0	rraB/PN96_RS00600	>/>				intergenic	intergenic				ribonuclease E inhibitor RraB/hypothetical protein
+NZ_CP009977_127772_G_A_0.0	rraB/PN96_RS00600	>/>				intergenic	intergenic				ribonuclease E inhibitor RraB/hypothetical protein
+NZ_CP009977_127772_G_T_0.0	rraB/PN96_RS00600	>/>				intergenic	intergenic				ribonuclease E inhibitor RraB/hypothetical protein
+NZ_CP009977_128485_C_A_0.0	PN96_RS00600	>	Q220K	CAG	AAG	missense	protein_coding	Q	220	K	hypothetical protein
+NZ_CP009977_129056_C_T_0.0	PN96_RS00605	<				noncoding	pseudogene				incomplete%3B partial in the middle of a contig%3B missing N-terminus
+NZ_CP009977_131467_A_C_0.0	PN96_RS00615	<	V397V	GTT	GTG	synonymous	protein_coding	V	397	V	valine--tRNA ligase
+NZ_CP009977_136628_A_G_0.0	lptG	>	G149G	GGA	GGG	synonymous	protein_coding	G	149	G	LPS export ABC transporter permease LptG
+NZ_CP009977_140480_G_A_0.0	PN96_RS00655/PN96_RS00660	>/>				intergenic	intergenic				tRNA-Leu/bile acid:sodium symporter family protein
+NZ_CP009977_142383_TTTCA...GTTTG (43 bp)__-43.0	PN96_RS00665	<	K149Δ43	AAA	GCC	frameshift	protein_coding	K	149	Δ43	SDR family oxidoreductase
+NZ_CP009977_151720_A_G_0.0	PN96_RS00720/PN96_RS00725	</<				intergenic	intergenic				tRNA-Asn/tRNA-Thr
+NZ_CP009977_151963__G_1.0	PN96_RS00735	<				noncoding	tRNA				tRNA-Thr
+NZ_CP009977_154966_T_C_0.0	PN96_RS00775/PN96_RS00780	</<				intergenic	intergenic				tRNA-Thr/tRNA-Phe
+NZ_CP009977_156285_C_A_0.0	mltC	<	G16C	GGC	TGC	missense	protein_coding	G	16	C	membrane-bound lytic murein transglycosylase MltC
+NZ_CP009977_159413_ACCCG...TGGAT (42 bp)__-42.0	PN96_RS00805	>	T230Δ42	ACC	GTC	aa_indel	protein_coding	T	230	Δ42	TRM11 family methyltransferase
+NZ_CP009977_163136_T_G_0.0	PN96_RS00825	<	K23Q	AAA	CAA	missense	protein_coding	K	23	Q	DUF4426 domain-containing protein
+NZ_CP009977_175152_C_A_0.0	metK	<	L5L	CTG	CTT	synonymous	protein_coding	L	5	L	methionine adenosyltransferase
+NZ_CP009977_175244_G_A_0.0	metK/tkt_1	</>				intergenic	intergenic				methionine adenosyltransferase/transketolase
+NZ_CP009977_183642_T_G_0.0	PN96_RS00940	>	L84R	CTA	CGA	missense	protein_coding	L	84	R	LysR family transcriptional regulator ArgP
+NZ_CP009977_184389_T_G_0.0	PN96_RS00940/PN96_RS00945	>/>				intergenic	intergenic				LysR family transcriptional regulator ArgP/oxidative stress defense protein
+NZ_CP009977_191402_T_G_0.0	PN96_RS00985	>	H236Q	CAT	CAG	missense	protein_coding	H	236	Q	FAD-dependent 2-octaprenylphenol hydroxylase
+NZ_CP009977_196612_G_A_0.0	nadB	<	P40S	CCA	TCA	missense	protein_coding	P	40	S	L-aspartate oxidase
+NZ_CP009977_197601__GATGCTGAA_9.0	rpoE	>	D100::9	GAT	GAT	aa_indel	protein_coding	D	100	::9	RNA polymerase sigma factor RpoE
+NZ_CP009977_197610__GATGCTGAA_9.0	rpoE	>	D103::9	GAT	GAT	aa_indel	protein_coding	D	103	::9	RNA polymerase sigma factor RpoE
+NZ_CP009977_197683_A_C_0.0	rpoE	>	E127A	GAA	GCA	missense	protein_coding	E	127	A	RNA polymerase sigma factor RpoE
+NZ_CP009977_197799_T_G_0.0	rpoE	>	C166G	TGC	GGC	missense	protein_coding	C	166	G	RNA polymerase sigma factor RpoE
+NZ_CP009977_209451_T_G_0.0	barA	<	D36A	GAT	GCT	missense	protein_coding	D	36	A	two-component sensor histidine kinase BarA
+NZ_CP009977_211298_G_A_0.0	relA	>	V37M	GTG	ATG	missense	protein_coding	V	37	M	GTP diphosphokinase
+NZ_CP009977_212255_T_C_0.0	relA	>	Y356H	TAC	CAC	missense	protein_coding	Y	356	H	GTP diphosphokinase
+NZ_CP009977_212526_C_T_0.0	relA	>	P446L	CCA	CTA	missense	protein_coding	P	446	L	GTP diphosphokinase
+NZ_CP009977_213288_A_C_0.0	relA	>	Y700S	TAC	TCC	missense	protein_coding	Y	700	S	GTP diphosphokinase
+NZ_CP009977_213317_G_T_0.0	relA	>	D710Y	GAT	TAT	missense	protein_coding	D	710	Y	GTP diphosphokinase
+NZ_CP009977_221682_A_C_0.0	PN96_RS01135	>	Q56H	CAA	CAC	missense	protein_coding	Q	56	H	protein-L-isoaspartate(D-aspartate) O-methyltransferase
+NZ_CP009977_221764_A_G_0.0	PN96_RS01135	>	T84A	ACT	GCT	missense	protein_coding	T	84	A	protein-L-isoaspartate(D-aspartate) O-methyltransferase
+NZ_CP009977_224627_C_T_0.0	mutS	<	G719S	GGC	AGC	missense	protein_coding	G	719	S	DNA mismatch repair protein MutS
+NZ_CP009977_230282_A_C_0.0	alaS	>	K322Q	AAG	CAG	missense	protein_coding	K	322	Q	alanine--tRNA ligase
+NZ_CP009977_231847_G_T_0.0	alaS	>	A843A	GCG	GCT	synonymous	protein_coding	A	843	A	alanine--tRNA ligase
+NZ_CP009977_233672_C_T_0.0	csrA/PN96_RS01185	>/>				intergenic	intergenic				carbon storage regulator CsrA/tRNA-Ser
+NZ_CP009977_234266_C__-1.0	PN96_RS01200	>				noncoding	tRNA				tRNA-Arg
+NZ_CP009977_234268_T__-1.0	PN96_RS01200	>				noncoding	tRNA				tRNA-Arg
+NZ_CP009977_234269_G__-1.0	PN96_RS01200	>				noncoding	tRNA				tRNA-Arg
+NZ_CP009977_235057_A_G_0.0	PN96_RS01225/PN96_RS01230	>/>				intergenic	intergenic				tRNA-Arg/tRNA-Arg
+NZ_CP009977_235069_C_T_0.0	PN96_RS01225/PN96_RS01230	>/>				intergenic	intergenic				tRNA-Arg/tRNA-Arg
+NZ_CP009977_235080_G_A_0.0	PN96_RS01225/PN96_RS01230	>/>				intergenic	intergenic				tRNA-Arg/tRNA-Arg
+NZ_CP009977_238710_A_T_0.0	PN96_RS01245	>	A300A	GCA	GCT	synonymous	protein_coding	A	300	A	sodium ion-translocating decarboxylase subunit beta
+NZ_CP009977_243339_G_A_0.0	PN96_RS01260/gshA	>/>				intergenic	intergenic				pitrilysin family protein/glutamate--cysteine ligase
+NZ_CP009977_251261_G_A_0.0	trmD	>	M12I	ATG	ATA	missense	protein_coding	M	12	I	tRNA (guanosine(37)-N1)-methyltransferase TrmD
+NZ_CP009977_252659___0.0	rplS/yacG	>/<	reversion			reversion	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252659__AGAACCT_7.0	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252659_AGAACCT__-9.30448313567163	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252659_AGAACCT__-7.0	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252659_AGAACCTAGAACCT__-14.0	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252659_AGAACCTAGAACCT__-13.4848988064349	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252659_AGAACCTAGAACCT__-13.249058524173	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252659_AGAACCTAGAACCT__-13.1515527950311	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252659_AGAACCTAGAACCT__-10.9527856468366	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252659_AGAACCTAGAACCT__-10.7907515314508	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252659_AGAACCTAGAACCT__-10.6837888109887	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252659_AGAACCTAGAACCT__-10.5895595097687	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252659_AGAACCTAGAACCT__-10.5	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252666__AGAACCT_7.0	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252673__AGAACCTAGAACCT_14.0	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252680__AGAAC...AACCT (21 bp)_21.0	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252687__AGAAC...AACCT (28 bp)_28.0	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_252694__AGAAC...AACCT (35 bp)_35.0	rplS/yacG	>/<				intergenic	intergenic				50S ribosomal protein L19/DNA gyrase inhibitor YacG
+NZ_CP009977_259150_C_T_0.0	nadC	<	M232I	ATG	ATA	missense	protein_coding	M	232	I	carboxylating nicotinate-nucleotide diphosphorylase
+NZ_CP009977_270312_C_T_0.0	can	<	P2P	CCG	CCA	synonymous	protein_coding	P	2	P	carbonate dehydratase
+NZ_CP009977_270396_C_T_0.0	can/PN96_RS01395	</>				intergenic	intergenic				carbonate dehydratase/SulP family inorganic anion transporter
+NZ_CP009977_278974_C_T_0.0	dksA	<	E143K	GAA	AAA	missense	protein_coding	E	143	K	RNA polymerase-binding protein DksA
+NZ_CP009977_279132_C_T_0.0	dksA	<	R90H	CGC	CAC	missense	protein_coding	R	90	H	RNA polymerase-binding protein DksA
+NZ_CP009977_279747_T_G_0.0	sfsA	<	T169T	ACA	ACC	synonymous	protein_coding	T	169	T	DNA/RNA nuclease SfsA
+NZ_CP009977_280377_C_A_0.0	hrpB	>	N19K	AAC	AAA	missense	protein_coding	N	19	K	ATP-dependent helicase HrpB
+NZ_CP009977_281457_C_A_0.0	hrpB	>	I379I	ATC	ATA	synonymous	protein_coding	I	379	I	ATP-dependent helicase HrpB
+NZ_CP009977_284304_A_G_0.0	mrcB_1	>	N508S	AAT	AGT	missense	protein_coding	N	508	S	penicillin-binding protein 1B
+NZ_CP009977_290518__T_1.0	acnB/PN96_RS01465	>/<				intergenic	intergenic				bifunctional aconitate hydratase 2/2-methylisocitrate dehydratase/glycerate kinase
+NZ_CP009977_294279_T_G_0.0	PN96_RS01475/PN96_RS01480	</>				intergenic	intergenic				sugar diacid recognition domain-containing protein/YacL family protein
+NZ_CP009977_296380_G_A_0.0	PN96_RS01490	>	W363*	TGG	TGA	nonsense	protein_coding	W	363	*	ammonium transporter
+NZ_CP009977_296636_T_C_0.0	PN96_RS01490/PN96_RS01495	>/>				intergenic	intergenic				ammonium transporter/Fe(3+) ABC transporter substrate-binding protein
+NZ_CP009977_296648_T_C_0.0	PN96_RS01490/PN96_RS01495	>/>				intergenic	intergenic				ammonium transporter/Fe(3+) ABC transporter substrate-binding protein
+NZ_CP009977_296649_C_A_0.0	PN96_RS01490/PN96_RS01495	>/>				intergenic	intergenic				ammonium transporter/Fe(3+) ABC transporter substrate-binding protein
+NZ_CP009977_296649_C_T_0.0	PN96_RS01490/PN96_RS01495	>/>				intergenic	intergenic				ammonium transporter/Fe(3+) ABC transporter substrate-binding protein
+NZ_CP009977_296650_ATTAC__-5.0	PN96_RS01490/PN96_RS01495	>/>				intergenic	intergenic				ammonium transporter/Fe(3+) ABC transporter substrate-binding protein
+NZ_CP009977_296836_A_C_0.0	PN96_RS01495	>	K54T	AAG	ACG	missense	protein_coding	K	54	T	Fe(3+) ABC transporter substrate-binding protein
+NZ_CP009977_297634_C_T_0.0	PN96_RS01495	>	A320V	GCT	GTT	missense	protein_coding	A	320	V	Fe(3+) ABC transporter substrate-binding protein
+NZ_CP009977_297746_C_T_0.0	PN96_RS01495/PN96_RS01500	>/>				intergenic	intergenic				Fe(3+) ABC transporter substrate-binding protein/iron ABC transporter permease
+NZ_CP009977_297757_C_T_0.0	PN96_RS01495/PN96_RS01500	>/>				intergenic	intergenic				Fe(3+) ABC transporter substrate-binding protein/iron ABC transporter permease
+NZ_CP009977_297781_G_A_0.0	PN96_RS01495/PN96_RS01500	>/>				intergenic	intergenic				Fe(3+) ABC transporter substrate-binding protein/iron ABC transporter permease
+NZ_CP009977_297801_C_T_0.0	PN96_RS01495/PN96_RS01500	>/>				intergenic	intergenic				Fe(3+) ABC transporter substrate-binding protein/iron ABC transporter permease
+NZ_CP009977_297863_C_T_0.0	PN96_RS01495/PN96_RS01500	>/>				intergenic	intergenic				Fe(3+) ABC transporter substrate-binding protein/iron ABC transporter permease
+NZ_CP009977_298322_G_A_0.0	PN96_RS01500	>	V148I	GTT	ATT	missense	protein_coding	V	148	I	iron ABC transporter permease
+NZ_CP009977_298356_C_T_0.0	PN96_RS01500	>	A159V	GCT	GTT	missense	protein_coding	A	159	V	iron ABC transporter permease
+NZ_CP009977_298374_A_G_0.0	PN96_RS01500	>	N165S	AAC	AGC	missense	protein_coding	N	165	S	iron ABC transporter permease
+NZ_CP009977_299009_G_A_0.0	PN96_RS01500	>	V377I	GTA	ATA	missense	protein_coding	V	377	I	iron ABC transporter permease
+NZ_CP009977_299267_T_C_0.0	PN96_RS01500	>	F463L	TTT	CTT	missense	protein_coding	F	463	L	iron ABC transporter permease
+NZ_CP009977_299835_C_T_0.0	PN96_RS01505	>	A110A	GCC	GCT	synonymous	protein_coding	A	110	A	ABC transporter ATP-binding protein
+NZ_CP009977_300098_A_G_0.0	PN96_RS01505	>	E198G	GAG	GGG	missense	protein_coding	E	198	G	ABC transporter ATP-binding protein
+NZ_CP009977_312633_C_T_0.0	PN96_RS01550	<	G230S	GGT	AGT	missense	protein_coding	G	230	S	ABC transporter permease
+NZ_CP009977_316745_C_T_0.0	PN96_RS01560	<	A898T	GCC	ACC	missense	protein_coding	A	898	T	response regulator
+NZ_CP009977_319548_T__-1.0	PN96_RS24115	>	S38Δ1	AGT	AGT	frameshift	protein_coding	S	38	Δ1	hypothetical protein
+NZ_CP009977_321494_A_C_0.0	PN96_RS01575	<	A119A	GCT	GCG	synonymous	protein_coding	A	119	A	AI-2E family transporter
+NZ_CP009977_331528_T_C_0.0	tyrS_1/PN96_RS01610	>/>				intergenic	intergenic				tyrosine--tRNA ligase/magnesium transporter
+NZ_CP009977_331539_G_A_0.0	tyrS_1/PN96_RS01610	>/>				intergenic	intergenic				tyrosine--tRNA ligase/magnesium transporter
+NZ_CP009977_331602_G_T_0.0	PN96_RS01610	>	G21C	GGT	TGT	missense	protein_coding	G	21	C	magnesium transporter
+NZ_CP009977_332068_C_T_0.0	PN96_RS01610	>	A176V	GCG	GTG	missense	protein_coding	A	176	V	magnesium transporter
+NZ_CP009977_332242_C_T_0.0	PN96_RS01610	>	T234M	ACG	ATG	missense	protein_coding	T	234	M	magnesium transporter
+NZ_CP009977_333084_G_A_0.0	dacB	<	A235V	GCG	GTG	missense	protein_coding	A	235	V	serine-type D-Ala-D-Ala carboxypeptidase
+NZ_CP009977_334093_G_T_0.0	PN96_RS01620	<	N303K	AAC	AAA	missense	protein_coding	N	303	K	porin
+NZ_CP009977_334139_G_A_0.0	PN96_RS01620	<	A288V	GCG	GTG	missense	protein_coding	A	288	V	porin
+NZ_CP009977_334172_T_C_0.0	PN96_RS01620	<	D277G	GAC	GGC	missense	protein_coding	D	277	G	porin
+NZ_CP009977_334182_C_T_0.0	PN96_RS01620	<	E274K	GAG	AAG	missense	protein_coding	E	274	K	porin
+NZ_CP009977_334365_C_T_0.0	PN96_RS01620	<	E213K	GAA	AAA	missense	protein_coding	E	213	K	porin
+NZ_CP009977_334373_T_G_0.0	PN96_RS01620	<	D210A	GAT	GCT	missense	protein_coding	D	210	A	porin
+NZ_CP009977_334385_G_A_0.0	PN96_RS01620	<	A206V	GCT	GTT	missense	protein_coding	A	206	V	porin
+NZ_CP009977_334562_T_C_0.0	PN96_RS01620	<	D147G	GAC	GGC	missense	protein_coding	D	147	G	porin
+NZ_CP009977_334563_C_A_0.0	PN96_RS01620	<	D147Y	GAC	TAC	missense	protein_coding	D	147	Y	porin
+NZ_CP009977_334622_T_G_0.0	PN96_RS01620	<	D127A	GAT	GCT	missense	protein_coding	D	127	A	porin
+NZ_CP009977_334647_C_T_0.0	PN96_RS01620	<	E119K	GAA	AAA	missense	protein_coding	E	119	K	porin
+NZ_CP009977_334709_T_C_0.0	PN96_RS01620	<	D98G	GAC	GGC	missense	protein_coding	D	98	G	porin
+NZ_CP009977_334710_C_T_0.0	PN96_RS01620	<	D98N	GAC	AAC	missense	protein_coding	D	98	N	porin
+NZ_CP009977_334974_C_T_0.0	PN96_RS01620	<	V10I	GTA	ATA	missense	protein_coding	V	10	I	porin
+NZ_CP009977_335144_G_A_0.0	PN96_RS01620/greA	</>				intergenic	intergenic				porin/transcription elongation factor GreA
+NZ_CP009977_335202_C_T_0.0	PN96_RS01620/greA	</>				intergenic	intergenic				porin/transcription elongation factor GreA
+NZ_CP009977_335209_C_T_0.0	PN96_RS01620/greA	</>				intergenic	intergenic				porin/transcription elongation factor GreA
+NZ_CP009977_337655_C_G_0.0	ftsH	>	A132A	GCC	GCG	synonymous	protein_coding	A	132	A	ATP-dependent zinc metalloprotease FtsH
+NZ_CP009977_342276_C_T_0.0	PN96_RS01665	>				noncoding	tRNA				tRNA-Met
+NZ_CP009977_342286__T_1.0	PN96_RS01665/rimP	>/>				intergenic	intergenic				tRNA-Met/ribosome maturation factor RimP
+NZ_CP009977_342999_T_C_0.0	rimP/nusA	>/>				intergenic	intergenic				ribosome maturation factor RimP/transcription termination factor NusA
+NZ_CP009977_343119__CGAAAT_6.0	nusA	>	Y39::6	TAC	TAC	aa_indel	protein_coding	Y	39	::6	transcription termination factor NusA
+NZ_CP009977_343125__CGAAAT_6.0	nusA	>	I41::6	ATC	ATC	aa_indel	protein_coding	I	41	::6	transcription termination factor NusA
+NZ_CP009977_344564_C_G_0.0	infB	>	D18E	GAC	GAG	missense	protein_coding	D	18	E	translation initiation factor IF-2
+NZ_CP009977_344773_A_T_0.0	infB	>	Q88L	CAG	CTG	missense	protein_coding	Q	88	L	translation initiation factor IF-2
+NZ_CP009977_344900_C_A_0.0	infB	>	A130A	GCC	GCA	synonymous	protein_coding	A	130	A	translation initiation factor IF-2
+NZ_CP009977_344906_G_A_0.0	infB	>	K132K	AAG	AAA	synonymous	protein_coding	K	132	K	translation initiation factor IF-2
+NZ_CP009977_344909_T_C_0.0	infB	>	R133R	CGT	CGC	synonymous	protein_coding	R	133	R	translation initiation factor IF-2
+NZ_CP009977_344911_A_C_0.0	infB	>	E134A	GAA	GCA	missense	protein_coding	E	134	A	translation initiation factor IF-2
+NZ_CP009977_344924_T_C_0.0	infB	>	A138A	GCT	GCC	synonymous	protein_coding	A	138	A	translation initiation factor IF-2
+NZ_CP009977_344930_A_G_0.0	infB	>	K140K	AAA	AAG	synonymous	protein_coding	K	140	K	translation initiation factor IF-2
+NZ_CP009977_344936_AGCTG...GTGAA (97 bp)_C_-96.0	infB	>	E142Δ96	GAA	GAC	aa_indel	protein_coding	E	142	Δ96	translation initiation factor IF-2
+NZ_CP009977_344946_G_A_0.0	infB	>	A146T	GCT	ACT	missense	protein_coding	A	146	T	translation initiation factor IF-2
+NZ_CP009977_344947_C_A_0.0	infB	>	A146D	GCT	GAT	missense	protein_coding	A	146	D	translation initiation factor IF-2
+NZ_CP009977_344948_T_A_0.0	infB	>	A146A	GCT	GCA	synonymous	protein_coding	A	146	A	translation initiation factor IF-2
+NZ_CP009977_344951_A_G_0.0	infB	>	A147A	GCA	GCG	synonymous	protein_coding	A	147	A	translation initiation factor IF-2
+NZ_CP009977_344960_C_A_0.0	infB	>	D150E	GAC	GAA	missense	protein_coding	D	150	E	translation initiation factor IF-2
+NZ_CP009977_344984_AGCTG...CGTGA (72 bp)__-72.0	infB	>	E158Δ72	GAA	GAT	aa_indel	protein_coding	E	158	Δ72	translation initiation factor IF-2
+NZ_CP009977_345233_T_C_0.0	infB	>	G241G	GGT	GGC	synonymous	protein_coding	G	241	G	translation initiation factor IF-2
+NZ_CP009977_352085_G_A_0.0	nlpI	>	G107G	GGG	GGA	synonymous	protein_coding	G	107	G	lipoprotein NlpI
+NZ_CP009977_353098_G__-1.0	PN96_RS01710	>	T67Δ1	ACG	ACG	frameshift	protein_coding	T	67	Δ1	MATE family efflux transporter
+NZ_CP009977_360914_C_T_0.0	rimI/prfC	>/>				intergenic	intergenic				ribosomal protein S18-alanine N-acetyltransferase/peptide chain release factor 3
+NZ_CP009977_364718_G_A_0.0	PN96_RS01765	>	A260T	GCA	ACA	missense	protein_coding	A	260	T	NupC/NupG family nucleoside CNT transporter
+NZ_CP009977_388157_G_C_0.0	PN96_RS01860	>	V295L	GTA	CTA	missense	protein_coding	V	295	L	pilus assembly protein TadG-related protein
+NZ_CP009977_392466_A_C_0.0	PN96_RS01885	>	E58A	GAA	GCA	missense	protein_coding	E	58	A	type II secretion system F family protein
+NZ_CP009977_396292_A__-1.0	PN96_RS01900	<	F20Δ1	TTC	TCA	frameshift	protein_coding	F	20	Δ1	glycosyltransferase family 2 protein
+NZ_CP009977_413655_G_A_0.0	PN96_RS01975	<	R148R	CGC	CGT	synonymous	protein_coding	R	148	R	DeoR/GlpR family transcriptional regulator
+NZ_CP009977_424190_A_G_0.0	PN96_RS02015	<	S244P	TCA	CCA	missense	protein_coding	S	244	P	LysR substrate-binding domain-containing protein
+NZ_CP009977_425171_C__-1.0	PN96_RS02020	>	A48Δ1	GCC	GCA	frameshift	protein_coding	A	48	Δ1	TDT family transporter
+NZ_CP009977_445088_C_T_0.0	PN96_RS02085	<	G157E	GGG	GAG	missense	protein_coding	G	157	E	DJ-1 family glyoxalase III
+NZ_CP009977_446373_A_G_0.0	panE	<	H24H	CAT	CAC	synonymous	protein_coding	H	24	H	2-dehydropantoate 2-reductase
+NZ_CP009977_447100_C__-1.0	PN96_RS02095	<	E91Δ1	GAG	GAA	frameshift	protein_coding	E	91	Δ1	outer membrane protein OmpK
+NZ_CP009977_450133_A_G_0.0	PN96_RS02110	>	D148G	GAC	GGC	missense	protein_coding	D	148	G	RNA polymerase sigma factor
+NZ_CP009977_451172_C_T_0.0	PN96_RS02120	<	G396R	GGA	AGA	missense	protein_coding	G	396	R	MFS transporter
+NZ_CP009977_451455_C_T_0.0	PN96_RS02120	<	W301*	TGG	TGA	nonsense	protein_coding	W	301	*	MFS transporter
+NZ_CP009977_451584__TAAGGT_6.0	PN96_RS02120	<	I258::6	ATA	TAA	aa_indel	protein_coding	I	258	::6	MFS transporter
+NZ_CP009977_451963_G_A_0.0	PN96_RS02120	<	S132L	TCG	TTG	missense	protein_coding	S	132	L	MFS transporter
+NZ_CP009977_468122_T_C_0.0	PN96_RS02205/PN96_RS02210	>/>				intergenic	intergenic				YggN family protein/sodium-dependent transporter
+NZ_CP009977_474578_C_T_0.0	PN96_RS02245	>	S360F	TCT	TTT	missense	protein_coding	S	360	F	AbgT family transporter
+NZ_CP009977_480681_C_T_0.0	glnD	<	A820A	GCG	GCA	synonymous	protein_coding	A	820	A	bifunctional uridylyltransferase/uridylyl-removing protein GlnD
+NZ_CP009977_481647_G_A_0.0	glnD	<	D498D	GAC	GAT	synonymous	protein_coding	D	498	D	bifunctional uridylyltransferase/uridylyl-removing protein GlnD
+NZ_CP009977_484348_G_T_0.0	map/rpsB	</>				intergenic	intergenic				type I methionyl aminopeptidase/30S ribosomal protein S2
+NZ_CP009977_487958_C_T_0.0	PN96_RS02320	>	H37H	CAC	CAT	synonymous	protein_coding	H	37	H	isoprenyl transferase
+NZ_CP009977_494338_C_G_0.0	bamA	>	D741E	GAC	GAG	missense	protein_coding	D	741	E	outer membrane protein assembly factor BamA
+NZ_CP009977_494415_C_T_0.0	bamA	>	A767V	GCG	GTG	missense	protein_coding	A	767	V	outer membrane protein assembly factor BamA
+NZ_CP009977_494459_G_A_0.0	bamA	>	A782T	GCG	ACG	missense	protein_coding	A	782	T	outer membrane protein assembly factor BamA
+NZ_CP009977_497033_G_A_0.0	lpxA	>	G79S	GGC	AGC	missense	protein_coding	G	79	S	acyl-ACP--UDP-N-acetylglucosamine O-acyltransferase
+NZ_CP009977_508163_G_A_0.0	PN96_RS02410	<	A465A	GCC	GCT	synonymous	protein_coding	A	465	A	LysM peptidoglycan-binding domain-containing protein
+NZ_CP009977_533698_C_T_0.0	bamC	>	R249C	CGT	TGT	missense	protein_coding	R	249	C	outer membrane protein assembly factor BamC
+NZ_CP009977_547204__GGCTA...ATTAG (50 bp)_50.0	fliS/PN96_RS02620	>/>				intergenic	intergenic				flagellar export chaperone FliS/sigma-54 dependent transcriptional regulator
+NZ_CP009977_547924_A_T_0.0	PN96_RS02620	>	N193Y	AAC	TAC	missense	protein_coding	N	193	Y	sigma-54 dependent transcriptional regulator
+NZ_CP009977_548065_G_A_0.0	PN96_RS02620	>	D240N	GAT	AAT	missense	protein_coding	D	240	N	sigma-54 dependent transcriptional regulator
+NZ_CP009977_548098_C_T_0.0	PN96_RS02620	>	R251C	CGT	TGT	missense	protein_coding	R	251	C	sigma-54 dependent transcriptional regulator
+NZ_CP009977_548225_A_G_0.0	PN96_RS02620	>	D293G	GAC	GGC	missense	protein_coding	D	293	G	sigma-54 dependent transcriptional regulator
+NZ_CP009977_548791_C_T_0.0	PN96_RS02620	>	R482C	CGT	TGT	missense	protein_coding	R	482	C	sigma-54 dependent transcriptional regulator
+NZ_CP009977_549612_G_C_0.0	PN96_RS02625	>	V207L	GTT	CTT	missense	protein_coding	V	207	L	PAS domain-containing sensor histidine kinase
+NZ_CP009977_549816_AACGG...AGGGT (150 bp)__-150.0	PN96_RS02625	>	ΔPN96_RS02625			large_deletion	protein_coding				PAS domain-containing sensor histidine kinase
+NZ_CP009977_550607_C_A_0.0	PN96_RS02630	>	N185K	AAC	AAA	missense	protein_coding	N	185	K	sigma-54 dependent transcriptional regulator
+NZ_CP009977_550684_A__-1.0	PN96_RS02630	>	Q211Δ1	CAA	CAG	frameshift	protein_coding	Q	211	Δ1	sigma-54 dependent transcriptional regulator
+NZ_CP009977_550746_G_A_0.0	PN96_RS02630	>	E232K	GAA	AAA	missense	protein_coding	E	232	K	sigma-54 dependent transcriptional regulator
+NZ_CP009977_551119_C_T_0.0	PN96_RS02630	>	A356V	GCT	GTT	missense	protein_coding	A	356	V	sigma-54 dependent transcriptional regulator
+NZ_CP009977_553271__AATGT_5.0	fliF	>	V446::5	GTA	GTA	frameshift	protein_coding	V	446	::5	flagellar basal-body MS-ring/collar protein FliF
+NZ_CP009977_559183_T__-1.0	PN96_RS02665	>	V549Δ1	GTT	GTC	frameshift	protein_coding	V	549	Δ1	flagellar hook-length control protein FliK
+NZ_CP009977_562219_GCGAA...TGGTA (171 bp)__-171.0	fliP	>	ΔfliP, ΔPN96_RS17645			large_deletion	protein_coding				The bacterial flagellar biogenesis protein FliP forms a type III secretion system (T3SS)-type pore required for flagellar assembly.
+NZ_CP009977_563550_T_G_0.0	fliR	>	L133*	TTA	TGA	nonsense	protein_coding	L	133	*	flagellar biosynthetic protein FliR
+NZ_CP009977_563771_CGCGC__-5.0	fliR	>	R207Δ5	CGC	CGC	frameshift	protein_coding	R	207	Δ5	flagellar biosynthetic protein FliR
+NZ_CP009977_568070_C_T_0.0	flhF	>	Q221*	CAG	TAG	nonsense	protein_coding	Q	221	*	flagellar biosynthesis protein FlhF
+NZ_CP009977_568251_A_C_0.0	flhF	>	Q281P	CAA	CCA	missense	protein_coding	Q	281	P	flagellar biosynthesis protein FlhF
+NZ_CP009977_572814_C_T_0.0	PN96_RS02740	>	T325T	ACC	ACT	synonymous	protein_coding	T	325	T	chemotaxis protein CheA
+NZ_CP009977_573508_A_G_0.0	PN96_RS02740	>	T557A	ACC	GCC	missense	protein_coding	T	557	A	chemotaxis protein CheA
+NZ_CP009977_577440_G_A_0.0	PN96_RS02760	>	W158*	TGG	TAG	nonsense	protein_coding	W	158	*	chemotaxis protein CheW
+NZ_CP009977_577849_G_A_0.0	PN96_RS02765	>	A125T	GCT	ACT	missense	protein_coding	A	125	T	DUF2802 domain-containing protein
+NZ_CP009977_587937_C_A_0.0	PN96_RS02825	<	G413C	GGC	TGC	missense	protein_coding	G	413	C	outer membrane protein transport protein
+NZ_CP009977_588342_A_C_0.0	PN96_RS02825	<	Y278D	TAC	GAC	missense	protein_coding	Y	278	D	outer membrane protein transport protein
+NZ_CP009977_588401_G_A_0.0	PN96_RS02825	<	P258L	CCA	CTA	missense	protein_coding	P	258	L	outer membrane protein transport protein
+NZ_CP009977_588578_G_A_0.0	PN96_RS02825	<	P199L	CCG	CTG	missense	protein_coding	P	199	L	outer membrane protein transport protein
+NZ_CP009977_588735_C_T_0.0	PN96_RS02825	<	E147K	GAA	AAA	missense	protein_coding	E	147	K	outer membrane protein transport protein
+NZ_CP009977_588766_CTTTGTACCGAA__-12.0	PN96_RS02825	<	K136Δ12	AAG	ACA	aa_indel	protein_coding	K	136	Δ12	outer membrane protein transport protein
+NZ_CP009977_588769_TGTACCGAAGTT__-12.0	PN96_RS02825	<	T135Δ12	ACA	CTA	aa_indel	protein_coding	T	135	Δ12	outer membrane protein transport protein
+NZ_CP009977_588966_C__-1.0	PN96_RS02825	<	E70Δ1	GAA	AAC	frameshift	protein_coding	E	70	Δ1	outer membrane protein transport protein
+NZ_CP009977_589215_G_A_0.0	PN96_RS02825/PN96_RS02830	</<				intergenic	intergenic				outer membrane protein transport protein/DUF3379 domain-containing protein
+NZ_CP009977_589236_G_T_0.0	PN96_RS02825/PN96_RS02830	</<				intergenic	intergenic				outer membrane protein transport protein/DUF3379 domain-containing protein
+NZ_CP009977_589242_A_G_0.0	PN96_RS02825/PN96_RS02830	</<				intergenic	intergenic				outer membrane protein transport protein/DUF3379 domain-containing protein
+NZ_CP009977_589269_G_A_0.0	PN96_RS02825/PN96_RS02830	</<				intergenic	intergenic				outer membrane protein transport protein/DUF3379 domain-containing protein
+NZ_CP009977_589337_G_T_0.0	PN96_RS02825/PN96_RS02830	</<				intergenic	intergenic				outer membrane protein transport protein/DUF3379 domain-containing protein
+NZ_CP009977_601896_AATAC...TTTTG (43 bp)__-43.0	aroC/PN96_RS02885	>/<				intergenic	intergenic				chorismate synthase/trimeric intracellular cation channel family protein
+NZ_CP009977_602265_A_G_0.0	PN96_RS02885	<	S101S	AGT	AGC	synonymous	protein_coding	S	101	S	trimeric intracellular cation channel family protein
+NZ_CP009977_602428_C_T_0.0	PN96_RS02885	<	R47H	CGT	CAT	missense	protein_coding	R	47	H	trimeric intracellular cation channel family protein
+NZ_CP009977_613199_TTATTCGTTTAGACA__-15.0	PN96_RS02940/PN96_RS02945	>/<				intergenic	intergenic				alpha-L-fucosidase/ABC transporter substrate-binding protein
+NZ_CP009977_628227_G_A_0.0	purF	>	G461D	GGT	GAT	missense	protein_coding	G	461	D	amidophosphoribosyltransferase
+NZ_CP009977_628569_T_C_0.0	PN96_RS02995	<	N260S	AAC	AGC	missense	protein_coding	N	260	S	LysR family transcriptional regulator
+NZ_CP009977_628569_T_G_0.0	PN96_RS02995	<	N260T	AAC	ACC	missense	protein_coding	N	260	T	LysR family transcriptional regulator
+NZ_CP009977_631041_G_T_0.0	PN96_RS24295	>	M23I	ATG	ATT	missense	protein_coding	M	23	I	hypothetical protein
+NZ_CP009977_634577_A_G_0.0	dnaX/PN96_RS03020	>/>				intergenic	intergenic				DNA polymerase III subunit gamma/tau/YbaB/EbfC family nucleoid-associated protein
+NZ_CP009977_639770_T_C_0.0	PN96_RS03050/PN96_RS03055	>/<				intergenic	intergenic				mechanosensitive ion channel family protein/alkaline phosphatase
+NZ_CP009977_645343_A_C_0.0	gap	<	S330S	TCT	TCG	synonymous	protein_coding	S	330	S	type I glyceraldehyde-3-phosphate dehydrogenase
+NZ_CP009977_646539_A_T_0.0	gap/msrB_1	</>				intergenic	intergenic				type I glyceraldehyde-3-phosphate dehydrogenase/peptide-methionine (R)-S-oxide reductase MsrB
+NZ_CP009977_653511_C_A_0.0	PN96_RS03110	>	A616E	GCA	GAA	missense	protein_coding	A	616	E	NADPH-dependent 2%2C4-dienoyl-CoA reductase
+NZ_CP009977_656431_A_G_0.0	PN96_RS03120	>	K640R	AAG	AGG	missense	protein_coding	K	640	R	DNA topoisomerase III
+NZ_CP009977_665773_A_G_0.0	PN96_RS03170	<	V36A	GTC	GCC	missense	protein_coding	V	36	A	iron ABC transporter permease
+NZ_CP009977_669236_G_A_0.0	PN96_RS03180/PN96_RS03185	>/<				intergenic	intergenic				Fe(3+) dicitrate ABC transporter substrate-binding protein/tRNA-Ser
+NZ_CP009977_669633_C_T_0.0	PN96_RS03190	<	M584I	ATG	ATA	missense	protein_coding	M	584	I	DUF3413 domain-containing protein
+NZ_CP009977_676679_GATG__-4.0	nhaC_1	<	I110Δ4	ATC	TCT	frameshift	protein_coding	I	110	Δ4	Na+/H+ antiporter NhaC
+NZ_CP009977_677382_T_G_0.0	nhaC_1/asd	</>				intergenic	intergenic				Na+/H+ antiporter NhaC/aspartate-semialdehyde dehydrogenase
+NZ_CP009977_678565_ATTTT...GCTCT (35 bp)__-35.0	asd/PN96_RS03225	>/<				intergenic	intergenic				aspartate-semialdehyde dehydrogenase/ion transporter
+NZ_CP009977_699925_C_T_0.0	uvrB	>	V142V	GTC	GTT	synonymous	protein_coding	V	142	V	excinuclease ABC subunit UvrB
+NZ_CP009977_702854_C_T_0.0	luxO	>	R332C	CGC	TGC	missense	protein_coding	R	332	C	quorum-sensing sigma-54 dependent transcriptional regulator LuxO
+NZ_CP009977_703233_A_G_0.0	luxU	>	I5M	ATA	ATG	missense	protein_coding	I	5	M	quorum-sensing phosphorelay protein LuxU
+NZ_CP009977_713373_C_T_0.0	oppF	>	G165G	GGC	GGT	synonymous	protein_coding	G	165	G	murein tripeptide/oligopeptide ABC transporter ATP binding protein OppF
+NZ_CP009977_713939_C_T_0.0	oppF/PN96_RS03400	>/>				intergenic	intergenic				murein tripeptide/oligopeptide ABC transporter ATP binding protein OppF/glutathione S-transferase family protein
+NZ_CP009977_723903_ATGGT...TGATG (54 bp)__-54.0	PN96_RS03435	>	M204Δ54	ATG	CTT	aa_indel	protein_coding	M	204	Δ54	ABC transporter ATP-binding protein
+NZ_CP009977_724216_C_T_0.0	PN96_RS03435/malZ	>/>				intergenic	intergenic				ABC transporter ATP-binding protein/maltodextrin glucosidase
+NZ_CP009977_726896_T__-1.0	PN96_RS03445	>	L250Δ1	TTG	TGC	frameshift	protein_coding	L	250	Δ1	diguanylate cyclase
+NZ_CP009977_743154_C__-1.0	PN96_RS03510	<	A191Δ1	GCG	CGC	frameshift	protein_coding	A	191	Δ1	SulP family inorganic anion transporter
+NZ_CP009977_746671_G_A_0.0	rne	<	A154V	GCA	GTA	missense	protein_coding	A	154	V	ribonuclease E
+NZ_CP009977_747261_C_T_0.0	rne/rluC	</>				intergenic	intergenic				ribonuclease E/23S rRNA pseudouridine(955/2504/2580) synthase RluC
+NZ_CP009977_764056_C_T_0.0	ptsG	>	F290F	TTC	TTT	synonymous	protein_coding	F	290	F	PTS glucose transporter subunit IIBC
+NZ_CP009977_768513_T__-1.0	PN96_RS03625	>	F94Δ1	TTT	TTT	frameshift	protein_coding	F	94	Δ1	patatin family protein
+NZ_CP009977_777779__TGTA_4.0	imuA/PN96_RS03655	</<				intergenic	intergenic				translesion DNA synthesis-associated protein ImuA/YciK family oxidoreductase
+NZ_CP009977_784105_C_T_0.0	lapB	>	L78F	CTT	TTT	missense	protein_coding	L	78	F	lipopolysaccharide assembly protein LapB
+NZ_CP009977_792194_C_T_0.0	PN96_RS03720	>	T263M	ACG	ATG	missense	protein_coding	T	263	M	glycosyltransferase family 39 protein
+NZ_CP009977_802272_T_A_0.0	nrfD	<	I261F	ATC	TTC	missense	protein_coding	I	261	F	NrfD/PsrC family molybdoenzyme membrane anchor subunit
+NZ_CP009977_805298_T_G_0.0	PN96_RS03765	>	G435G	GGT	GGG	synonymous	protein_coding	G	435	G	sensor histidine kinase
+NZ_CP009977_820889_C_A_0.0	rimK_1/PN96_RS03820	>/>				intergenic	intergenic				30S ribosomal protein S6--L-glutamate ligase/protein-disulfide reductase DsbD
+NZ_CP009977_827293_G_A_0.0	PN96_RS03845	>	R192H	CGC	CAC	missense	protein_coding	R	192	H	LysR family transcriptional regulator
+NZ_CP009977_840518_G_C_0.0	metE	>	A664P	GCA	CCA	missense	protein_coding	A	664	P	5-methyltetrahydropteroyltriglutamate--homocysteine S-methyltransferase
+NZ_CP009977_840518_GC_CA_0.0	metE	>	A664::0	GCA	CAA	aa_indel	protein_coding	A	664	::0	5-methyltetrahydropteroyltriglutamate--homocysteine S-methyltransferase
+NZ_CP009977_840519_C_A_0.0	metE	>	A664E	GCA	GAA	missense	protein_coding	A	664	E	5-methyltetrahydropteroyltriglutamate--homocysteine S-methyltransferase
+NZ_CP009977_840521__T_1.0	metE	>	D665::1	GAT	TGA	frameshift	protein_coding	D	665	::1	5-methyltetrahydropteroyltriglutamate--homocysteine S-methyltransferase
+NZ_CP009977_842888_T_G_0.0	PN96_RS03915	<	K2T	AAG	ACG	missense	protein_coding	K	2	T	septation protein A
+NZ_CP009977_847132_G_A_0.0	PN96_RS03935	<	A150V	GCG	GTG	missense	protein_coding	A	150	V	dicarboxylate/amino acid:cation symporter
+NZ_CP009977_850246_G_A_0.0	PN96_RS03945	<	V70V	GTC	GTT	synonymous	protein_coding	V	70	V	Crp/Fnr family transcriptional regulator
+NZ_CP009977_860896_G_A_0.0	rluB	>	G145D	GGT	GAT	missense	protein_coding	G	145	D	23S rRNA pseudouridine(2605) synthase RluB
+NZ_CP009977_863856_C_T_0.0	PN96_RS04020	<	A641T	GCA	ACA	missense	protein_coding	A	641	T	DNA polymerase II
+NZ_CP009977_864511_G_A_0.0	PN96_RS04020	<	S422S	AGC	AGT	synonymous	protein_coding	S	422	S	DNA polymerase II
+NZ_CP009977_865950_C_G_0.0	PN96_RS04020/uvrY	</>				intergenic	intergenic				DNA polymerase II/UvrY/SirA/GacA family response regulator transcription factor
+NZ_CP009977_871013_G_A_0.0	PN96_RS04065	>	D27N	GAC	AAC	missense	protein_coding	D	27	N	pyridoxal phosphate-dependent class III aminotransferase
+NZ_CP009977_872496_A_C_0.0	PN96_RS04065	>	D521A	GAC	GCC	missense	protein_coding	D	521	A	pyridoxal phosphate-dependent class III aminotransferase
+NZ_CP009977_875662_C_T_0.0	nspC	>	S155L	TCA	TTA	missense	protein_coding	S	155	L	carboxynorspermidine decarboxylase
+NZ_CP009977_880386_T_G_0.0	PN96_RS04095/PN96_RS04100	</>				intergenic	intergenic				TetR/AcrR family transcriptional regulator/MBL fold metallo-hydrolase
+NZ_CP009977_886564_T_G_0.0	nrdA/ubiG	</<				intergenic	intergenic				class 1a ribonucleoside-diphosphate reductase subunit alpha/bifunctional 2-polyprenyl-6-hydroxyphenol methylase/3-demethylubiquinol 3-O-methyltransferase UbiG
+NZ_CP009977_887605_G_A_0.0	ubiG	<	D8D	GAC	GAT	synonymous	protein_coding	D	8	D	bifunctional 2-polyprenyl-6-hydroxyphenol methylase/3-demethylubiquinol 3-O-methyltransferase UbiG
+NZ_CP009977_892402_G_A_0.0	ribA/PN96_RS04145	>/>				intergenic	intergenic				GTP cyclohydrolase II/imelysin family protein
+NZ_CP009977_892665_A__-1.0	PN96_RS04145	>	K68Δ1	AAA	AAA	frameshift	protein_coding	K	68	Δ1	imelysin family protein
+NZ_CP009977_893202_C_T_0.0	PN96_RS04145	>	Q247*	CAG	TAG	nonsense	protein_coding	Q	247	*	imelysin family protein
+NZ_CP009977_896782_C_T_0.0	PN96_RS04160	>	T178T	ACC	ACT	synonymous	protein_coding	T	178	T	DUF1513 domain-containing protein
+NZ_CP009977_910744_A_C_0.0	PN96_RS04225	>	I142L	ATC	CTC	missense	protein_coding	I	142	L	methyl-accepting chemotaxis protein
+NZ_CP009977_911201_T_C_0.0	PN96_RS04225	>	L294P	CTA	CCA	missense	protein_coding	L	294	P	methyl-accepting chemotaxis protein
+NZ_CP009977_913002_C_T_0.0	PN96_RS04230/PN96_RS04235	</<				intergenic	intergenic				3'-5' exonuclease/DUF294 nucleotidyltransferase-like domain-containing protein
+NZ_CP009977_918665_A_T_0.0	PN96_RS04260	>	S181C	AGC	TGC	missense	protein_coding	S	181	C	PLP-dependent aminotransferase family protein
+NZ_CP009977_923806_A__-1.0	PN96_RS04285	<	L406Δ1	CTT	CTG	frameshift	protein_coding	L	406	Δ1	aromatic amino acid transport family protein
+NZ_CP009977_924497__A_1.0	PN96_RS04285	<	L176::1	CTA	TTA	frameshift	protein_coding	L	176	::1	aromatic amino acid transport family protein
+NZ_CP009977_924575_G__-1.0	PN96_RS04285	<	T150Δ1	ACT	ATA	frameshift	protein_coding	T	150	Δ1	aromatic amino acid transport family protein
+NZ_CP009977_924575_GT__-2.0	PN96_RS04285	<	T150Δ2	ACT	GTA	frameshift	protein_coding	T	150	Δ2	aromatic amino acid transport family protein
+NZ_CP009977_924576_T__-1.0	PN96_RS04285	<	T150Δ1	ACT	CTA	frameshift	protein_coding	T	150	Δ1	aromatic amino acid transport family protein
+NZ_CP009977_932864_T_C_0.0	tyrR	>	G153G	GGT	GGC	synonymous	protein_coding	G	153	G	transcriptional regulator TyrR
+NZ_CP009977_943221_G_A_0.0	PN96_RS04395	<	T2M	ACG	ATG	missense	protein_coding	T	2	M	helix-turn-helix transcriptional regulator
+NZ_CP009977_943255_G_A_0.0	PN96_RS04395/PN96_RS04400	</>				intergenic	intergenic				helix-turn-helix transcriptional regulator/hypothetical protein
+NZ_CP009977_953649_C_T_0.0	PN96_RS04500	>	P321L	CCT	CTT	missense	protein_coding	P	321	L	phage terminase large subunit family protein
+NZ_CP009977_961836_T_C_0.0	PN96_RS04550	>	F357L	TTT	CTT	missense	protein_coding	F	357	L	phage tail length tape measure family protein
+NZ_CP009977_965933_C_T_0.0	PN96_RS04565	>	R565R	CGC	CGT	synonymous	protein_coding	R	565	R	hypothetical protein
+NZ_CP009977_968823_C_T_0.0	PN96_RS04565	>	H1529Y	CAT	TAT	missense	protein_coding	H	1529	Y	hypothetical protein
+NZ_CP009977_975429_A_C_0.0	PN96_RS24230	>	N20H	AAT	CAT	missense	protein_coding	N	20	H	barstar family protein
+NZ_CP009977_976915_A_C_0.0	PN96_RS04620	>	K326Q	AAA	CAA	missense	protein_coding	K	326	Q	hypothetical protein
+NZ_CP009977_981379_TACGC...TGGGT (28 bp)__-28.0	PN96_RS04660	>	V544Δ28	GTA	GGC	frameshift	protein_coding	V	544	Δ28	polysaccharide lyase family 8 super-sandwich domain-containing protein
+NZ_CP009977_983280_A_C_0.0	PN96_RS04665	>	M92L	ATG	CTG	missense	protein_coding	M	92	L	GNAT family N-acetyltransferase
+NZ_CP009977_983637_T_C_0.0	PN96_RS04670	>	I12T	ATC	ACC	missense	protein_coding	I	12	T	antibiotic biosynthesis monooxygenase
+NZ_CP009977_983646_T_C_0.0	PN96_RS04670	>	M15T	ATG	ACG	missense	protein_coding	M	15	T	antibiotic biosynthesis monooxygenase
+NZ_CP009977_984548_A_T_0.0	PN96_RS04675	<	Y75N	TAC	AAC	missense	protein_coding	Y	75	N	sugar transferase
+NZ_CP009977_985809_C_T_0.0	PN96_RS04680	<	R54Q	CGG	CAG	missense	protein_coding	R	54	Q	glycosyltransferase family 2 protein
+NZ_CP009977_990922_T_G_0.0	PN96_RS04705	<	Y326S	TAT	TCT	missense	protein_coding	Y	326	S	O-antigen ligase family protein
+NZ_CP009977_1005594_G_A_0.0	PN96_RS04760/PN96_RS04765	</>				intergenic	intergenic				STAS domain-containing protein/MurR/RpiR family transcriptional regulator
+NZ_CP009977_1010435_T_G_0.0	PN96_RS04785	<	I54L	ATC	CTC	missense	protein_coding	I	54	L	sulfite exporter TauE/SafE family protein
+NZ_CP009977_1011023_C_A_0.0	iolC	<	G520C	GGT	TGT	missense	protein_coding	G	520	C	5-dehydro-2-deoxygluconokinase
+NZ_CP009977_1015577_C_T_0.0	iolD/PN96_RS04810	</<				intergenic	intergenic				3D-(3%2C5/4)-trihydroxycyclohexane-1%2C2-dione acylhydrolase (decyclizing)/sugar phosphate isomerase/epimerase
+NZ_CP009977_1021306_A_G_0.0	PN96_RS04810	<	V189A	GTT	GCT	missense	protein_coding	V	189	A	sugar phosphate isomerase/epimerase
+NZ_CP009977_1027660_T_C_0.0	PN96_RS04830/iolB	</>				intergenic	intergenic				Gfo/Idh/MocA family protein/5-deoxy-glucuronate isomerase
+NZ_CP009977_1031400_C_T_0.0	PN96_RS04850	>	A139V	GCC	GTC	missense	protein_coding	A	139	V	iron-containing alcohol dehydrogenase
+NZ_CP009977_1033935_T_C_0.0	PN96_RS04855/PN96_RS04860	>/>				intergenic	intergenic				hypothetical protein/CoA-acylating methylmalonate-semialdehyde dehydrogenase
+NZ_CP009977_1039917_G_T_0.0	PN96_RS04885	<	P575Q	CCG	CAG	missense	protein_coding	P	575	Q	beta-N-acetylhexosaminidase
+NZ_CP009977_1044831_G_A_0.0	PN96_RS04915	<	I134I	ATC	ATT	synonymous	protein_coding	I	134	I	TetR/AcrR family transcriptional regulator
+NZ_CP009977_1052514_G_A_0.0	PN96_RS04985	>	A16A	GCG	GCA	synonymous	protein_coding	A	16	A	TSUP family transporter
+NZ_CP009977_1061916_C_T_0.0	PN96_RS05040	<	M425I	ATG	ATA	missense	protein_coding	M	425	I	amidohydrolase
+NZ_CP009977_1063979_T_C_0.0	PN96_RS05050	<	T70A	ACC	GCC	missense	protein_coding	T	70	A	DUF3750 domain-containing protein
+NZ_CP009977_1067511_A_G_0.0	PN96_RS05060/PN96_RS05065	</>				intergenic	intergenic				glutamine synthetase family protein/Members of this family of hydrolases with an active site Cys residue belong to MEROPS family C26.%3B frameshifted
+NZ_CP009977_1070018_C_T_0.0	PN96_RS05075	>	A303V	GCA	GTA	missense	protein_coding	A	303	V	aldehyde dehydrogenase
+NZ_CP009977_1076147_G_A_0.0	gabT_1	>	R246H	CGT	CAT	missense	protein_coding	R	246	H	4-aminobutyrate--2-oxoglutarate transaminase
+NZ_CP009977_1077226_A_G_0.0	PN96_RS05105	<	G140G	GGT	GGC	synonymous	protein_coding	G	140	G	DMT family transporter
+NZ_CP009977_1078168_G_A_0.0	PN96_RS05110	>	G135D	GGC	GAC	missense	protein_coding	G	135	D	MarR family winged helix-turn-helix transcriptional regulator
+NZ_CP009977_1078220_A_G_0.0	PN96_RS05110	>	L152L	TTA	TTG	synonymous	protein_coding	L	152	L	MarR family winged helix-turn-helix transcriptional regulator
+NZ_CP009977_1080585_G_T_0.0	PN96_RS05130	<	P92Q	CCG	CAG	missense	protein_coding	P	92	Q	ABC sulfate transporter permease
+NZ_CP009977_1082682_C_T_0.0	PN96_RS05140	<	G611E	GGA	GAA	missense	protein_coding	G	611	E	response regulator
+NZ_CP009977_1084528_C_T_0.0	PN96_RS05140/pilW	</<				intergenic	intergenic				response regulator/type IV pilus biogenesis/stability protein PilW
+NZ_CP009977_1085663_C_T_0.0	metA	<	W277*	TGG	TGA	nonsense	protein_coding	W	277	*	homoserine O-succinyltransferase
+NZ_CP009977_1110066_T_G_0.0	PN96_RS05240/PN96_RS05245	</<				intergenic	intergenic				LTA synthase family protein/HAMP domain-containing sensor histidine kinase
+NZ_CP009977_1118252_C_T_0.0	proW	<	V206M	GTG	ATG	missense	protein_coding	V	206	M	glycine betaine/L-proline ABC transporter permease ProW
+NZ_CP009977_1119600_A_C_0.0	proV	<	L154V	TTA	GTA	missense	protein_coding	L	154	V	glycine betaine/L-proline ABC transporter ATP-binding protein ProV
+NZ_CP009977_1120092_A_G_0.0	proV/ectA	</>				intergenic	intergenic				glycine betaine/L-proline ABC transporter ATP-binding protein ProV/diaminobutyrate acetyltransferase
+NZ_CP009977_1120373_A_G_0.0	proV/ectA	</>				intergenic	intergenic				glycine betaine/L-proline ABC transporter ATP-binding protein ProV/diaminobutyrate acetyltransferase
+NZ_CP009977_1121279_A_C_0.0	ectA	>	T168T	ACA	ACC	synonymous	protein_coding	T	168	T	diaminobutyrate acetyltransferase
+NZ_CP009977_1134628__TTGCGGTA_8.0	PN96_RS05350	<	T48::8	ACA	TAC	frameshift	protein_coding	T	48	::8	TonB-dependent siderophore receptor
+NZ_CP009977_1144372_G_A_0.0	PN96_RS05385	>	L441L	CTG	CTA	synonymous	protein_coding	L	441	L	aldehyde dehydrogenase family protein
+NZ_CP009977_1145699_A_T_0.0	PN96_RS05390	>	A306A	GCA	GCT	synonymous	protein_coding	A	306	A	TAXI family TRAP transporter solute-binding subunit
+NZ_CP009977_1146215_A_C_0.0	PN96_RS05395	<	I124R	ATA	AGA	missense	protein_coding	I	124	R	sulfite exporter TauE/SafE family protein
+NZ_CP009977_1147017_T_G_0.0	PN96_RS05400	<	S413S	TCA	TCC	synonymous	protein_coding	S	413	S	tripartite tricarboxylate transporter permease
+NZ_CP009977_1150589_A_G_0.0	PN96_RS05415	>	Q122Q	CAA	CAG	synonymous	protein_coding	Q	122	Q	GFA family protein
+NZ_CP009977_1166589_C_T_0.0	PN96_RS05470	>	D140D	GAC	GAT	synonymous	protein_coding	D	140	D	amidohydrolase
+NZ_CP009977_1180258_C_T_0.0	PN96_RS05540/PN96_RS05545	</>				intergenic	intergenic				TolC family outer membrane protein/Calx-beta domain-containing protein
+NZ_CP009977_1180898_A_C_0.0	PN96_RS05545	>	S113R	AGT	CGT	missense	protein_coding	S	113	R	Calx-beta domain-containing protein
+NZ_CP009977_1184457_C_T_0.0	PN96_RS05545	>	P1299L	CCA	CTA	missense	protein_coding	P	1299	L	Calx-beta domain-containing protein
+NZ_CP009977_1184575_A_C_0.0	PN96_RS05545	>	G1338G	GGA	GGC	synonymous	protein_coding	G	1338	G	Calx-beta domain-containing protein
+NZ_CP009977_1187150_A_C_0.0	PN96_RS05545	>	T2197P	ACC	CCC	missense	protein_coding	T	2197	P	Calx-beta domain-containing protein
+NZ_CP009977_1187158_CAGCA...GACGG (243 bp)__-243.0	PN96_RS05545	>	δPN96_RS20380, ΔPN96_RS05545, δPN96_RS20375			large_deletion	protein_coding				Calx-beta domain-containing protein
+NZ_CP009977_1203670_C_T_0.0	PN96_RS05620	<	R85H	CGT	CAT	missense	protein_coding	R	85	H	hypothetical protein
+NZ_CP009977_1203803_C_T_0.0	PN96_RS05620	<	D41N	GAC	AAC	missense	protein_coding	D	41	N	hypothetical protein
+NZ_CP009977_1204957_C_A_0.0	PN96_RS05625/rsmF	>/<				intergenic	intergenic				S1 RNA-binding domain-containing protein/16S rRNA (cytosine(1407)-C(5))-methyltransferase RsmF
+NZ_CP009977_1210418_G_A_0.0	PN96_RS05640	<	S104L	TCG	TTG	missense	protein_coding	S	104	L	paraquat-inducible protein A
+NZ_CP009977_1211171_T_G_0.0	PN96_RS05645	<	D461A	GAT	GCT	missense	protein_coding	D	461	A	ABC transporter ATP-binding protein
+NZ_CP009977_1226268__TTT_3.0	pyrD/PN96_RS05690	>/>				intergenic	intergenic				quinone-dependent dihydroorotate dehydrogenase/cell division protein ZapC
+NZ_CP009977_1226268__T_1.0	pyrD/PN96_RS05690	>/>				intergenic	intergenic				quinone-dependent dihydroorotate dehydrogenase/cell division protein ZapC
+NZ_CP009977_1226388_C_T_0.0	PN96_RS05690	>	D6D	GAC	GAT	synonymous	protein_coding	D	6	D	cell division protein ZapC
+NZ_CP009977_1231974_G_A_0.0	PN96_RS05710	>	A94T	GCA	ACA	missense	protein_coding	A	94	T	DUF3466 family protein
+NZ_CP009977_1232134_C_T_0.0	PN96_RS05710	>	P147L	CCT	CTT	missense	protein_coding	P	147	L	DUF3466 family protein
+NZ_CP009977_1232533_A_G_0.0	PN96_RS05710	>	D280G	GAC	GGC	missense	protein_coding	D	280	G	DUF3466 family protein
+NZ_CP009977_1232628_T_G_0.0	PN96_RS05710	>	Y312D	TAC	GAC	missense	protein_coding	Y	312	D	DUF3466 family protein
+NZ_CP009977_1233070_C_T_0.0	PN96_RS05710	>	S459L	TCA	TTA	missense	protein_coding	S	459	L	DUF3466 family protein
+NZ_CP009977_1235945__TGTCA...TCGAC (33 bp)_33.0	PN96_RS05725	<	A72::33	GCG	CGG	aa_indel	protein_coding	A	72	::33	Lon protease family protein
+NZ_CP009977_1243310_G_A_0.0	PN96_RS24240/PN96_RS05800	</<				intergenic	intergenic				frameshifted%3B internal stop%3B incomplete%3B partial in the middle of a contig%3B missing N-terminus/ATP-binding protein
+NZ_CP009977_1246020_C_T_0.0	PN96_RS05805	<	S180N	AGC	AAC	missense	protein_coding	S	180	N	FIST signal transduction protein
+NZ_CP009977_1253386_C_A_0.0	PN96_RS05840	>	A765A	GCC	GCA	synonymous	protein_coding	A	765	A	heavy metal translocating P-type ATPase metal-binding domain-containing protein
+NZ_CP009977_1254439_C_A_0.0	PN96_RS05855	>	R10S	CGT	AGT	missense	protein_coding	R	10	S	FNR family transcription factor
+NZ_CP009977_1254464_T_C_0.0	PN96_RS05855	>	I18T	ATT	ACT	missense	protein_coding	I	18	T	FNR family transcription factor
+NZ_CP009977_1254476_A_G_0.0	PN96_RS05855	>	D22G	GAT	GGT	missense	protein_coding	D	22	G	FNR family transcription factor
+NZ_CP009977_1254604_C_T_0.0	PN96_RS05855	>	L65F	CTT	TTT	missense	protein_coding	L	65	F	FNR family transcription factor
+NZ_CP009977_1254650_C_T_0.0	PN96_RS05855	>	T80I	ACA	ATA	missense	protein_coding	T	80	I	FNR family transcription factor
+NZ_CP009977_1254872_A_C_0.0	PN96_RS05855	>	D154A	GAT	GCT	missense	protein_coding	D	154	A	FNR family transcription factor
+NZ_CP009977_1254968_T_G_0.0	PN96_RS05855	>	F186C	TTT	TGT	missense	protein_coding	F	186	C	FNR family transcription factor
+NZ_CP009977_1257757__AGGCA...TTCAT (26 bp)_26.0	PN96_RS05870	<	Y130::26	TAT	ATG	frameshift	protein_coding	Y	130	::26	DUF2987 domain-containing protein
+NZ_CP009977_1260153_T_C_0.0	potA	>	L204P	CTG	CCG	missense	protein_coding	L	204	P	spermidine/putrescine ABC transporter ATP-binding protein PotA
+NZ_CP009977_1260683_T_G_0.0	potA	>	W381G	TGG	GGG	missense	protein_coding	W	381	G	spermidine/putrescine ABC transporter ATP-binding protein PotA
+NZ_CP009977_1262318_AAAGT__-5.0	potC	>	K254Δ5	AAA	AAA	frameshift	protein_coding	K	254	Δ5	spermidine/putrescine ABC transporter permease PotC
+NZ_CP009977_1271515_A_G_0.0	PN96_RS05935	<	G228G	GGT	GGC	synonymous	protein_coding	G	228	G	formate dehydrogenase subunit gamma
+NZ_CP009977_1290540_CGGAA...CTCTC (24 bp)__-24.0	PN96_RS06015	>	P344Δ24	CCG	CTT	aa_indel	protein_coding	P	344	Δ24	bifunctional molybdopterin-guanine dinucleotide biosynthesis adaptor protein MobB/molybdopterin molybdotransferase MoeA
+NZ_CP009977_1292839_C_T_0.0	nagK	<	G178R	GGA	AGA	missense	protein_coding	G	178	R	N-acetylglucosamine kinase
+NZ_CP009977_1294968_C_T_0.0	PN96_RS06040	>	H178H	CAC	CAT	synonymous	protein_coding	H	178	H	sterol desaturase family protein
+NZ_CP009977_1298841_G_A_0.0	PN96_RS06065	<	A68V	GCG	GTG	missense	protein_coding	A	68	V	DUF3802 family protein
+NZ_CP009977_1308159_A_G_0.0	PN96_RS06115	<	S350P	TCG	CCG	missense	protein_coding	S	350	P	BCCT family transporter
+NZ_CP009977_1315070_G_A_0.0	hrpA/PN96_RS06135	</>				intergenic	intergenic				ATP-dependent RNA helicase HrpA/FMN-dependent NADH-azoreductase
+NZ_CP009977_1318567_A_C_0.0	PN96_RS06150	>	Q551P	CAA	CCA	missense	protein_coding	Q	551	P	alkaline phosphatase D family protein
+NZ_CP009977_1320784_G_C_0.0	PN96_RS06165	>	V71V	GTG	GTC	synonymous	protein_coding	V	71	V	DUF2760 domain-containing protein
+NZ_CP009977_1322942_A_C_0.0	PN96_RS06170	>	D580A	GAT	GCT	missense	protein_coding	D	580	A	Hsp70 family protein
+NZ_CP009977_1334739_T_C_0.0	PN96_RS06215	<	T17T	ACA	ACG	synonymous	protein_coding	T	17	T	aromatic amino acid transport family protein
+NZ_CP009977_1336191_ATGTT...TACAC (55 bp)__-55.0	PN96_RS06225	>	M19Δ55	ATG	CTT	frameshift	protein_coding	M	19	Δ55	LysR family transcriptional regulator
+NZ_CP009977_1336203_AC__-2.0	PN96_RS06225	>	T23Δ2	ACA	ACA	frameshift	protein_coding	T	23	Δ2	LysR family transcriptional regulator
+NZ_CP009977_1336278_C_A_0.0	PN96_RS06225	>	R48S	CGT	AGT	missense	protein_coding	R	48	S	LysR family transcriptional regulator
+NZ_CP009977_1336573_G_A_0.0	PN96_RS06225	>	G146D	GGT	GAT	missense	protein_coding	G	146	D	LysR family transcriptional regulator
+NZ_CP009977_1336710_CTGACGATTG__-10.0	PN96_RS06225	>	L192Δ10	CTG	AAG	frameshift	protein_coding	L	192	Δ10	LysR family transcriptional regulator
+NZ_CP009977_1336758_A_C_0.0	PN96_RS06225	>	K208Q	AAA	CAA	missense	protein_coding	K	208	Q	LysR family transcriptional regulator
+NZ_CP009977_1336777_A_C_0.0	PN96_RS06225	>	Y214S	TAC	TCC	missense	protein_coding	Y	214	S	LysR family transcriptional regulator
+NZ_CP009977_1336828_G_C_0.0	PN96_RS06225	>	R231P	CGC	CCC	missense	protein_coding	R	231	P	LysR family transcriptional regulator
+NZ_CP009977_1336843_G_A_0.0	PN96_RS06225	>	G236E	GGA	GAA	missense	protein_coding	G	236	E	LysR family transcriptional regulator
+NZ_CP009977_1336948_C_T_0.0	PN96_RS06225	>	P271L	CCG	CTG	missense	protein_coding	P	271	L	LysR family transcriptional regulator
+NZ_CP009977_1337139_G_A_0.0	PN96_RS06225/PN96_RS06230	>/<				intergenic	intergenic				LysR family transcriptional regulator/response regulator
+NZ_CP009977_1337176_TCTTA...AAACG (91 bp)__-91.0	PN96_RS06225/PN96_RS06230	>/<				intergenic	intergenic				LysR family transcriptional regulator/response regulator
+NZ_CP009977_1337194_G_A_0.0	PN96_RS06225/PN96_RS06230	>/<				intergenic	intergenic				LysR family transcriptional regulator/response regulator
+NZ_CP009977_1343181_A_T_0.0	PN96_RS06255	<	A23A	GCT	GCA	synonymous	protein_coding	A	23	A	urease accessory protein UreF
+NZ_CP009977_1343672_A_C_0.0	ureE	<	A22A	GCT	GCG	synonymous	protein_coding	A	22	A	urease accessory protein UreE
+NZ_CP009977_1345187_T_G_0.0	ureC	<	I96L	ATC	CTC	missense	protein_coding	I	96	L	urease subunit alpha
+NZ_CP009977_1354106_G_A_0.0	PN96_RS06310	>	Q302Q	CAG	CAA	synonymous	protein_coding	Q	302	Q	ATP-binding protein
+NZ_CP009977_1354118_T_C_0.0	PN96_RS06310	>	N306N	AAT	AAC	synonymous	protein_coding	N	306	N	ATP-binding protein
+NZ_CP009977_1372486_T_C_0.0	PN96_RS06395	<	D464G	GAC	GGC	missense	protein_coding	D	464	G	gamma-glutamyltransferase family protein
+NZ_CP009977_1380411_A_C_0.0	PN96_RS06430/PN96_RS06435	>/>				intergenic	intergenic				PAS factor family protein/DUF4255 domain-containing protein
+NZ_CP009977_1382803_G_A_0.0	PN96_RS06445	>	G211D	GGT	GAT	missense	protein_coding	G	211	D	phage tail sheath C-terminal domain-containing protein
+NZ_CP009977_1394395_C_T_0.0	PN96_RS06495	>	T405M	ACG	ATG	missense	protein_coding	T	405	M	hypothetical protein
+NZ_CP009977_1400252___0.0	PN96_RS06505	>	reversion	TCT	TCT	reversion	protein_coding	S	297	S	hypothetical protein
+NZ_CP009977_1400252__TCTAGT_6.0	PN96_RS06505	>	S297::6	TCT	TCT	aa_indel	protein_coding	S	297	::6	hypothetical protein
+NZ_CP009977_1400252_TCTAGT__-6.0	PN96_RS06505	>	S297Δ6	TCT	TCT	aa_indel	protein_coding	S	297	Δ6	hypothetical protein
+NZ_CP009977_1400258__TCTAGT_6.0	PN96_RS06505	>	S299::6	TCT	TCT	aa_indel	protein_coding	S	299	::6	hypothetical protein
+NZ_CP009977_1401436_A_G_0.0	PN96_RS06505	>	T691T	ACA	ACG	synonymous	protein_coding	T	691	T	hypothetical protein
+NZ_CP009977_1401483_G_A_0.0	PN96_RS06505	>	G707E	GGA	GAA	missense	protein_coding	G	707	E	hypothetical protein
+NZ_CP009977_1409101_C_T_0.0	hcaC	>	A37V	GCG	GTG	missense	protein_coding	A	37	V	3-phenylpropionate/cinnamic acid dioxygenase ferredoxin subunit
+NZ_CP009977_1425563_A_C_0.0	panF	>	S431R	AGC	CGC	missense	protein_coding	S	431	R	sodium/pantothenate symporter
+NZ_CP009977_1438250_T_C_0.0	PN96_RS06665	<	A302A	GCA	GCG	synonymous	protein_coding	A	302	A	sugar ABC transporter ATP-binding protein
+NZ_CP009977_1450461_T_C_0.0	PN96_RS06715/PN96_RS06720	</>				intergenic	intergenic				MFS transporter/frameshifted%3B incomplete%3B partial in the middle of a contig%3B missing N-terminus
+NZ_CP009977_1456156_G_A_0.0	PN96_RS06745	<				noncoding	tRNA				tRNA-Val
+NZ_CP009977_1460451_G_A_0.0	PN96_RS06770	<	H43Y	CAT	TAT	missense	protein_coding	H	43	Y	homogentisate 1%2C2-dioxygenase
+NZ_CP009977_1463813_A_T_0.0	PN96_RS06785	>	P117P	CCA	CCT	synonymous	protein_coding	P	117	P	hypothetical protein
+NZ_CP009977_1465456_A_C_0.0	PN96_RS06795	>	T49P	ACC	CCC	missense	protein_coding	T	49	P	iron ABC transporter permease
+NZ_CP009977_1466926_A_G_0.0	PN96_RS06800	>	Y188C	TAC	TGC	missense	protein_coding	Y	188	C	ABC transporter ATP-binding protein
+NZ_CP009977_1478525_GCATC...GCTTG (171 bp)__-171.0	PN96_RS06875	>	ΔPN96_RS06875, ΔPN96_RS21655			large_deletion	protein_coding				MFS transporter
+NZ_CP009977_1487929_C_G_0.0	cobT	<	L202F	TTG	TTC	missense	protein_coding	L	202	F	nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+NZ_CP009977_1488362_A_C_0.0	cobT	<	F58C	TTC	TGC	missense	protein_coding	F	58	C	nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+NZ_CP009977_1488723_G_T_0.0	PN96_RS06930	<	Q148K	CAA	AAA	missense	protein_coding	Q	148	K	flavin reductase family protein
+NZ_CP009977_1490266_C_A_0.0	PN96_RS06935/PN96_RS06940	>/>				intergenic	intergenic				NAD(P)H-binding protein/L-cystine transporter
+NZ_CP009977_1490268_G_A_0.0	PN96_RS06935/PN96_RS06940	>/>				intergenic	intergenic				NAD(P)H-binding protein/L-cystine transporter
+NZ_CP009977_1490271_C_T_0.0	PN96_RS06935/PN96_RS06940	>/>				intergenic	intergenic				NAD(P)H-binding protein/L-cystine transporter
+NZ_CP009977_1493828_C_A_0.0	PN96_RS06955	<	E144D	GAG	GAT	missense	protein_coding	E	144	D	bifunctional 2-polyprenyl-6-hydroxyphenol methylase/3-demethylubiquinol 3-O-methyltransferase UbiG
+NZ_CP009977_1505798_A_G_0.0	PN96_RS06995	<	W115R	TGG	CGG	missense	protein_coding	W	115	R	DUF2163 domain-containing protein
+NZ_CP009977_1525812_C_T_0.0	PN96_RS07120	<	W208*	TGG	TGA	nonsense	protein_coding	W	208	*	helix-turn-helix domain-containing protein
+NZ_CP009977_1528687_G_A_0.0	PN96_RS23665	>	G83S	GGC	AGC	missense	protein_coding	G	83	S	hypothetical protein
+NZ_CP009977_1529036_C_T_0.0	PN96_RS23665/PN96_RS07145	>/>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_1530461_A_C_0.0	PN96_RS07160	>	N7H	AAC	CAC	missense	protein_coding	N	7	H	AlpA family transcriptional regulator
+NZ_CP009977_1537662_C_T_0.0	PN96_RS07200	>	L5F	CTC	TTC	missense	protein_coding	L	5	F	LrgB family protein
+NZ_CP009977_1554237_C_T_0.0	rplT	<	R13H	CGT	CAT	missense	protein_coding	R	13	H	50S ribosomal protein L20
+NZ_CP009977_1559257_T_C_0.0	PN96_RS07295/hutC	</>				intergenic	intergenic				sporulation protein/histidine utilization repressor
+NZ_CP009977_1563690_GATTT...CGCTG (33 bp)__-33.0	PN96_RS07320	<	P303Δ33	CCA	CAG	aa_indel	protein_coding	P	303	Δ33	glutathione S-transferase family protein
+NZ_CP009977_1571848_G_C_0.0	PN96_RS07350	>	V203L	GTT	CTT	missense	protein_coding	V	203	L	DUF2786 domain-containing protein
+NZ_CP009977_1574531_A_G_0.0	PN96_RS07365/PN96_RS07370	>/>				intergenic	intergenic				hypothetical protein/SulA-like leucine-rich domain-containing protein
+NZ_CP009977_1574570_A_G_0.0	PN96_RS07370	>	L3L	CTA	CTG	synonymous	protein_coding	L	3	L	SulA-like leucine-rich domain-containing protein
+NZ_CP009977_1574882_G_T_0.0	PN96_RS07370	>	M107I	ATG	ATT	missense	protein_coding	M	107	I	SulA-like leucine-rich domain-containing protein
+NZ_CP009977_1588832__ACATTTAATTA_11.0	PN96_RS07420/trxB_1	</>				intergenic	intergenic				2OG-Fe dioxygenase family protein/thioredoxin-disulfide reductase
+NZ_CP009977_1590002_A_G_0.0	trxB_1	>	V281V	GTA	GTG	synonymous	protein_coding	V	281	V	thioredoxin-disulfide reductase
+NZ_CP009977_1592162_G_A_0.0	cydC	>	A54T	GCG	ACG	missense	protein_coding	A	54	T	cysteine/glutathione ABC transporter ATP-binding protein/permease CydC
+NZ_CP009977_1592846_C_T_0.0	cydC	>	L282F	CTT	TTT	missense	protein_coding	L	282	F	cysteine/glutathione ABC transporter ATP-binding protein/permease CydC
+NZ_CP009977_1596369_T_C_0.0	serC/PN96_RS07450	</<				intergenic	intergenic				3-phosphoserine/phosphohydroxythreonine transaminase/DUF945 family protein
+NZ_CP009977_1596632_G_T_0.0	PN96_RS07450	<	L418M	CTG	ATG	missense	protein_coding	L	418	M	DUF945 family protein
+NZ_CP009977_1609205_A_G_0.0	PN96_RS07500	<	V70A	GTG	GCG	missense	protein_coding	V	70	A	iron-containing alcohol dehydrogenase
+NZ_CP009977_1618149_T_C_0.0	nhaA/PN96_RS07535	</<				intergenic	intergenic				Na+/H+ antiporter NhaA/lipocalin-like domain-containing protein
+NZ_CP009977_1618692__T_1.0	PN96_RS07535	<	L245::1	TTA	TAA	frameshift	protein_coding	L	245	::1	lipocalin-like domain-containing protein
+NZ_CP009977_1620943__AACCGATAGACA_12.0	PN96_RS07540	<	L332::12	TTG	TGT	aa_indel	protein_coding	L	332	::12	ABC transporter permease
+NZ_CP009977_1622276_G_A_0.0	PN96_RS07545	<	R105C	CGT	TGT	missense	protein_coding	R	105	C	ABC transporter ATP-binding protein
+NZ_CP009977_1632355_G_A_0.0	PN96_RS07580	>	A480T	GCA	ACA	missense	protein_coding	A	480	T	MtrB/PioB family decaheme-associated outer membrane protein
+NZ_CP009977_1632853_G_A_0.0	PN96_RS07580	>	D646N	GAC	AAC	missense	protein_coding	D	646	N	MtrB/PioB family decaheme-associated outer membrane protein
+NZ_CP009977_1632989_C_T_0.0	PN96_RS07585	<	S216N	AGC	AAC	missense	protein_coding	S	216	N	DUF2913 family protein
+NZ_CP009977_1640196_T_C_0.0	PN96_RS07615	>	D373D	GAT	GAC	synonymous	protein_coding	D	373	D	ATP-binding protein
+NZ_CP009977_1643334_G_A_0.0	ushA/PN96_RS07635	>/>				intergenic	intergenic				bifunctional UDP-sugar hydrolase/5'-nucleotidase UshA/hypothetical protein
+NZ_CP009977_1646441_T_C_0.0	PN96_RS07655	>	G36G	GGT	GGC	synonymous	protein_coding	G	36	G	ABC transporter permease
+NZ_CP009977_1647755_C_T_0.0	PN96_RS07655	>	A474A	GCC	GCT	synonymous	protein_coding	A	474	A	ABC transporter permease
+NZ_CP009977_1655275_G_A_0.0	PN96_RS07690	<	P110S	CCC	TCC	missense	protein_coding	P	110	S	class I SAM-dependent methyltransferase
+NZ_CP009977_1662839_T_A_0.0	vmeI	<	N729Y	AAC	TAC	missense	protein_coding	N	729	Y	efflux RND transporter permease subunit VmeI
+NZ_CP009977_1663759_A_C_0.0	vmeI	<	V422G	GTG	GGG	missense	protein_coding	V	422	G	efflux RND transporter permease subunit VmeI
+NZ_CP009977_1672878_ACGGACGACTTGGGA__-15.0	PN96_RS07765	>	T79Δ15	ACG	CGC	aa_indel	protein_coding	T	79	Δ15	ABC transporter permease subunit
+NZ_CP009977_1673838_A_C_0.0	PN96_RS07770	>	D103A	GAT	GCT	missense	protein_coding	D	103	A	oligopeptide/dipeptide ABC transporter ATP-binding protein
+NZ_CP009977_1674635_C_G_0.0	PN96_RS07775	>	P38R	CCA	CGA	missense	protein_coding	P	38	R	ATP-binding cassette domain-containing protein
+NZ_CP009977_1676907_T_C_0.0	PN96_RS07785/PN96_RS07790	</>				intergenic	intergenic				manganese-dependent inorganic pyrophosphatase/putative manganese transporter
+NZ_CP009977_1677296_G_A_0.0	PN96_RS07790	>	R118Q	CGA	CAA	missense	protein_coding	R	118	Q	putative manganese transporter
+NZ_CP009977_1678604_G_A_0.0	PN96_RS07795	<	A452V	GCT	GTT	missense	protein_coding	A	452	V	glycoside hydrolase family 36 protein
+NZ_CP009977_1678773_G_A_0.0	PN96_RS07795	<	P396S	CCT	TCT	missense	protein_coding	P	396	S	glycoside hydrolase family 36 protein
+NZ_CP009977_1679917_G_T_0.0	PN96_RS07795	<	T14T	ACC	ACA	synonymous	protein_coding	T	14	T	glycoside hydrolase family 36 protein
+NZ_CP009977_1685186_G_A_0.0	PN96_RS07815	>	A219T	GCG	ACG	missense	protein_coding	A	219	T	ABC transporter permease
+NZ_CP009977_1692070_G_A_0.0	lpxH	>	G70S	GGT	AGT	missense	protein_coding	G	70	S	UDP-2%2C3-diacylglucosamine diphosphatase
+NZ_CP009977_1693101_C_T_0.0	PN96_RS07860	>	I134I	ATC	ATT	synonymous	protein_coding	I	134	I	EAL and HDOD domain-containing protein
+NZ_CP009977_1703068_C_T_0.0	PN96_RS07910	>	N253N	AAC	AAT	synonymous	protein_coding	N	253	N	sigma-54-dependent Fis family transcriptional regulator
+NZ_CP009977_1725759_A_G_0.0	bioB/bioA	</>				intergenic	intergenic				biotin synthase BioB/adenosylmethionine--8-amino-7-oxononanoate transaminase
+NZ_CP009977_1725811_T_C_0.0	bioB/bioA	</>				intergenic	intergenic				biotin synthase BioB/adenosylmethionine--8-amino-7-oxononanoate transaminase
+NZ_CP009977_1727742_G_A_0.0	serS	<	D253D	GAC	GAT	synonymous	protein_coding	D	253	D	serine--tRNA ligase
+NZ_CP009977_1733032_C_A_0.0	PN96_RS08040	<	T234T	ACG	ACT	synonymous	protein_coding	T	234	T	DNA translocase FtsK
+NZ_CP009977_1733602_C_A_0.0	PN96_RS08040	<	L44F	TTG	TTT	missense	protein_coding	L	44	F	DNA translocase FtsK
+NZ_CP009977_1734341_G_A_0.0	lrp	<	R14C	CGT	TGT	missense	protein_coding	R	14	C	leucine-responsive transcriptional regulator Lrp
+NZ_CP009977_1739672_A_C_0.0	PN96_RS08070	>	I156L	ATC	CTC	missense	protein_coding	I	156	L	tRNA isopentenyl-2-thiomethyl-A-37 hydroxylase MiaE
+NZ_CP009977_1742060_G_A_0.0	PN96_RS08085	<	A939A	GCC	GCT	synonymous	protein_coding	A	939	A	efflux RND transporter permease subunit
+NZ_CP009977_1747643_A_G_0.0	PN96_RS08095	<	F5L	TTC	CTC	missense	protein_coding	F	5	L	benzoate/H(+) symporter BenE family transporter
+NZ_CP009977_1748899_G_A_0.0	PN96_RS08105	<	L188F	CTT	TTT	missense	protein_coding	L	188	F	ACP S-malonyltransferase
+NZ_CP009977_1764815_A_G_0.0	PN96_RS08170/PN96_RS08175	>/>				intergenic	intergenic				YecA family protein/hypothetical protein
+NZ_CP009977_1765042_A_G_0.0	PN96_RS08175	>	T44A	ACT	GCT	missense	protein_coding	T	44	A	hypothetical protein
+NZ_CP009977_1765144_T_A_0.0	PN96_RS08175	>	C78S	TGC	AGC	missense	protein_coding	C	78	S	hypothetical protein
+NZ_CP009977_1766624_CCA__-3.0	PN96_RS08185	>	H87Δ3	CAC	CAG	aa_indel	protein_coding	H	87	Δ3	methanobactin export MATE transporter MbnM
+NZ_CP009977_1773141_G_T_0.0	nadA	<	P172T	CCA	ACA	missense	protein_coding	P	172	T	quinolinate synthase NadA
+NZ_CP009977_1774217_G_A_0.0	ybgF	<	P130S	CCG	TCG	missense	protein_coding	P	130	S	tol-pal system protein YbgF
+NZ_CP009977_1781526_G_A_0.0	cydA	<	L328L	CTA	TTA	synonymous	protein_coding	L	328	L	cytochrome ubiquinol oxidase subunit I
+NZ_CP009977_1789272_T_C_0.0	cmoB	>	R16R	CGT	CGC	synonymous	protein_coding	R	16	R	tRNA 5-methoxyuridine(34)/uridine 5-oxyacetic acid(34) synthase CmoB
+NZ_CP009977_1790672_CCAAAAG__-7.0	PN96_RS08315	>	P86Δ7	CCA	ATC	frameshift	protein_coding	P	86	Δ7	ATP-dependent zinc protease
+NZ_CP009977_1794307_A_C_0.0	PN96_RS08330	<	V494G	GTA	GGA	missense	protein_coding	V	494	G	GMC family oxidoreductase
+NZ_CP009977_1797732_T_G_0.0	PN96_RS08340	>	D10E	GAT	GAG	missense	protein_coding	D	10	E	AraC family transcriptional regulator
+NZ_CP009977_1799236_C_T_0.0	mukB	<	V1349V	GTG	GTA	synonymous	protein_coding	V	1349	V	chromosome partition protein MukB
+NZ_CP009977_1801464_C_T_0.0	mukB	<	A607T	GCA	ACA	missense	protein_coding	A	607	T	chromosome partition protein MukB
+NZ_CP009977_1816070_T_G_0.0	glgC_1	<	D83A	GAC	GCC	missense	protein_coding	D	83	A	glucose-1-phosphate adenylyltransferase
+NZ_CP009977_1822153_T_G_0.0	PN96_RS08430	<	K123Q	AAA	CAA	missense	protein_coding	K	123	Q	glycine zipper 2TM domain-containing protein
+NZ_CP009977_1855056_A_C_0.0	PN96_RS08585	>	Q220P	CAA	CCA	missense	protein_coding	Q	220	P	PrkA family serine protein kinase
+NZ_CP009977_1858067_AACTCTTTCTT__-11.0	PN96_RS08595	>	N135Δ11	AAC	TAA	frameshift	protein_coding	N	135	Δ11	SpoVR family protein
+NZ_CP009977_1862229_T_G_0.0	msbA	<	I254L	ATC	CTC	missense	protein_coding	I	254	L	lipid A ABC transporter ATP-binding protein/permease MsbA
+NZ_CP009977_1867744_G_A_0.0	lolD	<	L54F	CTT	TTT	missense	protein_coding	L	54	F	lipoprotein-releasing ABC transporter ATP-binding protein LolD
+NZ_CP009977_1873490_C_T_0.0	PN96_RS08655	>	R31C	CGC	TGC	missense	protein_coding	R	31	C	peptidoglycan binding protein CsiV
+NZ_CP009977_1873995_A_G_0.0	PN96_RS08655	>	E199G	GAA	GGA	missense	protein_coding	E	199	G	peptidoglycan binding protein CsiV
+NZ_CP009977_1884994_G_A_0.0	udp	<	I220I	ATC	ATT	synonymous	protein_coding	I	220	I	uridine phosphorylase
+NZ_CP009977_1895190_C_T_0.0	PN96_RS08750	<	E168K	GAG	AAG	missense	protein_coding	E	168	K	cupin domain-containing protein
+NZ_CP009977_1901276_T_C_0.0	PN96_RS08775/PN96_RS08780	</<				intergenic	intergenic				aspartate aminotransferase family protein/glutamine synthetase family protein
+NZ_CP009977_1901907_T_C_0.0	PN96_RS08780	<	K243K	AAA	AAG	synonymous	protein_coding	K	243	K	glutamine synthetase family protein
+NZ_CP009977_1911649_T_G_0.0	PN96_RS08810	<	D46A	GAT	GCT	missense	protein_coding	D	46	A	hypothetical protein
+NZ_CP009977_1914450_G_A_0.0	PN96_RS08835	>	A39T	GCA	ACA	missense	protein_coding	A	39	T	hypothetical protein
+NZ_CP009977_1917630_T__-1.0	PN96_RS08840	<	K407Δ1	AAA	AAT	frameshift	protein_coding	K	407	Δ1	ATP-binding protein
+NZ_CP009977_1920751_G_A_0.0	csy3	<	Y125Y	TAC	TAT	synonymous	protein_coding	Y	125	Y	type I-F CRISPR-associated protein Csy3
+NZ_CP009977_1921651_G_A_0.0	PN96_RS08855	<	R529W	CGG	TGG	missense	protein_coding	R	529	W	type I-F CRISPR-associated protein Csy2
+NZ_CP009977_1926797_T_C_0.0	PN96_RS08880	<	S193S	TCA	TCG	synonymous	protein_coding	S	193	S	hypothetical protein
+NZ_CP009977_1932613_A__-1.0	PN96_RS08910/PN96_RS08915	</>				intergenic	intergenic				hypothetical protein/DNA base-flipping protein
+NZ_CP009977_1943820_A_G_0.0	PN96_RS08980/PN96_RS08985	</>				intergenic	intergenic				Tim44 domain-containing protein/TetR/AcrR family transcriptional regulator
+NZ_CP009977_1943823_GTGA__-4.0	PN96_RS08980/PN96_RS08985	</>				intergenic	intergenic				Tim44 domain-containing protein/TetR/AcrR family transcriptional regulator
+NZ_CP009977_1943990_CTAACATGATCG__-12.0	PN96_RS08985	>	A38Δ12	GCT	GGT	aa_indel	protein_coding	A	38	Δ12	TetR/AcrR family transcriptional regulator
+NZ_CP009977_1944211_CATAACATGAACG__-13.0	PN96_RS08985	>	H112Δ13	CAT	GCG	frameshift	protein_coding	H	112	Δ13	TetR/AcrR family transcriptional regulator
+NZ_CP009977_1944443_T_A_0.0	PN96_RS08985	>	L189Q	CTA	CAA	missense	protein_coding	L	189	Q	TetR/AcrR family transcriptional regulator
+NZ_CP009977_1954176__TAGCCAGT_8.0	PN96_RS09030	<	N268::8	AAC	ACT	frameshift	protein_coding	N	268	::8	isochorismate synthase MenF
+NZ_CP009977_1962724_C_T_0.0	lon	<	R772Q	CGA	CAA	missense	protein_coding	R	772	Q	endopeptidase La
+NZ_CP009977_1973188_C_A_0.0	PN96_RS09115	<	G234V	GGT	GTT	missense	protein_coding	G	234	V	TRAP transporter large permease
+NZ_CP009977_1973736_A_C_0.0	PN96_RS09115	<	F51L	TTT	TTG	missense	protein_coding	F	51	L	TRAP transporter large permease
+NZ_CP009977_1979668_A_C_0.0	PN96_RS09145	<	I170M	ATT	ATG	missense	protein_coding	I	170	M	ABC transporter substrate-binding protein
+NZ_CP009977_1982948_T_C_0.0	PN96_RS09160	<	I387V	ATT	GTT	missense	protein_coding	I	387	V	protein adenylyltransferase SelO
+NZ_CP009977_1997835_G_A_0.0	PN96_RS09205	<	A826V	GCA	GTA	missense	protein_coding	A	826	V	enterobactin synthase subunit F
+NZ_CP009977_2012678_G_A_0.0	minD	>	A132T	GCG	ACG	missense	protein_coding	A	132	T	septum site-determining protein MinD
+NZ_CP009977_2012869_T_A_0.0	minD	>	S195R	AGT	AGA	missense	protein_coding	S	195	R	septum site-determining protein MinD
+NZ_CP009977_2012942_G_A_0.0	minD	>	A220T	GCA	ACA	missense	protein_coding	A	220	T	septum site-determining protein MinD
+NZ_CP009977_2016397_C_T_0.0	fadD/PN96_RS09290	</<				intergenic	intergenic				long-chain-fatty-acid--CoA ligase FadD/alpha/beta hydrolase
+NZ_CP009977_2022182_G_A_0.0	purU_1/PN96_RS09320	>/>				intergenic	intergenic				formyltetrahydrofolate deformylase/trypsin-like serine protease
+NZ_CP009977_2022743_C_T_0.0	PN96_RS09320	>	T170T	ACC	ACT	synonymous	protein_coding	T	170	T	trypsin-like serine protease
+NZ_CP009977_2032059_G_A_0.0	PN96_RS09360	<	L824L	CTA	TTA	synonymous	protein_coding	L	824	L	helix-turn-helix domain-containing protein
+NZ_CP009977_2042121_G_A_0.0	sucA	<	R518R	CGC	CGT	synonymous	protein_coding	R	518	R	2-oxoglutarate dehydrogenase E1 component
+NZ_CP009977_2047040_CTTT__-4.0	sdhC	<	K9Δ4	AAG	AGT	frameshift	protein_coding	K	9	Δ4	succinate dehydrogenase cytochrome b556 subunit
+NZ_CP009977_2049342_C_T_0.0	PN96_RS09425	<	K81K	AAG	AAA	synonymous	protein_coding	K	81	K	Nif3-like dinuclear metal center hexameric protein
+NZ_CP009977_2065733_A_G_0.0	asnB	>	E467E	GAA	GAG	synonymous	protein_coding	E	467	E	asparagine synthase B
+NZ_CP009977_2066189_G_A_0.0	rfaH	<	Q126*	CAG	TAG	nonsense	protein_coding	Q	126	*	transcription/translation regulatory transformer protein RfaH
+NZ_CP009977_2066542_T_G_0.0	rfaH	<	Y8S	TAT	TCT	missense	protein_coding	Y	8	S	transcription/translation regulatory transformer protein RfaH
+NZ_CP009977_2067018_A_G_0.0	PN96_RS09505	>	T43A	ACA	GCA	missense	protein_coding	T	43	A	peptide MFS transporter
+NZ_CP009977_2072483__T_1.0	htpG/PN96_RS09525	</>				intergenic	intergenic				molecular chaperone HtpG/transcriptional regulator
+NZ_CP009977_2072511_CCGGC...CCTAC (37 bp)__-37.0	htpG/PN96_RS09525	</>				intergenic	intergenic				molecular chaperone HtpG/transcriptional regulator
+NZ_CP009977_2073218_A_C_0.0	PN96_RS09525	>	Q202P	CAA	CCA	missense	protein_coding	Q	202	P	transcriptional regulator
+NZ_CP009977_2073317_A_C_0.0	PN96_RS09525	>	E235A	GAA	GCA	missense	protein_coding	E	235	A	transcriptional regulator
+NZ_CP009977_2073326_T_G_0.0	PN96_RS09525	>	V238G	GTT	GGT	missense	protein_coding	V	238	G	transcriptional regulator
+NZ_CP009977_2073674_G_A_0.0	PN96_RS09530	>	R58H	CGT	CAT	missense	protein_coding	R	58	H	regulatory protein ToxS
+NZ_CP009977_2073718_G_A_0.0	PN96_RS09530	>	E73K	GAA	AAA	missense	protein_coding	E	73	K	regulatory protein ToxS
+NZ_CP009977_2073836_C_A_0.0	PN96_RS09530	>	P112Q	CCG	CAG	missense	protein_coding	P	112	Q	regulatory protein ToxS
+NZ_CP009977_2073958_G_A_0.0	PN96_RS09530	>	E153K	GAG	AAG	missense	protein_coding	E	153	K	regulatory protein ToxS
+NZ_CP009977_2075678_A_G_0.0	yfcE	<	V24V	GTT	GTC	synonymous	protein_coding	V	24	V	phosphodiesterase
+NZ_CP009977_2084393_CCCGCTTTA__-9.0	PN96_RS09605	<	G68Δ9	GGT	ATA	aa_indel	protein_coding	G	68	Δ9	DUF2799 domain-containing protein
+NZ_CP009977_2086955_G_A_0.0	ligA	<	I553I	ATC	ATT	synonymous	protein_coding	I	553	I	NAD-dependent DNA ligase LigA
+NZ_CP009977_2090126_C_T_0.0	cysZ	>	L78F	CTC	TTC	missense	protein_coding	L	78	F	sulfate transporter CysZ
+NZ_CP009977_2106425_G_A_0.0	flgD	<	A189V	GCG	GTG	missense	protein_coding	A	189	V	flagellar hook assembly protein FlgD
+NZ_CP009977_2111885_GGCCA...TGCTC (31 bp)__-31.0	flgP	<	R75Δ31	CGA	GAG	frameshift	protein_coding	R	75	Δ31	flagellar assembly lipoprotein FlgP
+NZ_CP009977_2114696_GATTA__-5.0	PN96_RS09765	>	R80Δ5	AGA	ACC	frameshift	protein_coding	R	80	Δ5	hypothetical protein
+NZ_CP009977_2121772_G_A_0.0	PN96_RS09790	<	T169M	ACG	ATG	missense	protein_coding	T	169	M	oligogalacturonate-specific porin KdgM family protein
+NZ_CP009977_2121933_T_G_0.0	PN96_RS09790	<	E115D	GAA	GAC	missense	protein_coding	E	115	D	oligogalacturonate-specific porin KdgM family protein
+NZ_CP009977_2123818_T_C_0.0	PN96_RS09795/PN96_RS09800	>/<				intergenic	intergenic				TraB/GumN family protein/tRNA-Pro
+NZ_CP009977_2140100_A_T_0.0	PN96_RS09925/PN96_RS09930	>/>				intergenic	intergenic				tRNA-Leu/tRNA-Gln
+NZ_CP009977_2140107__T_1.0	PN96_RS09925/PN96_RS09930	>/>				intergenic	intergenic				tRNA-Leu/tRNA-Gln
+NZ_CP009977_2140109__T_1.0	PN96_RS09925/PN96_RS09930	>/>				intergenic	intergenic				tRNA-Leu/tRNA-Gln
+NZ_CP009977_2140123_T_C_0.0	PN96_RS09925/PN96_RS09930	>/>				intergenic	intergenic				tRNA-Leu/tRNA-Gln
+NZ_CP009977_2140127_G_T_0.0	PN96_RS09930	>				noncoding	tRNA				tRNA-Gln
+NZ_CP009977_2140364_A_G_0.0	PN96_RS09935/PN96_RS09940	>/>				intergenic	intergenic				tRNA-Leu/tRNA-Gln
+NZ_CP009977_2143248_G_A_0.0	PN96_RS09995/miaB	</>				intergenic	intergenic				2-octaprenyl-3-methyl-6-methoxy-1%2C4-benzoquinol hydroxylase/tRNA (N6-isopentenyl adenosine(37)-C2)-methylthiotransferase MiaB
+NZ_CP009977_2152429_C_T_0.0	lptE	>	H25Y	CAC	TAC	missense	protein_coding	H	25	Y	LPS assembly lipoprotein LptE
+NZ_CP009977_2154945_G_A_0.0	mrdA	>	V38I	GTC	ATC	missense	protein_coding	V	38	I	penicillin-binding protein 2
+NZ_CP009977_2155443_A_C_0.0	mrdA	>	T204P	ACC	CCC	missense	protein_coding	T	204	P	penicillin-binding protein 2
+NZ_CP009977_2155945_G_A_0.0	mrdA	>	R371H	CGC	CAC	missense	protein_coding	R	371	H	penicillin-binding protein 2
+NZ_CP009977_2156172_T_C_0.0	mrdA	>	Y447H	TAT	CAT	missense	protein_coding	Y	447	H	penicillin-binding protein 2
+NZ_CP009977_2156511_C_G_0.0	mrdA	>	L560V	CTG	GTG	missense	protein_coding	L	560	V	penicillin-binding protein 2
+NZ_CP009977_2156539_A_G_0.0	mrdA	>	D569G	GAT	GGT	missense	protein_coding	D	569	G	penicillin-binding protein 2
+NZ_CP009977_2156632_A_G_0.0	mrdA	>	N600S	AAC	AGC	missense	protein_coding	N	600	S	penicillin-binding protein 2
+NZ_CP009977_2176800_G_T_0.0	PN96_RS10150	>	R550L	CGC	CTC	missense	protein_coding	R	550	L	tetratricopeptide repeat protein
+NZ_CP009977_2184047_T_C_0.0	PN96_RS10185	<	E181E	GAA	GAG	synonymous	protein_coding	E	181	E	transcriptional regulator GcvA
+NZ_CP009977_2186136_T_C_0.0	thiI	<	K199E	AAG	GAG	missense	protein_coding	K	199	E	tRNA uracil 4-sulfurtransferase ThiI
+NZ_CP009977_2186582_A_T_0.0	thiI	<	I50N	ATT	AAT	missense	protein_coding	I	50	N	tRNA uracil 4-sulfurtransferase ThiI
+NZ_CP009977_2201223_G_A_0.0	crl	<	Q100*	CAA	TAA	nonsense	protein_coding	Q	100	*	sigma factor-binding protein Crl
+NZ_CP009977_2207702_T_C_0.0	PN96_RS10300	<	I131V	ATT	GTT	missense	protein_coding	I	131	V	DUF3332 domain-containing protein
+NZ_CP009977_2229075_T_A_0.0	dnaK	<	P255P	CCA	CCT	synonymous	protein_coding	P	255	P	molecular chaperone DnaK
+NZ_CP009977_2246173_G_A_0.0	PN96_RS10455	<	P14S	CCT	TCT	missense	protein_coding	P	14	S	helix-turn-helix domain-containing protein
+NZ_CP009977_2249436_C_A_0.0	rhaB	>	L167I	CTC	ATC	missense	protein_coding	L	167	I	rhamnulokinase
+NZ_CP009977_2249665_C_T_0.0	rhaB	>	T243M	ACG	ATG	missense	protein_coding	T	243	M	rhamnulokinase
+NZ_CP009977_2251960_C_T_0.0	rhaD	>	R77C	CGT	TGT	missense	protein_coding	R	77	C	rhamnulose-1-phosphate aldolase
+NZ_CP009977_2253829_A_G_0.0	PN96_RS10490	>	D26G	GAC	GGC	missense	protein_coding	D	26	G	bifunctional GNAT family N-acetyltransferase/carbon-nitrogen hydrolase family protein
+NZ_CP009977_2256095_G_A_0.0	PN96_RS10495/PN96_RS10500	>/>				intergenic	intergenic				DedA family protein/Na+/H+ antiporter NhaC family protein
+NZ_CP009977_2259952_T_G_0.0	PN96_RS10510/PN96_RS10515	</<				intergenic	intergenic				aspartate aminotransferase family protein/O-acetylhomoserine aminocarboxypropyltransferase/cysteine synthase family protein
+NZ_CP009977_2262220_C_A_0.0	PN96_RS10520	<	E44D	GAG	GAT	missense	protein_coding	E	44	D	LysR substrate-binding domain-containing protein
+NZ_CP009977_2264437_T_C_0.0	PN96_RS10530	>	V143A	GTC	GCC	missense	protein_coding	V	143	A	sodium:alanine symporter family protein
+NZ_CP009977_2267616_G_A_0.0	PN96_RS10540	<	G62G	GGC	GGT	synonymous	protein_coding	G	62	G	M20 aminoacylase family protein
+NZ_CP009977_2294767_C_A_0.0	hscA	<	R37L	CGC	CTC	missense	protein_coding	R	37	L	Fe-S protein assembly chaperone HscA
+NZ_CP009977_2310206_G_A_0.0	aceB	<	L317L	CTA	TTA	synonymous	protein_coding	L	317	L	malate synthase A
+NZ_CP009977_2317279_A_G_0.0	pstA_1	<	L446S	TTA	TCA	missense	protein_coding	L	446	S	phosphate ABC transporter permease PstA
+NZ_CP009977_2323641_T_C_0.0	ppx	>	C168C	TGT	TGC	synonymous	protein_coding	C	168	C	exopolyphosphatase
+NZ_CP009977_2326298_A_G_0.0	phoR	<	S214S	TCT	TCC	synonymous	protein_coding	S	214	S	phosphate regulon sensor histidine kinase PhoR
+NZ_CP009977_2327262_G_A_0.0	phoB	<	G136G	GGC	GGT	synonymous	protein_coding	G	136	G	phosphate regulon transcriptional regulator PhoB
+NZ_CP009977_2328600_C_A_0.0	rdgC	>	Q236K	CAA	AAA	missense	protein_coding	Q	236	K	recombination-associated protein RdgC
+NZ_CP009977_2330952_T_G_0.0	PN96_RS10820	<	E11A	GAG	GCG	missense	protein_coding	E	11	A	hypothetical protein
+NZ_CP009977_2330952_TC_GA_0.0	PN96_RS10820	<	E11::0	GAG	ATC	aa_indel	protein_coding	E	11	::0	hypothetical protein
+NZ_CP009977_2330953_C_A_0.0	PN96_RS10820	<	E11*	GAG	TAG	nonsense	protein_coding	E	11	*	hypothetical protein
+NZ_CP009977_2333156_A_C_0.0	PN96_RS10840	<				noncoding	tRNA				tRNA-Asp
+NZ_CP009977_2336164_C_T_0.0	PN96_RS10850	<				noncoding	rRNA				23S ribosomal RNA
+NZ_CP009977_2347937_T_C_0.0	pgeF	<	D86G	GAT	GGT	missense	protein_coding	D	86	G	peptidoglycan editing factor PgeF
+NZ_CP009977_2358782_C_T_0.0	ettA/PN96_RS10955	>/>				intergenic	intergenic				energy-dependent translational throttle protein EttA/M23 family metallopeptidase
+NZ_CP009977_2363067_C_A_0.0	nagZ	<	E186D	GAG	GAT	missense	protein_coding	E	186	D	beta-N-acetylhexosaminidase
+NZ_CP009977_2364592_G_A_0.0	PN96_RS10975	>	L293L	CTG	CTA	synonymous	protein_coding	L	293	L	anhydro-N-acetylmuramic acid kinase
+NZ_CP009977_2379892__ACGAC_5.0	PN96_RS11045	<	A13::5	GCT	CTG	frameshift	protein_coding	A	13	::5	metalloregulator ArsR/SmtB family transcription factor
+NZ_CP009977_2379939_C_G_0.0	PN96_RS11045/nhaR	</<				intergenic	intergenic				metalloregulator ArsR/SmtB family transcription factor/transcriptional activator NhaR
+NZ_CP009977_2382453_C_T_0.0	PN96_RS11055	>	L321L	CTG	TTG	synonymous	protein_coding	L	321	L	Na/Pi symporter
+NZ_CP009977_2392401_C_T_0.0	PN96_RS11105	<	G48D	GGT	GAT	missense	protein_coding	G	48	D	hypothetical protein
+NZ_CP009977_2394596_T_G_0.0	vpsR/lysS	</<				intergenic	intergenic				Not actually a response regulator%2C but instead a cyclic-di-GMP-binding transcription factor./lysine--tRNA ligase
+NZ_CP009977_2397076_C_T_0.0	prfB	<	G78R	GGA	AGA	missense	protein_coding	G	78	R	peptide chain release factor 2
+NZ_CP009977_2400069_C_T_0.0	dsbC/xerD	</<				intergenic	intergenic				bifunctional protein-disulfide isomerase/oxidoreductase DsbC/site-specific tyrosine recombinase XerD
+NZ_CP009977_2407033_C_T_0.0	PN96_RS11165	<	A278T	GCG	ACG	missense	protein_coding	A	278	T	sodium:alanine symporter family protein
+NZ_CP009977_2410481_T_G_0.0	ung/nfo	</<				intergenic	intergenic				uracil-DNA glycosylase/deoxyribonuclease IV
+NZ_CP009977_2417105_T_G_0.0	thrA/PN96_RS11210	</>				intergenic	intergenic				bifunctional aspartate kinase/homoserine dehydrogenase I/ribonuclease activity regulator protein RraA
+NZ_CP009977_2425066_G_T_0.0	gltB	>	D57Y	GAC	TAC	missense	protein_coding	D	57	Y	glutamate synthase large subunit
+NZ_CP009977_2425222_T_C_0.0	gltB	>	C109R	TGC	CGC	missense	protein_coding	C	109	R	glutamate synthase large subunit
+NZ_CP009977_2429911__CAGCTGAA_8.0	PN96_RS11250	>	A159::8	GCA	GCA	frameshift	protein_coding	A	159	::8	glutamate synthase subunit beta
+NZ_CP009977_2430277_C_T_0.0	PN96_RS11250	>	A281V	GCA	GTA	missense	protein_coding	A	281	V	glutamate synthase subunit beta
+NZ_CP009977_2430346_G_A_0.0	PN96_RS11250	>	R304H	CGT	CAT	missense	protein_coding	R	304	H	glutamate synthase subunit beta
+NZ_CP009977_2446635_G_C_0.0	carA	<	P245A	CCA	GCA	missense	protein_coding	P	245	A	glutamine-hydrolyzing carbamoyl-phosphate synthase small subunit
+NZ_CP009977_2447813_A__-1.0	carA/dapB	</<				intergenic	intergenic				glutamine-hydrolyzing carbamoyl-phosphate synthase small subunit/4-hydroxy-tetrahydrodipicolinate reductase
+NZ_CP009977_2448371_C_T_0.0	dapB	<	V96V	GTG	GTA	synonymous	protein_coding	V	96	V	4-hydroxy-tetrahydrodipicolinate reductase
+NZ_CP009977_2455257_T_C_0.0	ftsA	<	I416V	ATA	GTA	missense	protein_coding	I	416	V	cell division protein FtsA
+NZ_CP009977_2460101_A_G_0.0	ftsW	<	M367T	ATG	ACG	missense	protein_coding	M	367	T	cell division protein FtsW
+NZ_CP009977_2464468_C_T_0.0	murF	<	A185T	GCA	ACA	missense	protein_coding	A	185	T	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+NZ_CP009977_2468368_C_T_0.0	ftsL	<	V100V	GTG	GTA	synonymous	protein_coding	V	100	V	cell division protein FtsL
+NZ_CP009977_2472876_A_C_0.0	PN96_RS11410	>	I490L	ATT	CTT	missense	protein_coding	I	490	L	penicillin-binding protein activator
+NZ_CP009977_2477962_G_A_0.0	PN96_RS11445	<	G63G	GGC	GGT	synonymous	protein_coding	G	63	G	cytochrome bc complex cytochrome b subunit
+NZ_CP009977_2482093_C_A_0.0	zapG	>	A141E	GCG	GAG	missense	protein_coding	A	141	E	Z-ring associated protein ZapG
+NZ_CP009977_2482277_G_A_0.0	zapG/PN96_RS11475	>/>				intergenic	intergenic				Z-ring associated protein ZapG/DegQ family serine endoprotease
+NZ_CP009977_2482318_T_G_0.0	PN96_RS11475	>	L5R	CTG	CGG	missense	protein_coding	L	5	R	DegQ family serine endoprotease
+NZ_CP009977_2482422_C_A_0.0	PN96_RS11475	>	L40I	CTC	ATC	missense	protein_coding	L	40	I	DegQ family serine endoprotease
+NZ_CP009977_2482491_A_C_0.0	PN96_RS11475	>	T63P	ACC	CCC	missense	protein_coding	T	63	P	DegQ family serine endoprotease
+NZ_CP009977_2482527_G_A_0.0	PN96_RS11475	>	G75S	GGC	AGC	missense	protein_coding	G	75	S	DegQ family serine endoprotease
+NZ_CP009977_2482561_G_A_0.0	PN96_RS11475	>	R86H	CGC	CAC	missense	protein_coding	R	86	H	DegQ family serine endoprotease
+NZ_CP009977_2482740_G_A_0.0	PN96_RS11475	>	E146K	GAA	AAA	missense	protein_coding	E	146	K	DegQ family serine endoprotease
+NZ_CP009977_2482995_G_T_0.0	PN96_RS11475	>	A231S	GCT	TCT	missense	protein_coding	A	231	S	DegQ family serine endoprotease
+NZ_CP009977_2483253_G_A_0.0	PN96_RS11475	>	V317M	GTG	ATG	missense	protein_coding	V	317	M	DegQ family serine endoprotease
+NZ_CP009977_2483292_G_T_0.0	PN96_RS11475	>	A330S	GCC	TCC	missense	protein_coding	A	330	S	DegQ family serine endoprotease
+NZ_CP009977_2483331_C_T_0.0	PN96_RS11475	>	L343F	CTC	TTC	missense	protein_coding	L	343	F	DegQ family serine endoprotease
+NZ_CP009977_2483373_A_G_0.0	PN96_RS11475	>	T357A	ACG	GCG	missense	protein_coding	T	357	A	DegQ family serine endoprotease
+NZ_CP009977_2489560__GCGAT_5.0	yqiA	<	A138::5	GCA	CAT	frameshift	protein_coding	A	138	::5	esterase YqiA
+NZ_CP009977_2496864_C_A_0.0	glnE	<	A389S	GCC	TCC	missense	protein_coding	A	389	S	bifunctional [glutamate--ammonia ligase]-adenylyl-L-tyrosine phosphorylase/[glutamate--ammonia-ligase] adenylyltransferase
+NZ_CP009977_2499496_C_T_0.0	PN96_RS11535	>	P12S	CCA	TCA	missense	protein_coding	P	12	S	ion transporter
+NZ_CP009977_2500076_T_C_0.0	PN96_RS11535	>	V205A	GTC	GCC	missense	protein_coding	V	205	A	ion transporter
+NZ_CP009977_2518551_G_T_0.0	PN96_RS11625/PN96_RS11630	>/<				intergenic	intergenic				tRNA-Ile/flagellin
+NZ_CP009977_2521950_G_A_0.0	PN96_RS11645	<	V197V	GTC	GTT	synonymous	protein_coding	V	197	V	helix-turn-helix transcriptional regulator
+NZ_CP009977_2522975__A_1.0	PN96_RS11650	<	F192::1	TTT	TTT	frameshift	protein_coding	F	192	::1	EAL domain-containing protein
+NZ_CP009977_2523390_G_A_0.0	PN96_RS11650	<	T54I	ACA	ATA	missense	protein_coding	T	54	I	EAL domain-containing protein
+NZ_CP009977_2524875_A_C_0.0	PN96_RS11655	>	T316P	ACC	CCC	missense	protein_coding	T	316	P	DUF4382 domain-containing protein
+NZ_CP009977_2525988_T_G_0.0	PN96_RS11660	<	E141A	GAA	GCA	missense	protein_coding	E	141	A	8-oxoguanine deaminase
+NZ_CP009977_2547195_T_C_0.0	calR/PN96_RS11735	</<				intergenic	intergenic				LysR family transcriptional regulator CalR/MJ1255/VC2487 family glycosyltransferase
+NZ_CP009977_2547247_A__-1.0	calR/PN96_RS11735	</<				intergenic	intergenic				LysR family transcriptional regulator CalR/MJ1255/VC2487 family glycosyltransferase
+NZ_CP009977_2554379_T_C_0.0	leuC	>	S306P	TCA	CCA	missense	protein_coding	S	306	P	3-isopropylmalate dehydratase large subunit
+NZ_CP009977_2555904_G_T_0.0	PN96_RS11775	>	W98C	TGG	TGT	missense	protein_coding	W	98	C	DUF547 domain-containing protein
+NZ_CP009977_2557895_G_C_0.0	lptD	>	G75A	GGT	GCT	missense	protein_coding	G	75	A	LPS assembly protein LptD
+NZ_CP009977_2559649_G_A_0.0	lptD	>	D660N	GAC	AAC	missense	protein_coding	D	660	N	LPS assembly protein LptD
+NZ_CP009977_2565646_G_A_0.0	PN96_RS11825	<	A205V	GCG	GTG	missense	protein_coding	A	205	V	threonine/serine exporter family protein
+NZ_CP009977_2581962_G_A_0.0	mpl	<	F194F	TTC	TTT	synonymous	protein_coding	F	194	F	UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl-meso-diaminopimelate ligase
+NZ_CP009977_2585672_C_G_0.0	PN96_RS11920	<	G1090A	GGT	GCT	missense	protein_coding	G	1090	A	translocation/assembly module TamB domain-containing protein
+NZ_CP009977_2590858_G_A_0.0	msrA	>	E11K	GAA	AAA	missense	protein_coding	E	11	K	peptide-methionine (S)-S-oxide reductase MsrA
+NZ_CP009977_2591573_T_G_0.0	PN96_RS11935	<	I61L	ATC	CTC	missense	protein_coding	I	61	L	DUF1107 domain-containing protein
+NZ_CP009977_2591908_T_C_0.0	PN96_RS11935/PN96_RS11940	</>				intergenic	intergenic				DUF1107 domain-containing protein/YtfJ family protein
+NZ_CP009977_2611014_G_A_0.0	PN96_RS12030/rplQ	>/<				intergenic	intergenic				DUF2780 domain-containing protein/50S ribosomal protein L17
+NZ_CP009977_2616395_G_A_0.0	rpsE	<	H90Y	CAC	TAC	missense	protein_coding	H	90	Y	30S ribosomal protein S5
+NZ_CP009977_2616397_C_T_0.0	rpsE	<	R89H	CGC	CAC	missense	protein_coding	R	89	H	30S ribosomal protein S5
+NZ_CP009977_2616403_T_G_0.0	rpsE	<	K87T	AAA	ACA	missense	protein_coding	K	87	T	30S ribosomal protein S5
+NZ_CP009977_2641008_G_T_0.0	PN96_RS12260	>	G22*	GGA	TGA	nonsense	protein_coding	G	22	*	MBL fold metallo-hydrolase RNA specificity domain-containing protein
+NZ_CP009977_2643400_A_C_0.0	PN96_RS12265	<	L325W	TTG	TGG	missense	protein_coding	L	325	W	nucleoside-diphosphate sugar epimerase/dehydratase
+NZ_CP009977_2647646__TAGGATTAA_9.0	PN96_RS12285	<	I71::9	ATT	TTA	aa_indel	protein_coding	I	71	::9	aldolase/citrate lyase family protein
+NZ_CP009977_2651406_T_C_0.0	PN96_RS12305	<	Y302C	TAC	TGC	missense	protein_coding	Y	302	C	O-antigen polymerase
+NZ_CP009977_2651624_ACCGTATT__-8.0	PN96_RS12305	<	G229Δ8	GGT	AAA	frameshift	protein_coding	G	229	Δ8	O-antigen polymerase
+NZ_CP009977_2655359_GGTAA...GCATA (43 bp)__-43.0	PN96_RS12320	<	T137Δ43	ACC	AAT	frameshift	protein_coding	T	137	Δ43	NAD-dependent epimerase/dehydratase family protein
+NZ_CP009977_2655788__AGGGTCT_7.0	PN96_RS12320/PN96_RS12325	</<				intergenic	intergenic				NAD-dependent epimerase/dehydratase family protein/four helix bundle protein
+NZ_CP009977_2655788_AGGGTCTAGGGTCT__-14.0	PN96_RS12320/PN96_RS12325	</<				intergenic	intergenic				NAD-dependent epimerase/dehydratase family protein/four helix bundle protein
+NZ_CP009977_2655795__AGGGTCT_7.0	PN96_RS12320/PN96_RS12325	</<				intergenic	intergenic				NAD-dependent epimerase/dehydratase family protein/four helix bundle protein
+NZ_CP009977_2655802__AGGGTCTAGGGTCT_14.0	PN96_RS12320/PN96_RS12325	</<				intergenic	intergenic				NAD-dependent epimerase/dehydratase family protein/four helix bundle protein
+NZ_CP009977_2657276_T_G_0.0	tviB	<	K93T	AAA	ACA	missense	protein_coding	K	93	T	Vi polysaccharide biosynthesis UDP-N-acetylglucosamine C-6 dehydrogenase TviB
+NZ_CP009977_2661809_GGAAG...TATTG (60 bp)__-60.0	PN96_RS12345/PN96_RS12350	</<				intergenic	intergenic				polysaccharide export protein/nucleotide sugar dehydrogenase
+NZ_CP009977_2661933_A_G_0.0	PN96_RS12345/PN96_RS12350	</<				intergenic	intergenic				polysaccharide export protein/nucleotide sugar dehydrogenase
+NZ_CP009977_2665468_G_A_0.0	PN96_RS12360	>	G309S	GGT	AGT	missense	protein_coding	G	309	S	polysaccharide biosynthesis/export family protein
+NZ_CP009977_2668693_T_G_0.0	rfbA	>	V5G	GTA	GGA	missense	protein_coding	V	5	G	glucose-1-phosphate thymidylyltransferase RfbA
+NZ_CP009977_2668805_C_G_0.0	rfbA	>	Y42*	TAC	TAG	nonsense	protein_coding	Y	42	*	glucose-1-phosphate thymidylyltransferase RfbA
+NZ_CP009977_2669041_A_C_0.0	rfbA	>	D121A	GAT	GCT	missense	protein_coding	D	121	A	glucose-1-phosphate thymidylyltransferase RfbA
+NZ_CP009977_2669211_G_A_0.0	rfbA	>	G178R	GGA	AGA	missense	protein_coding	G	178	R	glucose-1-phosphate thymidylyltransferase RfbA
+NZ_CP009977_2669250_A__-1.0	rfbA	>	K191Δ1	AAA	AAA	frameshift	protein_coding	K	191	Δ1	glucose-1-phosphate thymidylyltransferase RfbA
+NZ_CP009977_2669371_G_C_0.0	rfbA	>	G231A	GGT	GCT	missense	protein_coding	G	231	A	glucose-1-phosphate thymidylyltransferase RfbA
+NZ_CP009977_2670116_C_G_0.0	rfbC	>	D154E	GAC	GAG	missense	protein_coding	D	154	E	dTDP-4-dehydrorhamnose 3%2C5-epimerase
+NZ_CP009977_2671537_A_C_0.0	PN96_RS12390	>	T118P	ACC	CCC	missense	protein_coding	T	118	P	glycosyltransferase family 2 protein
+NZ_CP009977_2672001__A_1.0	PN96_RS12390	>	S272::1	TCA	TCA	frameshift	protein_coding	S	272	::1	glycosyltransferase family 2 protein
+NZ_CP009977_2673207__AAAGC...CGTAG (22 bp)_22.0	rfbB	>	E51::22	GAA	GAA	frameshift	protein_coding	E	51	::22	dTDP-glucose 4%2C6-dehydratase
+NZ_CP009977_2673373_G__-1.0	rfbB	>	L106Δ1	TTG	TTG	frameshift	protein_coding	L	106	Δ1	dTDP-glucose 4%2C6-dehydratase
+NZ_CP009977_2673423_CAGCA...AAATC (19 bp)__-19.0	rfbB	>	P123Δ19	CCA	CTC	frameshift	protein_coding	P	123	Δ19	dTDP-glucose 4%2C6-dehydratase
+NZ_CP009977_2673573_C_A_0.0	rfbB	>	S173*	TCG	TAG	nonsense	protein_coding	S	173	*	dTDP-glucose 4%2C6-dehydratase
+NZ_CP009977_2682489_C_T_0.0	PN96_RS12440	>	Q8*	CAA	TAA	nonsense	protein_coding	Q	8	*	hypothetical protein
+NZ_CP009977_2682502_T__-1.0	PN96_RS12440	>	V12Δ1	GTT	GTT	frameshift	protein_coding	V	12	Δ1	hypothetical protein
+NZ_CP009977_2682905__C_1.0	PN96_RS12440	>	V146::1	GTC	GTC	frameshift	protein_coding	V	146	::1	hypothetical protein
+NZ_CP009977_2683630_A__-1.0	PN96_RS12445	>	L40Δ1	CTA	CTA	frameshift	protein_coding	L	40	Δ1	HAD-IA family hydrolase
+NZ_CP009977_2684591_A__-1.0	PN96_RS12445	>	K361Δ1	AAA	AAA	frameshift	protein_coding	K	361	Δ1	HAD-IA family hydrolase
+NZ_CP009977_2687176_G_T_0.0	PN96_RS12455	>	K213N	AAG	AAT	missense	protein_coding	K	213	N	sulfotransferase domain-containing protein
+NZ_CP009977_2693764_G_A_0.0	PN96_RS12485	>	P251P	CCG	CCA	synonymous	protein_coding	P	251	P	hypothetical protein
+NZ_CP009977_2708499_C_T_0.0	glf	<	W67*	TGG	TGA	nonsense	protein_coding	W	67	*	UDP-galactopyranose mutase
+NZ_CP009977_2709787_T_C_0.0	PN96_RS12560	<	L117L	CTA	CTG	synonymous	protein_coding	L	117	L	diacylglycerol kinase
+NZ_CP009977_2709812_G_A_0.0	PN96_RS12560	<	A109V	GCT	GTT	missense	protein_coding	A	109	V	diacylglycerol kinase
+NZ_CP009977_2712321_A_C_0.0	PN96_RS12570	<	F81V	TTT	GTT	missense	protein_coding	F	81	V	glycosyltransferase family 9 protein
+NZ_CP009977_2715027__CAG_3.0	PN96_RS12580	>	Q332::3	CAG	CAG	aa_indel	protein_coding	Q	332	::3	glycosyltransferase family 4 protein
+NZ_CP009977_2717097_G_A_0.0	PN96_RS12595/rpmG	</<				intergenic	intergenic				hypothetical protein/50S ribosomal protein L33
+NZ_CP009977_2717896_G_T_0.0	rpmB/radC	</<				intergenic	intergenic				50S ribosomal protein L28/DNA repair protein RadC
+NZ_CP009977_2721882_C_T_0.0	pyrE	<	A209T	GCG	ACG	missense	protein_coding	A	209	T	orotate phosphoribosyltransferase
+NZ_CP009977_2726054_C_T_0.0	PN96_RS12650	<	W183*	TGG	TAG	nonsense	protein_coding	W	183	*	YjbH domain-containing protein
+NZ_CP009977_2726165_T_G_0.0	PN96_RS12650	<	Y146S	TAT	TCT	missense	protein_coding	Y	146	S	YjbH domain-containing protein
+NZ_CP009977_2726234_A_G_0.0	PN96_RS12650	<	L123S	TTA	TCA	missense	protein_coding	L	123	S	YjbH domain-containing protein
+NZ_CP009977_2726268_A_G_0.0	PN96_RS12650	<	S112P	TCT	CCT	missense	protein_coding	S	112	P	YjbH domain-containing protein
+NZ_CP009977_2726377_AAAAA...CCACC (328 bp)__-328.0	PN96_RS12650	<	δPN96_RS12655, δPN96_RS12650			large_deletion	protein_coding				YjbH domain-containing protein
+NZ_CP009977_2726678_T_C_0.0	PN96_RS12650/PN96_RS12655	</<				intergenic	intergenic				YjbH domain-containing protein/hypothetical protein
+NZ_CP009977_2726693_G_A_0.0	PN96_RS12655	<	G314G	GGC	GGT	synonymous	protein_coding	G	314	G	hypothetical protein
+NZ_CP009977_2726699___0.0	PN96_RS12655	<	reversion	GGC	GCG	reversion	protein_coding	G	312	G	hypothetical protein
+NZ_CP009977_2726699__GCCCT_5.0	PN96_RS12655	<	G312::5	GGC	GCA	frameshift	protein_coding	G	312	::5	hypothetical protein
+NZ_CP009977_2726701_CACCT...ACCGC (82 bp)__-82.0	PN96_RS12655	<	G312Δ82	GGC	GCG	frameshift	protein_coding	G	312	Δ82	hypothetical protein
+NZ_CP009977_2726702__CTGCC_5.0	PN96_RS12655	<	G311::5	GGT	GTG	frameshift	protein_coding	G	311	::5	hypothetical protein
+NZ_CP009977_2726710_T_G_0.0	PN96_RS12655	<	S309R	AGT	CGT	missense	protein_coding	S	309	R	hypothetical protein
+NZ_CP009977_2726784_G_A_0.0	PN96_RS12655	<	P284L	CCA	CTA	missense	protein_coding	P	284	L	hypothetical protein
+NZ_CP009977_2726958_T_C_0.0	PN96_RS12655	<	E226G	GAA	GGA	missense	protein_coding	E	226	G	hypothetical protein
+NZ_CP009977_2727293_ACCCA...TTTTG (23 bp)__-23.0	PN96_RS12655	<	G114Δ23	GGT	GCC	frameshift	protein_coding	G	114	Δ23	hypothetical protein
+NZ_CP009977_2727360_T_C_0.0	PN96_RS12655	<	D92G	GAT	GGT	missense	protein_coding	D	92	G	hypothetical protein
+NZ_CP009977_2727418__ACGTT...TGCAA (21 bp)_21.0	PN96_RS12655	<	F73::21	TTT	TTG	aa_indel	protein_coding	F	73	::21	hypothetical protein
+NZ_CP009977_2727528_T_C_0.0	PN96_RS12655	<	D36G	GAT	GGT	missense	protein_coding	D	36	G	hypothetical protein
+NZ_CP009977_2727529_C_T_0.0	PN96_RS12655	<	D36N	GAT	AAT	missense	protein_coding	D	36	N	hypothetical protein
+NZ_CP009977_2727637_GAATC...CACTT (171 bp)__-171.0	PN96_RS12655/PN96_RS12660	</>				large_deletion	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727645_TT__-2.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727656_CAAGT...TTTTG (78 bp)__-78.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727680_G_T_0.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727682_T_G_0.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727689_A_C_0.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727717_T_C_0.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727778_G_A_0.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727778_G_T_0.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727816_C_G_0.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727816_C_T_0.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727816_CA_TG_0.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727817_A__-1.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727817_A_G_0.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2727863_C_A_0.0	PN96_RS12655/PN96_RS12660	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009977_2734731_C_T_0.0	PN96_RS12690	<	E198K	GAG	AAG	missense	protein_coding	E	198	K	ABC transporter permease subunit
+NZ_CP009977_2738002_C_T_0.0	PN96_RS12695	>	T621I	ACT	ATT	missense	protein_coding	T	621	I	TonB-dependent siderophore receptor
+NZ_CP009977_2745950_A_C_0.0	spoT	>	K238Q	AAG	CAG	missense	protein_coding	K	238	Q	bifunctional GTP diphosphokinase/guanosine-3'%2C5'-bis pyrophosphate 3'-pyrophosphohydrolase
+NZ_CP009977_2747213_C_A_0.0	spoT	>	H659N	CAT	AAT	missense	protein_coding	H	659	N	bifunctional GTP diphosphokinase/guanosine-3'%2C5'-bis pyrophosphate 3'-pyrophosphohydrolase
+NZ_CP009977_2766541_T_C_0.0	gspL	<	H161R	CAC	CGC	missense	protein_coding	H	161	R	type II secretion system protein GspL
+NZ_CP009977_2767032_C_T_0.0	gspK	<	G324R	GGA	AGA	missense	protein_coding	G	324	R	type II secretion system minor pseudopilin GspK
+NZ_CP009977_2768224_C_A_0.0	gspJ	<	D146Y	GAT	TAT	missense	protein_coding	D	146	Y	type II secretion system minor pseudopilin GspJ
+NZ_CP009977_2769653_G_A_0.0	PN96_RS12850/gspG	</<				intergenic	intergenic				prepilin-type N-terminal cleavage/methylation domain-containing protein/type II secretion system major pseudopilin GspG
+NZ_CP009977_2769871_G_A_0.0	gspG	<	A76V	GCA	GTA	missense	protein_coding	A	76	V	type II secretion system major pseudopilin GspG
+NZ_CP009977_2770256_T_G_0.0	gspF	<	T374P	ACC	CCC	missense	protein_coding	T	374	P	type II secretion system inner membrane protein GspF
+NZ_CP009977_2770915_T_C_0.0	gspF	<	D154G	GAT	GGT	missense	protein_coding	D	154	G	type II secretion system inner membrane protein GspF
+NZ_CP009977_2774715_C_T_0.0	gspD	<	D62N	GAC	AAC	missense	protein_coding	D	62	N	type II secretion system secretin GspD
+NZ_CP009977_2774762_T_C_0.0	gspD	<	N46S	AAT	AGT	missense	protein_coding	N	46	S	type II secretion system secretin GspD
+NZ_CP009977_2775600_G_T_0.0	gspC	<	Q85K	CAA	AAA	missense	protein_coding	Q	85	K	type II secretion system protein GspC
+NZ_CP009977_2775895_A__-1.0	gspC/hslR	</>				intergenic	intergenic				type II secretion system protein GspC/ribosome-associated heat shock protein Hsp15
+NZ_CP009977_2775968_C_T_0.0	gspC/hslR	</>				intergenic	intergenic				type II secretion system protein GspC/ribosome-associated heat shock protein Hsp15
+NZ_CP009977_2776397_G_A_0.0	hslR	>	A98A	GCG	GCA	synonymous	protein_coding	A	98	A	ribosome-associated heat shock protein Hsp15
+NZ_CP009977_2777546_G_A_0.0	hslO/pckA	>/>				intergenic	intergenic				Hsp33 family molecular chaperone HslO/phosphoenolpyruvate carboxykinase (ATP)
+NZ_CP009977_2778821_CTGAC...GTCTG (72 bp)__-72.0	pckA	>	A363Δ72	GCT	GGC	aa_indel	protein_coding	A	363	Δ72	phosphoenolpyruvate carboxykinase (ATP)
+NZ_CP009977_2789147_T_C_0.0	glnA/PN96_RS12935	>/>				intergenic	intergenic				glutamate--ammonia ligase/DUF4124 domain-containing protein
+NZ_CP009977_2801777_T_C_0.0	yihA	>	H204H	CAT	CAC	synonymous	protein_coding	H	204	H	ribosome biogenesis GTP-binding protein YihA/YsxC
+NZ_CP009977_2802331_G_A_0.0	yihA/polA	>/<				intergenic	intergenic				ribosome biogenesis GTP-binding protein YihA/YsxC/DNA polymerase I
+NZ_CP009977_2802371_G_A_0.0	yihA/polA	>/<				intergenic	intergenic				ribosome biogenesis GTP-binding protein YihA/YsxC/DNA polymerase I
+NZ_CP009977_2805679_T_G_0.0	polA/PN96_RS13005	</<				intergenic	intergenic				DNA polymerase I/GNAT family N-acetyltransferase
+NZ_CP009977_2805861__GTTAATCAACTTCT_14.0	polA/PN96_RS13005	</<				intergenic	intergenic				DNA polymerase I/GNAT family N-acetyltransferase
+NZ_CP009977_2817518_G_A_0.0	PN96_RS13060	>	A300T	GCC	ACC	missense	protein_coding	A	300	T	DMT family transporter
+NZ_CP009977_2825919_T_C_0.0	PN96_RS13095	<	H335R	CAT	CGT	missense	protein_coding	H	335	R	pilus assembly protein TadG
+NZ_CP009977_2826757_C_T_0.0	PN96_RS13095	<	V56M	GTG	ATG	missense	protein_coding	V	56	M	pilus assembly protein TadG
+NZ_CP009977_2829643_G_T_0.0	PN96_RS13120	<	S283R	AGC	AGA	missense	protein_coding	S	283	R	type II secretion system F family protein
+NZ_CP009977_2840850_A_G_0.0	PN96_RS13165	>	Y198C	TAT	TGT	missense	protein_coding	Y	198	C	DUF1566 domain-containing protein
+NZ_CP009977_2844916_G_A_0.0	PN96_RS13190	>	S288N	AGT	AAT	missense	protein_coding	S	288	N	carboxylate/amino acid/amine transporter
+NZ_CP009977_2847503_C_T_0.0	prlC	<	L574L	CTG	CTA	synonymous	protein_coding	L	574	L	oligopeptidase A
+NZ_CP009977_2849911_A_G_0.0	PN96_RS13215	>	S100S	TCA	TCG	synonymous	protein_coding	S	100	S	23S rRNA (adenine(2030)-N(6))-methyltransferase RlmJ
+NZ_CP009977_2858100_C_T_0.0	PN96_RS13250	<	R193H	CGT	CAT	missense	protein_coding	R	193	H	LacI family DNA-binding transcriptional regulator
+NZ_CP009977_2862470_A_T_0.0	PN96_RS13270	<	I409N	ATC	AAC	missense	protein_coding	I	409	N	ABC transporter substrate-binding protein
+NZ_CP009977_2872177_G_T_0.0	PN96_RS13330	>	G261V	GGC	GTC	missense	protein_coding	G	261	V	efflux RND transporter periplasmic adaptor subunit
+NZ_CP009977_2875995_G_A_0.0	PN96_RS13340	>	A71T	GCG	ACG	missense	protein_coding	A	71	T	accessory factor UbiK family protein
+NZ_CP009977_2879939___0.0	PN96_RS13360	>	reversion	GCA	GCA	reversion	protein_coding	A	107	A	HAMP domain-containing sensor histidine kinase
+NZ_CP009977_2879939__CAAA_4.0	PN96_RS13360	>	A107::4	GCA	GCA	frameshift	protein_coding	A	107	::4	HAMP domain-containing sensor histidine kinase
+NZ_CP009977_2879943__CAAA_4.0	PN96_RS13360	>	N108::4	AAC	AAC	frameshift	protein_coding	N	108	::4	HAMP domain-containing sensor histidine kinase
+NZ_CP009977_2888120_T_C_0.0	PN96_RS13395/hemG	</<				intergenic	intergenic				16S ribosomal RNA/menaquinone-dependent protoporphyrinogen IX dehydrogenase
+NZ_CP009977_2894355_T_C_0.0	fadA	>	S282P	TCA	CCA	missense	protein_coding	S	282	P	acetyl-CoA C-acyltransferase FadA
+NZ_CP009977_2896746_C_T_0.0	PN96_RS13430	<	G60R	GGG	AGG	missense	protein_coding	G	60	R	LysR family transcriptional regulator
+NZ_CP009977_2896814_T_C_0.0	PN96_RS13430	<	Q37R	CAG	CGG	missense	protein_coding	Q	37	R	LysR family transcriptional regulator
+NZ_CP009977_2903148_C_G_0.0	PN96_RS13465	>	T242S	ACC	AGC	missense	protein_coding	T	242	S	alpha-amylase
+NZ_CP009977_2905908_G_A_0.0	PN96_RS13470	>	V392I	GTT	ATT	missense	protein_coding	V	392	I	valine--pyruvate transaminase
+NZ_CP009977_2911488_A_C_0.0	dnaN	<	G19G	GGT	GGG	synonymous	protein_coding	G	19	G	DNA polymerase III subunit beta
+NZ_CP009977_2914526_C__-1.0	PN96_RS13505	>	Y76Δ1	TAC	TAG	frameshift	protein_coding	Y	76	Δ1	amino acid ABC transporter permease
+NZ_CP009977_2920563_T_G_0.0	mioC/mnmG	>/>				intergenic	intergenic				FMN-binding protein MioC/tRNA uridine-5-carboxymethylaminomethyl(34) synthesis enzyme MnmG
+NZ_CP009977_2928854_A_C_0.0	atpA	>	A339A	GCA	GCC	synonymous	protein_coding	A	339	A	F0F1 ATP synthase subunit alpha
+NZ_CP009977_2931880_A_G_0.0	PN96_RS13605	>	T45A	ACC	GCC	missense	protein_coding	T	45	A	F0F1 ATP synthase subunit epsilon
+NZ_CP009977_2933426_T_A_0.0	glmU	>	I369I	ATT	ATA	synonymous	protein_coding	I	369	I	bifunctional UDP-N-acetylglucosamine diphosphorylase/glucosamine-1-phosphate N-acetyltransferase GlmU
+NZ_CP009977_2941209_A_C_0.0	ilvD/ilvM	</<				intergenic	intergenic				dihydroxy-acid dehydratase/acetolactate synthase 2 small subunit
+NZ_CP009977_2941879_C_T_0.0	ilvG	<	W465*	TGG	TAG	nonsense	protein_coding	W	465	*	acetolactate synthase 2 catalytic subunit
+NZ_CP009977_2947631_A_C_0.0	PN96_RS13670	<	F129V	TTC	GTC	missense	protein_coding	F	129	V	thiol:disulfide interchange protein DsbA/DsbL
+NZ_CP009977_2953877_C_T_0.0	PN96_RS13705	<	M462I	ATG	ATA	missense	protein_coding	M	462	I	TrkH family potassium uptake protein
+NZ_CP009977_2953929_A_G_0.0	PN96_RS13705	<	F445S	TTT	TCT	missense	protein_coding	F	445	S	TrkH family potassium uptake protein
+NZ_CP009977_2954181_A_T_0.0	PN96_RS13705	<	L361Q	CTG	CAG	missense	protein_coding	L	361	Q	TrkH family potassium uptake protein
+NZ_CP009977_2954218_T_A_0.0	PN96_RS13705	<	I349F	ATC	TTC	missense	protein_coding	I	349	F	TrkH family potassium uptake protein
+NZ_CP009977_2954347_T_G_0.0	PN96_RS13705	<	N306H	AAT	CAT	missense	protein_coding	N	306	H	TrkH family potassium uptake protein
+NZ_CP009977_2954386_C_A_0.0	PN96_RS13705	<	G293C	GGT	TGT	missense	protein_coding	G	293	C	TrkH family potassium uptake protein
+NZ_CP009977_2954517_A_C_0.0	PN96_RS13705	<	F249C	TTC	TGC	missense	protein_coding	F	249	C	TrkH family potassium uptake protein
+NZ_CP009977_2954647_C_T_0.0	PN96_RS13705	<	E206K	GAA	AAA	missense	protein_coding	E	206	K	TrkH family potassium uptake protein
+NZ_CP009977_2955064_C_T_0.0	PN96_RS13705	<	V67M	GTG	ATG	missense	protein_coding	V	67	M	TrkH family potassium uptake protein
+NZ_CP009977_2955333_A_G_0.0	trkA	<	V439A	GTC	GCC	missense	protein_coding	V	439	A	Trk system potassium transporter TrkA
+NZ_CP009977_2970960_A_T_0.0	PN96_RS13805/PN96_RS13810	>/>				intergenic	intergenic				tRNA-Val/23S ribosomal RNA
+NZ_CP009977_2973930_A_T_0.0	PN96_RS13810/PN96_RS13820	>/>				intergenic	intergenic				23S ribosomal RNA/tRNA-Asp
+NZ_CP009977_2976950_G_A_0.0	crcB/thiC	>/>				intergenic	intergenic				fluoride efflux transporter CrcB/phosphomethylpyrimidine synthase ThiC
+NZ_CP009977_3006176_C_T_0.0	rho	>	R418C	CGT	TGT	missense	protein_coding	R	418	C	transcription termination factor Rho
+NZ_CP009977_3015655_G_T_0.0	PN96_RS14010	>				noncoding	rRNA				23S ribosomal RNA
+NZ_CP009977_3025996_G_T_0.0	lysA	>	S164S	TCG	TCT	synonymous	protein_coding	S	164	S	diaminopimelate decarboxylase
+NZ_CP009977_3027724_G_A_0.0	PN96_RS14080	>	L44L	TTG	TTA	synonymous	protein_coding	L	44	L	DUF484 family protein
+NZ_CP009977_3034177_A_G_0.0	PN96_RS14115	<	L232P	CTA	CCA	missense	protein_coding	L	232	P	alpha/beta fold hydrolase
+NZ_CP009977_3034491_GAGATCGTGCTTTTTT__-16.0	PN96_RS14115	<	L127Δ16	CTC	ATG	frameshift	protein_coding	L	127	Δ16	alpha/beta fold hydrolase
+NZ_CP009977_3034576_A_C_0.0	PN96_RS14115	<	L99R	CTA	CGA	missense	protein_coding	L	99	R	alpha/beta fold hydrolase
+NZ_CP009977_3034747_T__-1.0	PN96_RS14115	<	K42Δ1	AAG	AGA	frameshift	protein_coding	K	42	Δ1	alpha/beta fold hydrolase
+NZ_CP009977_3034790_A_T_0.0	PN96_RS14115	<	W28R	TGG	AGG	missense	protein_coding	W	28	R	alpha/beta fold hydrolase
+NZ_CP009977_3034856_A__-1.0	PN96_RS14115	<	S6Δ1	TCC	CCC	frameshift	protein_coding	S	6	Δ1	alpha/beta fold hydrolase
+NZ_CP009977_3036635_C_G_0.0	PN96_RS14125	>	L352V	CTG	GTG	missense	protein_coding	L	352	V	EAL and HDOD domain-containing protein
+NZ_CP009977_3036879_A_G_0.0	PN96_RS14125/PN96_RS14130	>/>				intergenic	intergenic				EAL and HDOD domain-containing protein/metalloregulator ArsR/SmtB family transcription factor
+NZ_CP009977_3037209_G_A_0.0	PN96_RS14130	>	R101H	CGC	CAC	missense	protein_coding	R	101	H	metalloregulator ArsR/SmtB family transcription factor
+NZ_CP009977_3042534_A_C_0.0	PN96_RS14160/PN96_RS14165	>/>				intergenic	intergenic				hypothetical protein/lysoplasmalogenase
+NZ_CP009977_3045768__AGCAGA_6.0	ftsY	>	P68::6	CCA	CCA	aa_indel	protein_coding	P	68	::6	signal recognition particle-docking protein FtsY
+NZ_CP009977_3045768_AGCAGA__-7.16017868538609	ftsY	>	P68Δ6	CCA	CCA	aa_indel	protein_coding	P	68	Δ6	signal recognition particle-docking protein FtsY
+NZ_CP009977_3045768_AGCAGA__-6.0	ftsY	>	P68Δ6	CCA	CCA	aa_indel	protein_coding	P	68	Δ6	signal recognition particle-docking protein FtsY
+NZ_CP009977_3045768_AGCAGAAGCAGA__-12.0	ftsY	>	P68Δ12	CCA	CCA	aa_indel	protein_coding	P	68	Δ12	signal recognition particle-docking protein FtsY
+NZ_CP009977_3045774__AGCAGA_6.0	ftsY	>	E70::6	GAA	GAA	aa_indel	protein_coding	E	70	::6	signal recognition particle-docking protein FtsY
+NZ_CP009977_3045780__AGCAGAAGCAGA_12.0	ftsY	>	E72::12	GAA	GAA	aa_indel	protein_coding	E	72	::12	signal recognition particle-docking protein FtsY
+NZ_CP009977_3045786__AGCAG...GCAGA (18 bp)_18.0	ftsY	>	E74::18	GAA	GAA	aa_indel	protein_coding	E	74	::18	signal recognition particle-docking protein FtsY
+NZ_CP009977_3045792__AGCAG...GCAGA (24 bp)_24.0	ftsY	>	E76::24	GAA	GAA	aa_indel	protein_coding	E	76	::24	signal recognition particle-docking protein FtsY
+NZ_CP009977_3051979_T_C_0.0	PN96_RS14225	>	D78D	GAT	GAC	synonymous	protein_coding	D	78	D	chorismate lyase
+NZ_CP009977_3054604_A_C_0.0	plsB	<	A340A	GCT	GCG	synonymous	protein_coding	A	340	A	glycerol-3-phosphate 1-O-acyltransferase PlsB
+NZ_CP009977_3055855_C_T_0.0	plsB/lexA	</>				intergenic	intergenic				glycerol-3-phosphate 1-O-acyltransferase PlsB/transcriptional repressor LexA
+NZ_CP009977_3063087_T_G_0.0	trmA/btuB	</>				intergenic	intergenic				tRNA (uridine(54)-C5)-methyltransferase TrmA/TonB-dependent vitamin B12 receptor
+NZ_CP009977_3063156_A_T_0.0	trmA/btuB	</>				intergenic	intergenic				tRNA (uridine(54)-C5)-methyltransferase TrmA/TonB-dependent vitamin B12 receptor
+NZ_CP009977_3064679_A_T_0.0	btuB	>	E436D	GAA	GAT	missense	protein_coding	E	436	D	TonB-dependent vitamin B12 receptor
+NZ_CP009977_3064758_T_G_0.0	btuB	>	Y463D	TAC	GAC	missense	protein_coding	Y	463	D	TonB-dependent vitamin B12 receptor
+NZ_CP009977_3064981_A_G_0.0	btuB	>	Y537C	TAT	TGT	missense	protein_coding	Y	537	C	TonB-dependent vitamin B12 receptor
+NZ_CP009977_3065203_T_G_0.0	btuB	>	F611C	TTC	TGC	missense	protein_coding	F	611	C	TonB-dependent vitamin B12 receptor
+NZ_CP009977_3065741_T_C_0.0	PN96_RS14280	>	S157P	TCA	CCA	missense	protein_coding	S	157	P	ATPase
+NZ_CP009977_3085373_C_T_0.0	PN96_RS14375/fis	</<				intergenic	intergenic				SPOR domain-containing protein/DNA-binding transcriptional regulator Fis
+NZ_CP009977_3088501_T_G_0.0	accC	<	Q421H	CAA	CAC	missense	protein_coding	Q	421	H	acetyl-CoA carboxylase biotin carboxylase subunit
+NZ_CP009977_3090078__TGCTACTGGCGCAGG_15.0	accB	<	A53::15	GCA	CAC	aa_indel	protein_coding	A	53	::15	acetyl-CoA carboxylase biotin carboxyl carrier protein
+NZ_CP009977_3097030_T_G_0.0	PN96_RS14425	>	F340L	TTT	TTG	missense	protein_coding	F	340	L	3-phenylpropionate MFS transporter
+NZ_CP009977_3102909_T_G_0.0	PN96_RS14440/PN96_RS14445	</<				intergenic	intergenic				hypothetical protein/sodium:solute symporter family protein
+NZ_CP009977_3108180_C_T_0.0	PN96_RS14465	<	V524V	GTG	GTA	synonymous	protein_coding	V	524	V	protein-disulfide reductase DsbD
+NZ_CP009977_3116712_C_T_0.0	PN96_RS14495/PN96_RS14500	</>				intergenic	intergenic				response regulator/CpxP family protein
+NZ_CP009977_3126724_A_C_0.0	PN96_RS14540/PN96_RS14545	</>				intergenic	intergenic				tyrosine-type recombinase/integrase/VC2662 family protein
+NZ_CP009977_3140742_C_T_0.0	cysE	<	A17T	GCC	ACC	missense	protein_coding	A	17	T	serine O-acetyltransferase
+NZ_CP009977_3151890_G_A_0.0	PN96_RS14710	>				noncoding	tRNA				tRNA-Met
+NZ_CP009977_3152069_G_T_0.0	PN96_RS14715/PN96_RS14720	>/>				intergenic	intergenic				tRNA-Gly/tRNA-Met
+NZ_CP009977_3159312_G_A_0.0	miaA	>	D286N	GAT	AAT	missense	protein_coding	D	286	N	tRNA (adenosine(37)-N6)-dimethylallyltransferase MiaA
+NZ_CP009977_3178303_A_T_0.0	astD	>	*486L	TAA	TTA	extension	protein_coding	*	486	L	succinylglutamate-semialdehyde dehydrogenase
+NZ_CP009977_3179899_G_T_0.0	crp	<	L106I	CTT	ATT	missense	protein_coding	L	106	I	cAMP-activated global transcriptional regulator CRP
+NZ_CP009977_3180010_C_T_0.0	crp	<	D69N	GAC	AAC	missense	protein_coding	D	69	N	cAMP-activated global transcriptional regulator CRP
+NZ_CP009977_3183023_C_T_0.0	PN96_RS14860	<	R135K	AGA	AAA	missense	protein_coding	R	135	K	TIGR02444 family protein
+NZ_CP009977_3186151_G_T_0.0	kefB	>	A18A	GCG	GCT	synonymous	protein_coding	A	18	A	glutathione-regulated potassium-efflux system protein KefB
+NZ_CP009977_3190227_C_T_0.0	PN96_RS14900	<	V299V	GTG	GTA	synonymous	protein_coding	V	299	V	WD40 repeat domain-containing protein
+NZ_CP009977_3192081_C__-1.0	fkpA/PN96_RS14910	>/>				intergenic	intergenic				FKBP-type peptidyl-prolyl cis-trans isomerase/transcriptional regulator
+NZ_CP009977_3193546_G_A_0.0	tusC	>	Q85Q	CAG	CAA	synonymous	protein_coding	Q	85	Q	sulfurtransferase complex subunit TusC
+NZ_CP009977_3194039_C_T_0.0	tusB/rpsL	>/>				intergenic	intergenic				sulfurtransferase complex subunit TusB/30S ribosomal protein S12
+NZ_CP009977_3198412_A_T_0.0	rpsG/PN96_RS14950	>/>				intergenic	intergenic				30S ribosomal protein S7/(2Fe-2S)-binding protein
+NZ_CP009977_3198462_G_A_0.0	rpsG/PN96_RS14950	>/>				intergenic	intergenic				30S ribosomal protein S7/(2Fe-2S)-binding protein
+NZ_CP009977_3207423_A__-1.0	PN96_RS14990/ppc	</<				intergenic	intergenic				PadR family transcriptional regulator/phosphoenolpyruvate carboxylase
+NZ_CP009977_3207522_G_T_0.0	PN96_RS14990/ppc	</<				intergenic	intergenic				PadR family transcriptional regulator/phosphoenolpyruvate carboxylase
+NZ_CP009977_3211056_AACGC...GCGTT (57 bp)__-57.0	argE	<	V199Δ57	GTT	CCA	aa_indel	protein_coding	V	199	Δ57	acetylornithine deacetylase
+NZ_CP009977_3211385_C_T_0.0	argE	<	D90N	GAC	AAC	missense	protein_coding	D	90	N	acetylornithine deacetylase
+NZ_CP009977_3214404_C_A_0.0	PN96_RS15015	>	A234E	GCA	GAA	missense	protein_coding	A	234	E	argininosuccinate synthase
+NZ_CP009977_3215384_C_T_0.0	argH	>	H74Y	CAT	TAT	missense	protein_coding	H	74	Y	argininosuccinate lyase
+NZ_CP009977_3219583_ATTCCAACCTGTGCC__-15.0	PN96_RS15035	<	N699Δ15	AAT	AAG	aa_indel	protein_coding	N	699	Δ15	penicillin-binding protein 1A
+NZ_CP009977_3219585_TCCAACCTGTGCCTT__-15.0	PN96_RS15035	<	N699Δ15	AAT	ATG	aa_indel	protein_coding	N	699	Δ15	penicillin-binding protein 1A
+NZ_CP009977_3224794_C_T_0.0	PN96_RS15060	>	L92F	CTC	TTC	missense	protein_coding	L	92	F	type IV pilus secretin PilQ
+NZ_CP009977_3227234_A_G_0.0	aroB	>	Y79C	TAC	TGC	missense	protein_coding	Y	79	C	3-dehydroquinate synthase
+NZ_CP009977_3247650_T__-1.0	PN96_RS15175/PN96_RS00005	>/>				intergenic	intergenic				phosphoadenylyl-sulfate reductase/16S ribosomal RNA
+NZ_CP009978_2353_A_C_0.0	PN96_RS15195	>	D148A	GAT	GCT	missense	protein_coding	D	148	A	outer membrane beta-barrel protein
+NZ_CP009978_2433_T_A_0.0	PN96_RS15195	>	Y175N	TAC	AAC	missense	protein_coding	Y	175	N	outer membrane beta-barrel protein
+NZ_CP009978_5033_G_A_0.0	PN96_RS15205	>	L449L	CTG	CTA	synonymous	protein_coding	L	449	L	polysaccharide biosynthesis tyrosine autokinase
+NZ_CP009978_11521_G_A_0.0	PN96_RS15235	>	S243N	AGC	AAC	missense	protein_coding	S	243	N	oligosaccharide flippase family protein
+NZ_CP009978_12933_A_G_0.0	yqfB	>	N108S	AAC	AGC	missense	protein_coding	N	108	S	N(4)-acetylcytidine aminohydrolase
+NZ_CP009978_20204_G_T_0.0	PN96_RS15285	<	A42E	GCG	GAG	missense	protein_coding	A	42	E	FAD-binding oxidoreductase
+NZ_CP009978_25976_G_T_0.0	PN96_RS15305	>	E374*	GAG	TAG	nonsense	protein_coding	E	374	*	BCCT family transporter
+NZ_CP009978_32989_C_T_0.0	PN96_RS15330	>	P65L	CCG	CTG	missense	protein_coding	P	65	L	iron-siderophore ABC transporter substrate-binding protein
+NZ_CP009978_36477_A_G_0.0	PN96_RS15340	<	L43P	CTC	CCC	missense	protein_coding	L	43	P	mechanosensitive ion channel family protein
+NZ_CP009978_41470_T_A_0.0	PN96_RS15360/PN96_RS15365	</<				intergenic	intergenic				LuxR C-terminal-related transcriptional regulator/LuxR C-terminal-related transcriptional regulator
+NZ_CP009978_43218_G_A_0.0	PN96_RS15375	>	A111T	GCA	ACA	missense	protein_coding	A	111	T	MoxR family ATPase
+NZ_CP009978_51135_GAAAC...ATCGA (94 bp)__-94.0	pstA_2	<	F139Δ94	TTC	ATT	frameshift	protein_coding	F	139	Δ94	phosphate ABC transporter permease PstA
+NZ_CP009978_51419_G_T_0.0	pstA_2	<	Q45K	CAA	AAA	missense	protein_coding	Q	45	K	phosphate ABC transporter permease PstA
+NZ_CP009978_57805_G_A_0.0	PN96_RS15440	<	T262I	ACT	ATT	missense	protein_coding	T	262	I	L%2CD-transpeptidase family protein
+NZ_CP009978_59611_T_C_0.0	phrB	<	H134R	CAT	CGT	missense	protein_coding	H	134	R	deoxyribodipyrimidine photo-lyase
+NZ_CP009978_61393_C_T_0.0	PN96_RS15455	<	G128G	GGG	GGA	synonymous	protein_coding	G	128	G	DUF523 and DUF1722 domain-containing protein
+NZ_CP009978_61728_G_A_0.0	PN96_RS15455	<	R17C	CGT	TGT	missense	protein_coding	R	17	C	DUF523 and DUF1722 domain-containing protein
+NZ_CP009978_66403_G_A_0.0	PN96_RS15475	>	A124A	GCG	GCA	synonymous	protein_coding	A	124	A	GGDEF domain-containing protein
+NZ_CP009978_80755_G_A_0.0	PN96_RS15540	<	Y343Y	TAC	TAT	synonymous	protein_coding	Y	343	Y	prolyl oligopeptidase family protein
+NZ_CP009978_81706_C_G_0.0	PN96_RS15540	<	W26C	TGG	TGC	missense	protein_coding	W	26	C	prolyl oligopeptidase family protein
+NZ_CP009978_82202_G_A_0.0	PN96_RS15545	<	G216G	GGC	GGT	synonymous	protein_coding	G	216	G	LysR family transcriptional regulator
+NZ_CP009978_89175_G_A_0.0	PN96_RS15575	>	A38T	GCC	ACC	missense	protein_coding	A	38	T	DUF3859 domain-containing protein
+NZ_CP009978_93108_G_A_0.0	PN96_RS15595/PN96_RS15600	</<				intergenic	intergenic				glycine C-acetyltransferase/bifunctional diguanylate cyclase/phosphodiesterase
+NZ_CP009978_93584_C_A_0.0	PN96_RS15600	<	T678T	ACG	ACT	synonymous	protein_coding	T	678	T	bifunctional diguanylate cyclase/phosphodiesterase
+NZ_CP009978_95672_G_A_0.0	PN96_RS15605	<	P292L	CCA	CTA	missense	protein_coding	P	292	L	transporter substrate-binding domain-containing protein
+NZ_CP009978_98223_A_G_0.0	PN96_RS15610/sodC	</>				intergenic	intergenic				aminotransferase class V-fold PLP-dependent enzyme/superoxide dismutase family protein
+NZ_CP009978_108000_T_C_0.0	PN96_RS15670/PN96_RS15675	</>				intergenic	intergenic				hypothetical protein/DMT family transporter
+NZ_CP009978_108056_T_C_0.0	PN96_RS15670/PN96_RS15675	</>				intergenic	intergenic				hypothetical protein/DMT family transporter
+NZ_CP009978_120860_G__-1.0	PN96_RS15740	>	G89Δ1	GGC	GCA	frameshift	protein_coding	G	89	Δ1	alpha/beta fold hydrolase
+NZ_CP009978_128330_A__-1.0	PN96_RS15770/PN96_RS15775	>/>				intergenic	intergenic				DUF1835 domain-containing protein/dicarboxylate/amino acid:cation symporter
+NZ_CP009978_128339_T__-1.0	PN96_RS15770/PN96_RS15775	>/>				intergenic	intergenic				DUF1835 domain-containing protein/dicarboxylate/amino acid:cation symporter
+NZ_CP009978_128392_C_T_0.0	PN96_RS15770/PN96_RS15775	>/>				intergenic	intergenic				DUF1835 domain-containing protein/dicarboxylate/amino acid:cation symporter
+NZ_CP009978_131940_ACCCA...CGATC (80 bp)__-80.0	PN96_RS15790	<	V24Δ80	GTG	AGA	frameshift	protein_coding	V	24	Δ80	YjiG family protein
+NZ_CP009978_131986_GCTT__-4.0	PN96_RS15790	<	P9Δ4	CCT	CTA	frameshift	protein_coding	P	9	Δ4	YjiG family protein
+NZ_CP009978_134421_G_A_0.0	PN96_RS15800	<	R222C	CGT	TGT	missense	protein_coding	R	222	C	alpha-amylase
+NZ_CP009978_135521_C_T_0.0	mtgA	<	A135T	GCA	ACA	missense	protein_coding	A	135	T	monofunctional biosynthetic peptidoglycan transglycosylase
+NZ_CP009978_143916_ATAAC...GTTAC (89 bp)__-89.0	malT	>	H14Δ89	CAT	CGG	frameshift	protein_coding	H	14	Δ89	HTH-type transcriptional regulator MalT
+NZ_CP009978_147492_T_G_0.0	PN96_RS15830	>	V117G	GTA	GGA	missense	protein_coding	V	117	G	DUF368 domain-containing protein
+NZ_CP009978_157628_G_A_0.0	pulA	>	R676H	CGT	CAT	missense	protein_coding	R	676	H	pullulanase-type alpha-1%2C6-glucosidase
+NZ_CP009978_158233_ATGCT...CCGTG (103 bp)__-103.0	pulA	>	ΔtrmB, ΔpulA			large_deletion	protein_coding				pullulanase-type alpha-1%2C6-glucosidase
+NZ_CP009978_159989_A__-1.0	PN96_RS15875	<	L456Δ1	TTG	TGT	frameshift	protein_coding	L	456	Δ1	alpha-amylase family glycosyl hydrolase
+NZ_CP009978_161323_G_A_0.0	PN96_RS15875	<	A11A	GCC	GCT	synonymous	protein_coding	A	11	A	alpha-amylase family glycosyl hydrolase
+NZ_CP009978_163452_CTTGT...TCCCA (63 bp)__-63.0	PN96_RS15890	<	K329Δ63	AAG	ACT	aa_indel	protein_coding	K	329	Δ63	maltoporin
+NZ_CP009978_185679_T_G_0.0	PN96_RS15975	>	L324V	TTA	GTA	missense	protein_coding	L	324	V	aromatic amino acid transporter
+NZ_CP009978_191095_C_T_0.0	PN96_RS16015	>	A82V	GCG	GTG	missense	protein_coding	A	82	V	glutathione S-transferase family protein
+NZ_CP009978_197464_A_G_0.0	PN96_RS16040	<	L148P	CTC	CCC	missense	protein_coding	L	148	P	LysR substrate-binding domain-containing protein
+NZ_CP009978_208245_G_T_0.0	PN96_RS16085/PN96_RS16090	>/>				intergenic	intergenic				hypothetical protein/M6 family metalloprotease domain-containing protein
+NZ_CP009978_208959_G_A_0.0	PN96_RS16090	>	Q96Q	CAG	CAA	synonymous	protein_coding	Q	96	Q	M6 family metalloprotease domain-containing protein
+NZ_CP009978_232041_A_G_0.0	PN96_RS16160/PN96_RS16165	</>				intergenic	intergenic				SulP family inorganic anion transporter/glycoside hydrolase family 2 protein
+NZ_CP009978_238762_T_G_0.0	PN96_RS16175/PN96_RS16180	</<				intergenic	intergenic				methyl-accepting chemotaxis protein/ABC transporter ATP-binding protein
+NZ_CP009978_259610__A_1.0	PN96_RS16245	<	G143::1	GGT	GTT	frameshift	protein_coding	G	143	::1	arabinose ABC transporter substrate-binding protein
+NZ_CP009978_278468_A_C_0.0	PN96_RS16325	>	R138R	AGA	CGA	synonymous	protein_coding	R	138	R	ABC transporter ATP-binding protein
+NZ_CP009978_282136_T_G_0.0	PN96_RS16335	>	I300S	ATC	AGC	missense	protein_coding	I	300	S	lipocalin-like domain-containing protein
+NZ_CP009978_294096_A_G_0.0	PN96_RS16385/PN96_RS16395	</<				intergenic	intergenic				hypothetical protein/1-pyrroline-5-carboxylate dehydrogenase
+NZ_CP009978_308870_G_A_0.0	PN96_RS16445	>	A180T	GCA	ACA	missense	protein_coding	A	180	T	LapD/MoxY N-terminal periplasmic domain-containing protein
+NZ_CP009978_317295_G_T_0.0	PN96_RS16470	<	A209D	GCT	GAT	missense	protein_coding	A	209	D	DUF342 domain-containing protein
+NZ_CP009978_323538_C_T_0.0	PN96_RS16485/PN96_RS16490	</>				intergenic	intergenic				AAA family ATPase/replication initiator protein RctB domain-containing protein
+NZ_CP009978_334414_A_C_0.0	PN96_RS16545	>	Y164S	TAC	TCC	missense	protein_coding	Y	164	S	hypothetical protein
+NZ_CP009978_338660_C_T_0.0	gltS	>	H24Y	CAT	TAT	missense	protein_coding	H	24	Y	sodium/glutamate symporter
+NZ_CP009978_339750_T_C_0.0	gltS	>	V387A	GTG	GCG	missense	protein_coding	V	387	A	sodium/glutamate symporter
+NZ_CP009978_344704_GTAGTCTTCCGT__-12.0	PN96_RS16605	<	Y108Δ12	TAC	CAA	aa_indel	protein_coding	Y	108	Δ12	DUF413 domain-containing protein
+NZ_CP009978_350114_C_T_0.0	PN96_RS16640	<	G193S	GGC	AGC	missense	protein_coding	G	193	S	YitT family protein
+NZ_CP009978_353197_C_T_0.0	nhaD/PN96_RS16660	</<				intergenic	intergenic				sodium:proton antiporter NhaD/acyltransferase
+NZ_CP009978_355139_C_T_0.0	PN96_RS16665/PN96_RS16670	>/>				intergenic	intergenic				TetR/AcrR family transcriptional regulator/alpha/beta hydrolase
+NZ_CP009978_362454_A_G_0.0	PN96_RS16695	>	K304R	AAG	AGG	missense	protein_coding	K	304	R	MATE family efflux transporter
+NZ_CP009978_368670_C_A_0.0	PN96_RS16700/PN96_RS16705	</<				intergenic	intergenic				PASTA domain-containing protein/RluA family pseudouridine synthase
+NZ_CP009978_372904_A_C_0.0	PN96_RS16720	<	L85*	TTA	TGA	nonsense	protein_coding	L	85	*	oxidoreductase
+NZ_CP009978_375628_A_C_0.0	PN96_RS16730	<	L3L	CTT	CTG	synonymous	protein_coding	L	3	L	S-(hydroxymethyl)glutathione dehydrogenase/class III alcohol dehydrogenase
+NZ_CP009978_380469_C_T_0.0	PN96_RS16760	>	A67V	GCA	GTA	missense	protein_coding	A	67	V	YgjV family protein
+NZ_CP009978_381301_GGTGAAGGTT__-10.0	PN96_RS16765	>	G139Δ10	GGT	ACC	frameshift	protein_coding	G	139	Δ10	RpiB/LacA/LacB family sugar-phosphate isomerase
+NZ_CP009978_398579__T_1.0	PN96_RS16865	<	K19::1	AAG	AAG	frameshift	protein_coding	K	19	::1	HAD family hydrolase
+NZ_CP009978_405579_C_T_0.0	tenA	<	E176E	GAG	GAA	synonymous	protein_coding	E	176	E	thiaminase II
+NZ_CP009978_406729_A_T_0.0	PN96_RS16905	<	L116Q	CTG	CAG	missense	protein_coding	L	116	Q	ABC transporter substrate-binding protein
+NZ_CP009978_416841_C_A_0.0	PN96_RS16965/PN96_RS16970	>/>				intergenic	intergenic				tRNA-Val/23S ribosomal RNA
+NZ_CP009978_418265_C_A_0.0	PN96_RS16970	>				noncoding	rRNA				23S ribosomal RNA
+NZ_CP009978_420918_C_T_0.0	PN96_RS16985	>	L134L	CTA	TTA	synonymous	protein_coding	L	134	L	hypothetical protein
+NZ_CP009978_422448_G_T_0.0	PN96_RS16990/PN96_RS16995	>/<				intergenic	intergenic				hypothetical protein/YibL family ribosome-associated protein
+NZ_CP009978_436602_TTGT__-4.0	PN96_RS17060/PN96_RS17065	>/>				intergenic	intergenic				tetratricopeptide repeat protein/porin
+NZ_CP009978_445688_G_C_0.0	PN96_RS17090	>	V201L	GTG	CTG	missense	protein_coding	V	201	L	MBL fold metallo-hydrolase
+NZ_CP009978_447741_A_C_0.0	rimK_2/PN96_RS17105	</<				intergenic	intergenic				30S ribosomal protein S6--L-glutamate ligase/YggL family protein
+NZ_CP009978_457943_G_A_0.0	PN96_RS17150	>	A176A	GCG	GCA	synonymous	protein_coding	A	176	A	NupC/NupG family nucleoside CNT transporter
+NZ_CP009978_461732_AATCA__-5.0	PN96_RS17165	>	K387Δ5	AAA	AGA	frameshift	protein_coding	K	387	Δ5	diguanylate cyclase
+NZ_CP009978_461923_A_T_0.0	PN96_RS17165	>	K451*	AAG	TAG	nonsense	protein_coding	K	451	*	diguanylate cyclase
+NZ_CP009978_464304_G_A_0.0	PN96_RS17175	>	G92S	GGT	AGT	missense	protein_coding	G	92	S	malate synthase
+NZ_CP009978_464807_G_A_0.0	PN96_RS17180	<	P308S	CCC	TCC	missense	protein_coding	P	308	S	GGDEF domain-containing protein
+NZ_CP009978_485480_C_T_0.0	PN96_RS17280	>	Q112*	CAG	TAG	nonsense	protein_coding	Q	112	*	efflux transporter outer membrane subunit
+NZ_CP009978_487692_T_G_0.0	PN96_RS17285	<	Y54S	TAT	TCT	missense	protein_coding	Y	54	S	SGNH/GDSL hydrolase family protein
+NZ_CP009978_489814_C_T_0.0	PN96_RS17290	>	T497I	ACT	ATT	missense	protein_coding	T	497	I	S8 family serine peptidase
+NZ_CP009978_500125_TCTTG...CTGCA (83 bp)__-83.0	PN96_RS17340	>	I134Δ83	ATC	AAT	frameshift	protein_coding	I	134	Δ83	multidrug transporter
+NZ_CP009978_514110_G_A_0.0	PN96_RS17395	>	S75N	AGC	AAC	missense	protein_coding	S	75	N	sodium:proton antiporter
+NZ_CP009978_525904__CAACGCTTTATCTT_14.0	PN96_RS17455	<	E84::14	GAA	AAG	frameshift	protein_coding	E	84	::14	helix-turn-helix domain-containing protein
+NZ_CP009978_529451_G_A_0.0	eat	>	A269A	GCG	GCA	synonymous	protein_coding	A	269	A	ethanolamine permease
+NZ_CP009978_535208_G_A_0.0	PN96_RS17505	>	G100D	GGT	GAT	missense	protein_coding	G	100	D	glycine zipper 2TM domain-containing protein
+NZ_CP009978_555175_C_T_0.0	PN96_RS17600/PN96_RS17610	>/<				intergenic	intergenic				hypothetical protein/HAD family phosphatase
+NZ_CP009978_556658_CTTCT...CATGG (17 bp)__-17.0	PN96_RS17615	<	A197Δ17	GCC	CCA	frameshift	protein_coding	A	197	Δ17	ABC transporter ATP-binding protein
+NZ_CP009978_577705_TGTAGGGGGACTT__-13.0	ppsA/PN96_RS17700	</>				intergenic	intergenic				phosphoenolpyruvate synthase/pyruvate%2C water dikinase regulatory protein
+NZ_CP009978_590609_A_G_0.0	PN96_RS17745/PN96_RS17750	</>				intergenic	intergenic				MarR family winged helix-turn-helix transcriptional regulator/DMT family transporter
+NZ_CP009978_593162_C_A_0.0	rnr_2	<	M559I	ATG	ATT	missense	protein_coding	M	559	I	ribonuclease R
+NZ_CP009978_619027_GTGAT...ATGGT (89 bp)__-89.0	PN96_RS17880	<	H182Δ89	CAC	TTA	frameshift	protein_coding	H	182	Δ89	aspartate aminotransferase family protein
+NZ_CP009978_622695_A_C_0.0	doeB	<	V42G	GTG	GGG	missense	protein_coding	V	42	G	N(2)-acetyl-L-2%2C4-diaminobutanoate deacetylase DoeB
+NZ_CP009978_632670_G_A_0.0	PN96_RS17930	<	Q132*	CAG	TAG	nonsense	protein_coding	Q	132	*	AraC family transcriptional regulator
+NZ_CP009978_634350_C_T_0.0	PN96_RS17940	>	A119V	GCG	GTG	missense	protein_coding	A	119	V	2%2C4'-dihydroxyacetophenone dioxygenase family protein
+NZ_CP009978_639410_G_A_0.0	PN96_RS17955	>	E879E	GAG	GAA	synonymous	protein_coding	E	879	E	amylo-alpha-1%2C6-glucosidase
+NZ_CP009978_663432_T_G_0.0	PN96_RS18090	>	G81G	GGT	GGG	synonymous	protein_coding	G	81	G	thiol:disulfide interchange protein DsbA/DsbL
+NZ_CP009978_681712_A_G_0.0	PN96_RS18175/PN96_RS18180	</>				intergenic	intergenic				glyceraldehyde-3-phosphate dehydrogenase/Gfo/Idh/MocA family protein
+NZ_CP009978_682863_C_T_0.0	PN96_RS18180	>	L248L	CTA	TTA	synonymous	protein_coding	L	248	L	Gfo/Idh/MocA family protein
+NZ_CP009978_687639_G_A_0.0	PN96_RS18210	>				noncoding	pseudogene				frameshifted
+NZ_CP009978_689807_T_C_0.0	luxQ	>	V521A	GTG	GCG	missense	protein_coding	V	521	A	quorum-sensing autoinducer 2 sensor kinase/phosphatase LuxQ
+NZ_CP009978_695624_C_A_0.0	PN96_RS18245	>	Q13K	CAA	AAA	missense	protein_coding	Q	13	K	Lrp/AsnC family transcriptional regulator
+NZ_CP009978_705693_T_C_0.0	phaC	>	I142I	ATT	ATC	synonymous	protein_coding	I	142	I	class I poly(R)-hydroxyalkanoic acid synthase
+NZ_CP009978_717935_T_G_0.0	PN96_RS18360/vmeY	</>				intergenic	intergenic				dCMP deaminase family protein/multidrug efflux RND transporter periplasmic adaptor subunit VmeY
+NZ_CP009978_719117_A_G_0.0	vmeY	>	I352V	ATC	GTC	missense	protein_coding	I	352	V	multidrug efflux RND transporter periplasmic adaptor subunit VmeY
+NZ_CP009978_721645_G_T_0.0	vmeZ	>	A816S	GCA	TCA	missense	protein_coding	A	816	S	multidrug efflux RND transporter permease subunit VmeZ
+NZ_CP009978_725135_A_G_0.0	PN96_RS18385	>	Q116Q	CAA	CAG	synonymous	protein_coding	Q	116	Q	beta-phosphoglucomutase family hydrolase
+NZ_CP009978_725451_T_G_0.0	PN96_RS18385/PN96_RS18390	>/<				intergenic	intergenic				beta-phosphoglucomutase family hydrolase/OmpA family protein
+NZ_CP009978_725600_G_A_0.0	PN96_RS18390	<	P294L	CCA	CTA	missense	protein_coding	P	294	L	OmpA family protein
+NZ_CP009978_726442_AGCTACCACC__-10.0	PN96_RS18390	<	A13Δ10	GCT	GCG	frameshift	protein_coding	A	13	Δ10	OmpA family protein
+NZ_CP009978_726554_T_C_0.0	PN96_RS18390/aroG	</>				intergenic	intergenic				OmpA family protein/3-deoxy-7-phosphoheptulonate synthase AroG
+NZ_CP009978_726720_G_A_0.0	PN96_RS18390/aroG	</>				intergenic	intergenic				OmpA family protein/3-deoxy-7-phosphoheptulonate synthase AroG
+NZ_CP009978_727124_A_C_0.0	aroG	>	I62L	ATC	CTC	missense	protein_coding	I	62	L	3-deoxy-7-phosphoheptulonate synthase AroG
+NZ_CP009978_740708_C_T_0.0	moeA	<	G275D	GGC	GAC	missense	protein_coding	G	275	D	molybdopterin molybdotransferase MoeA
+NZ_CP009978_744449_C_T_0.0	clcA	<	W251*	TGG	TAG	nonsense	protein_coding	W	251	*	H(+)/Cl(-) exchange transporter ClcA
+NZ_CP009978_744519_G_A_0.0	clcA	<	R228W	CGG	TGG	missense	protein_coding	R	228	W	H(+)/Cl(-) exchange transporter ClcA
+NZ_CP009978_745182___0.0	clcA	<	reversion	ATT	TTG	reversion	protein_coding	I	7	I	H(+)/Cl(-) exchange transporter ClcA
+NZ_CP009978_745182_T__-1.0	clcA	<	I7Δ1	ATT	TTG	frameshift	protein_coding	I	7	Δ1	H(+)/Cl(-) exchange transporter ClcA
+NZ_CP009978_745183_TC__-2.0	clcA	<	R6Δ2	AGA	GAA	frameshift	protein_coding	R	6	Δ2	H(+)/Cl(-) exchange transporter ClcA
+NZ_CP009978_745184_C__-1.0	clcA	<	R6Δ1	AGA	AAA	frameshift	protein_coding	R	6	Δ1	H(+)/Cl(-) exchange transporter ClcA
+NZ_CP009978_745601_G_A_0.0	clcA/PN96_RS18470	</>				intergenic	intergenic				H(+)/Cl(-) exchange transporter ClcA/hypothetical protein
+NZ_CP009978_752393_C_T_0.0	PN96_RS18505	>	S17F	TCT	TTT	missense	protein_coding	S	17	F	alpha/beta hydrolase
+NZ_CP009978_769380_G_A_0.0	catA	>	G15D	GGT	GAT	missense	protein_coding	G	15	D	catechol 1%2C2-dioxygenase
+NZ_CP009978_770765_T_G_0.0	PN96_RS18600	>	G134G	GGT	GGG	synonymous	protein_coding	G	134	G	Rieske 2Fe-2S domain-containing protein
+NZ_CP009978_773645_C_T_0.0	benD	>	C123C	TGC	TGT	synonymous	protein_coding	C	123	C	benzoate diol dehydrogenase BenD
+NZ_CP009978_780679_A_G_0.0	PN96_RS18640/PN96_RS18645	</>				intergenic	intergenic				Lrp/AsnC family transcriptional regulator/ornithine cyclodeaminase
+NZ_CP009978_781611_A_G_0.0	PN96_RS18645	>	K279R	AAG	AGG	missense	protein_coding	K	279	R	ornithine cyclodeaminase
+NZ_CP009978_786261_C_T_0.0	PN96_RS18665	<	V137I	GTA	ATA	missense	protein_coding	V	137	I	AraC family transcriptional regulator
+NZ_CP009978_792898_T_C_0.0	PN96_RS18695/PN96_RS18700	>/>				intergenic	intergenic				TAXI family TRAP transporter solute-binding subunit/TRAP transporter fused permease subunit
+NZ_CP009978_802985_C_A_0.0	PN96_RS18735	<	G121V	GGT	GTT	missense	protein_coding	G	121	V	LysR family transcriptional regulator
+NZ_CP009978_803167_C_T_0.0	PN96_RS18735	<	T60T	ACG	ACA	synonymous	protein_coding	T	60	T	LysR family transcriptional regulator
+NZ_CP009978_814805_A_G_0.0	PN96_RS18790	>	K285K	AAA	AAG	synonymous	protein_coding	K	285	K	amidohydrolase family protein
+NZ_CP009978_816491_A_C_0.0	PN96_RS18805	<	L240R	CTG	CGG	missense	protein_coding	L	240	R	siderophore ABC transporter substrate-binding protein
+NZ_CP009978_817065_G__-1.0	PN96_RS18805	<	L49Δ1	CTC	TCG	frameshift	protein_coding	L	49	Δ1	siderophore ABC transporter substrate-binding protein
+NZ_CP009978_818461_T_G_0.0	PN96_RS18810	<	T326P	ACC	CCC	missense	protein_coding	T	326	P	TonB-dependent receptor domain-containing protein
+NZ_CP009978_819204_G_T_0.0	PN96_RS18810	<	S78*	TCG	TAG	nonsense	protein_coding	S	78	*	TonB-dependent receptor domain-containing protein
+NZ_CP009978_826677_T_G_0.0	PN96_RS18840	<	I217L	ATC	CTC	missense	protein_coding	I	217	L	MBL fold metallo-hydrolase
+NZ_CP009978_827415_C_T_0.0	PN96_RS18845	<	A424T	GCC	ACC	missense	protein_coding	A	424	T	TRAP transporter large permease
+NZ_CP009978_828388_C_T_0.0	PN96_RS18845	<	M99I	ATG	ATA	missense	protein_coding	M	99	I	TRAP transporter large permease
+NZ_CP009978_829656_A_T_0.0	PN96_RS18855	<	T227T	ACT	ACA	synonymous	protein_coding	T	227	T	TRAP transporter substrate-binding protein
+NZ_CP009978_830087_G_A_0.0	PN96_RS18855	<	R84C	CGT	TGT	missense	protein_coding	R	84	C	TRAP transporter substrate-binding protein
+NZ_CP009978_836965_C_T_0.0	PN96_RS24030	>	P104S	CCC	TCC	missense	protein_coding	P	104	S	VCBS domain-containing protein
+NZ_CP009978_839096_C_T_0.0	PN96_RS24030	>	A814V	GCG	GTG	missense	protein_coding	A	814	V	VCBS domain-containing protein
+NZ_CP009978_844683_G_T_0.0	PN96_RS24030	>	Q2676H	CAG	CAT	missense	protein_coding	Q	2676	H	VCBS domain-containing protein
+NZ_CP009978_850691_C_T_0.0	PN96_RS18890	<	D54N	GAC	AAC	missense	protein_coding	D	54	N	TRAP transporter large permease
+NZ_CP009978_852225_T_G_0.0	PN96_RS18900	<	K66Q	AAA	CAA	missense	protein_coding	K	66	Q	TRAP transporter substrate-binding protein
+NZ_CP009978_853818_G_A_0.0	paaZ	>	E375E	GAG	GAA	synonymous	protein_coding	E	375	E	phenylacetic acid degradation bifunctional protein PaaZ
+NZ_CP009978_853819_G_C_0.0	paaZ	>	G376R	GGC	CGC	missense	protein_coding	G	376	R	phenylacetic acid degradation bifunctional protein PaaZ
+NZ_CP009978_853819_GG_CC_0.0	paaZ	>	G376::0	GGC	CCC	aa_indel	protein_coding	G	376	::0	phenylacetic acid degradation bifunctional protein PaaZ
+NZ_CP009978_854837_A_G_0.0	paaZ/paaA	>/>				intergenic	intergenic				phenylacetic acid degradation bifunctional protein PaaZ/1%2C2-phenylacetyl-CoA epoxidase subunit PaaA
+NZ_CP009978_854933_A_G_0.0	paaZ/paaA	>/>				intergenic	intergenic				phenylacetic acid degradation bifunctional protein PaaZ/1%2C2-phenylacetyl-CoA epoxidase subunit PaaA
+NZ_CP009978_858466_A_C_0.0	paaE	>	E324D	GAA	GAC	missense	protein_coding	E	324	D	1%2C2-phenylacetyl-CoA epoxidase subunit PaaE
+NZ_CP009978_863097_G_A_0.0	paaI/paaK	>/>				intergenic	intergenic				hydroxyphenylacetyl-CoA thioesterase PaaI/phenylacetate--CoA ligase PaaK
+NZ_CP009978_885418_T_C_0.0	nadE	>	L549S	TTA	TCA	missense	protein_coding	L	549	S	NAD(+) synthase
+NZ_CP009978_892673_T__-1.0	PN96_RS19120/PN96_RS19125	</>				intergenic	intergenic				LysR family transcriptional regulator/MFS transporter
+NZ_CP009978_894013_A_C_0.0	PN96_RS19125/PN96_RS19130	>/>				intergenic	intergenic				MFS transporter/O-acetylserine/cysteine exporter
+NZ_CP009978_895125_T_A_0.0	PN96_RS19130/PN96_RS19135	>/>				intergenic	intergenic				O-acetylserine/cysteine exporter/DOPA 4%2C5-dioxygenase family protein
+NZ_CP009978_908949_G_A_0.0	PN96_RS19180	>	W358*	TGG	TGA	nonsense	protein_coding	W	358	*	ABC transporter substrate-binding protein
+NZ_CP009978_918163_C_T_0.0	PN96_RS19225	<	Q230Q	CAG	CAA	synonymous	protein_coding	Q	230	Q	LysR family transcriptional regulator
+NZ_CP009978_928543_A_G_0.0	PN96_RS19275	>	N288S	AAC	AGC	missense	protein_coding	N	288	S	FUSC family protein
+NZ_CP009978_932903_A_G_0.0	PN96_RS19290	<	D169D	GAT	GAC	synonymous	protein_coding	D	169	D	enoyl-CoA hydratase-related protein
+NZ_CP009978_933834_G_A_0.0	PN96_RS19295	<	P431S	CCA	TCA	missense	protein_coding	P	431	S	carboxyl transferase domain-containing protein
+NZ_CP009978_947887_ATGAC...CGGTA (525 bp)__-525.0	betA	>	ΔPN96_RS04455, ΔbetA			large_deletion	protein_coding				choline dehydrogenase
+NZ_CP009978_960969_C_T_0.0	narL	<	S100N	AGT	AAT	missense	protein_coding	S	100	N	two-component system response regulator NarL
+NZ_CP009978_962774_C_T_0.0	PN96_RS19410	<	A120T	GCC	ACC	missense	protein_coding	A	120	T	bifunctional protein-serine/threonine kinase/phosphatase
+NZ_CP009978_972508_G_A_0.0	nifH	>	E258E	GAG	GAA	synonymous	protein_coding	E	258	E	nitrogenase iron protein
+NZ_CP009978_974556_G_A_0.0	nifK	>	V111I	GTT	ATT	missense	protein_coding	V	111	I	nitrogenase molybdenum-iron protein subunit beta
+NZ_CP009978_977159_A_C_0.0	PN96_RS19465/nifE	>/>				intergenic	intergenic				hypothetical protein/nitrogenase iron-molybdenum cofactor biosynthesis protein NifE
+NZ_CP009978_981042_C_T_0.0	fdxB/nifU	>/>				intergenic	intergenic				ferredoxin III%2C nif-specific/Fe-S cluster assembly protein NifU
+NZ_CP009978_984663_C_T_0.0	PN96_RS19505	>	S84S	AGC	AGT	synonymous	protein_coding	S	84	S	nitrogenase-stabilizing/protective protein NifW
+NZ_CP009978_984764_A_C_0.0	PN96_RS19510	>	N19H	AAT	CAT	missense	protein_coding	N	19	H	nitrogen fixation protein NifZ
+NZ_CP009978_994491__T_1.0	PN96_RS19545/PN96_RS19550	</>				intergenic	intergenic				LysR substrate-binding domain-containing protein/DMT family transporter
+NZ_CP009978_996187_C_T_0.0	PN96_RS19560	<	S392N	AGC	AAC	missense	protein_coding	S	392	N	TRAP transporter large permease subunit
+NZ_CP009978_1029494_A_G_0.0	PN96_RS19715	>	E374E	GAA	GAG	synonymous	protein_coding	E	374	E	beta-glucoside-specific PTS transporter subunit IIABC
+NZ_CP009978_1044223_A_G_0.0	PN96_RS19760/PN96_RS19765	</<				intergenic	intergenic				hypothetical protein/tyrosine-protein phosphatase
+NZ_CP009978_1048275_C_T_0.0	PN96_RS19775	<	A190T	GCG	ACG	missense	protein_coding	A	190	T	LysR family transcriptional regulator
+NZ_CP009978_1048719_C_T_0.0	PN96_RS19775	<	E42K	GAA	AAA	missense	protein_coding	E	42	K	LysR family transcriptional regulator
+NZ_CP009978_1052331_C_T_0.0	PN96_RS19790	<	R540K	AGG	AAG	missense	protein_coding	R	540	K	ATP-binding protein
+NZ_CP009978_1057801_G_A_0.0	PN96_RS19805/PN96_RS19815	>/>				intergenic	intergenic				FAD-binding oxidoreductase/hypothetical protein
+NZ_CP009978_1070004_T_G_0.0	PN96_RS19855	<	I119L	ATT	CTT	missense	protein_coding	I	119	L	DMT family transporter
+NZ_CP009978_1070646_C_T_0.0	PN96_RS19860	>	A43V	GCG	GTG	missense	protein_coding	A	43	V	helix-turn-helix domain-containing protein
+NZ_CP009978_1080695_T_C_0.0	PN96_RS19915/PN96_RS19920	</>				intergenic	intergenic				tRNA-Gly/DUF4136 domain-containing protein
+NZ_CP009978_1107129_C_T_0.0	PN96_RS20030	<	L394L	TTG	TTA	synonymous	protein_coding	L	394	L	fatty acid cis/trans isomerase
+NZ_CP009978_1122846_A_G_0.0	PN96_RS20095	<	V251A	GTT	GCT	missense	protein_coding	V	251	A	OFA family MFS transporter
+NZ_CP009978_1126080_T_C_0.0	PN96_RS20105	<	D146G	GAC	GGC	missense	protein_coding	D	146	G	M48 family metallopeptidase
+NZ_CP009978_1130381_C_T_0.0	PN96_RS20120/PN96_RS20125	</>				intergenic	intergenic				fatty acid desaturase/GNAT family N-acetyltransferase
+NZ_CP009978_1133124_A_C_0.0	PN96_RS20130	>	K629T	AAA	ACA	missense	protein_coding	K	629	T	hybrid sensor histidine kinase/response regulator
+NZ_CP009978_1158103_C_G_0.0	PN96_RS20235/PN96_RS20245	>/>				intergenic	intergenic				glutamate synthase-related protein/nitrogenase-stabilizing/protective protein NifW
+NZ_CP009978_1158554_C_T_0.0	PN96_RS20235/PN96_RS20245	>/>				intergenic	intergenic				glutamate synthase-related protein/nitrogenase-stabilizing/protective protein NifW
+NZ_CP009978_1173453_G_A_0.0	PN96_RS20325	>	G214R	GGG	AGG	missense	protein_coding	G	214	R	amino acid ABC transporter ATP-binding protein
+NZ_CP009978_1176010_C_T_0.0	PN96_RS20335	>	R58C	CGT	TGT	missense	protein_coding	R	58	C	ABC transporter permease
+NZ_CP009978_1176688_C_T_0.0	PN96_RS20335	>	L284L	CTG	TTG	synonymous	protein_coding	L	284	L	ABC transporter permease
+NZ_CP009978_1179441_A_C_0.0	PN96_RS20350	<	L692R	CTA	CGA	missense	protein_coding	L	692	R	penicillin acylase family protein
+NZ_CP009978_1179861_C_T_0.0	PN96_RS20350	<	G552D	GGT	GAT	missense	protein_coding	G	552	D	penicillin acylase family protein
+NZ_CP009978_1190292_G_C_0.0	PN96_RS20395	>	K2N	AAG	AAC	missense	protein_coding	K	2	N	AAA family ATPase
+NZ_CP009978_1198551_T_G_0.0	PN96_RS20430	>	I126S	ATC	AGC	missense	protein_coding	I	126	S	TRAP transporter small permease
+NZ_CP009978_1208893_C_T_0.0	PN96_RS20490/PN96_RS20495	</>				intergenic	intergenic				NUDIX hydrolase/ATPase RavA domain-containing protein
+NZ_CP009978_1208903_A_G_0.0	PN96_RS20490/PN96_RS20495	</>				intergenic	intergenic				NUDIX hydrolase/ATPase RavA domain-containing protein
+NZ_CP009978_1208904_C_T_0.0	PN96_RS20490/PN96_RS20495	</>				intergenic	intergenic				NUDIX hydrolase/ATPase RavA domain-containing protein
+NZ_CP009978_1229009__GATTT...AGATT (19 bp)_19.0	rnk/PN96_RS20605	</>				intergenic	intergenic				nucleoside diphosphate kinase regulator/formate/nitrite transporter family protein
+NZ_CP009978_1246142_G_A_0.0	PN96_RS20670/fdhD	</<				intergenic	intergenic				hydroxymethylglutaryl-CoA reductase/formate dehydrogenase accessory sulfurtransferase FdhD
+NZ_CP009978_1248116_C_T_0.0	PN96_RS20680/PN96_RS20685	</>				intergenic	intergenic				LysR family transcriptional regulator/FdhF/YdeP family oxidoreductase
+NZ_CP009978_1257162_T_C_0.0	PN96_RS20715	>	V882A	GTT	GCT	missense	protein_coding	V	882	A	efflux RND transporter permease subunit
+NZ_CP009978_1261051_C_T_0.0	nrdD	>	N313N	AAC	AAT	synonymous	protein_coding	N	313	N	anaerobic ribonucleoside-triphosphate reductase
+NZ_CP009978_1264924_C_T_0.0	PN96_RS20750	>	P165L	CCG	CTG	missense	protein_coding	P	165	L	AraC family transcriptional regulator
+NZ_CP009978_1279971_T_G_0.0	pntB/vxrA	>/>				intergenic	intergenic				Re/Si-specific NAD(P)(+) transhydrogenase subunit beta/sensor histidine kinase VxrA
+NZ_CP009978_1280245_G_T_0.0	vxrA	>	K74N	AAG	AAT	missense	protein_coding	K	74	N	sensor histidine kinase VxrA
+NZ_CP009978_1281130_A_G_0.0	vxrA	>	V369V	GTA	GTG	synonymous	protein_coding	V	369	V	sensor histidine kinase VxrA
+NZ_CP009978_1281236_G_T_0.0	vxrA	>	V405F	GTT	TTT	missense	protein_coding	V	405	F	sensor histidine kinase VxrA
+NZ_CP009978_1282417_A_C_0.0	PN96_RS20840	>	Q97P	CAA	CCA	missense	protein_coding	Q	97	P	DUF2861 family protein
+NZ_CP009978_1282529__TGATA...TCAGC (18 bp)_18.0	PN96_RS20840	>	A134::18	GCT	GCT	aa_indel	protein_coding	A	134	::18	DUF2861 family protein
+NZ_CP009978_1282773_C_G_0.0	PN96_RS20840	>	H216D	CAT	GAT	missense	protein_coding	H	216	D	DUF2861 family protein
+NZ_CP009978_1284730_T_C_0.0	PN96_RS20850/PN96_RS20855	>/>				intergenic	intergenic				YoaH family protein/universal stress protein
+NZ_CP009978_1284838_G_T_0.0	PN96_RS20850/PN96_RS20855	>/>				intergenic	intergenic				YoaH family protein/universal stress protein
+NZ_CP009978_1288823_T_G_0.0	PN96_RS20885	<	A249A	GCA	GCC	synonymous	protein_coding	A	249	A	D-alanine--D-alanine ligase
+NZ_CP009978_1293295_T__-1.0	PN96_RS20900	<	N291Δ1	AAT	ATT	frameshift	protein_coding	N	291	Δ1	LysR family transcriptional regulator
+NZ_CP009978_1294872_G_A_0.0	PN96_RS20900/PN96_RS20910	</<				intergenic	intergenic				LysR family transcriptional regulator/diguanylate cyclase domain-containing protein
+NZ_CP009978_1294991_TAAGT...GTACC (105 bp)__-105.0	PN96_RS20900/PN96_RS20910	</<	ΔPN96_RS06040			large_deletion	intergenic				LysR family transcriptional regulator/diguanylate cyclase domain-containing protein
+NZ_CP009978_1295521_T_G_0.0	PN96_RS20900/PN96_RS20910	</<				intergenic	intergenic				LysR family transcriptional regulator/diguanylate cyclase domain-containing protein
+NZ_CP009978_1298174_G_A_0.0	PN96_RS20915	>	A44T	GCA	ACA	missense	protein_coding	A	44	T	5-oxoprolinase subunit PxpA
+NZ_CP009978_1302372_C_T_0.0	PN96_RS20935	<	E768K	GAA	AAA	missense	protein_coding	E	768	K	ABC transporter permease
+NZ_CP009978_1311800_A_G_0.0	PN96_RS20965	<	L1L	TTG	CTG	synonymous	protein_coding	L	1	L	DNA-J related domain-containing protein
+NZ_CP009978_1311812_T_G_0.0	PN96_RS20965/PN96_RS20970	</<				intergenic	intergenic				DNA-J related domain-containing protein/isopenicillin N synthase family oxygenase
+NZ_CP009978_1311818_T_G_0.0	PN96_RS20965/PN96_RS20970	</<				intergenic	intergenic				DNA-J related domain-containing protein/isopenicillin N synthase family oxygenase
+NZ_CP009978_1329410_T_G_0.0	PN96_RS21045/PN96_RS21050	>/<				intergenic	intergenic				ATP-dependent endonuclease/DUF1097 domain-containing protein
+NZ_CP009978_1338264_A_G_0.0	PN96_RS21095	<	F3F	TTT	TTC	synonymous	protein_coding	F	3	F	ACP phosphodiesterase
+NZ_CP009978_1340491__AACGAA_6.0	PN96_RS24275	>	N10::6	AAC	AAC	aa_indel	protein_coding	N	10	::6	hypothetical protein
+NZ_CP009978_1340497__AACGAA_6.0	PN96_RS24275	>	N12::6	AAC	AAC	aa_indel	protein_coding	N	12	::6	hypothetical protein
+NZ_CP009978_1344749_C_T_0.0	PN96_RS21130	>	G34G	GGC	GGT	synonymous	protein_coding	G	34	G	formate--tetrahydrofolate ligase
+NZ_CP009978_1344884_A_G_0.0	PN96_RS21130	>	A79A	GCA	GCG	synonymous	protein_coding	A	79	A	formate--tetrahydrofolate ligase
+NZ_CP009978_1383544_C_A_0.0	PN96_RS21290/PN96_RS21295	</<				intergenic	intergenic				peptidoglycan-binding protein/DUF2235 domain-containing protein
+NZ_CP009978_1395204_CGTGATGAAGATGG__-14.0	PN96_RS21340	>	G85Δ14	GGC	GGT	frameshift	protein_coding	G	85	Δ14	copper chaperone PCu(A)C
+NZ_CP009978_1395263__T_1.0	PN96_RS21340	>	L105::1	CTG	CTT	frameshift	protein_coding	L	105	::1	copper chaperone PCu(A)C
+NZ_CP009978_1395263_T_A_0.0	PN96_RS21340	>	L105Q	CTG	CAG	missense	protein_coding	L	105	Q	copper chaperone PCu(A)C
+NZ_CP009978_1398241_A__-1.0	PN96_RS21355/pdhA	</>				intergenic	intergenic				DOPA 4%2C5-dioxygenase family protein/pyruvate dehydrogenase (acetyl-transferring) E1 component subunit alpha
+NZ_CP009978_1407630_G_A_0.0	PN96_RS21385/PN96_RS21390	</>				intergenic	intergenic				DeoR/GlpR family DNA-binding transcription regulator/oxidoreductase
+NZ_CP009978_1414324_TGTCGG__-6.0	acsA/PN96_RS21420	>/>				intergenic	intergenic				acetate--CoA ligase/dihydrolipoamide acetyltransferase family protein
+NZ_CP009978_1415862_C_T_0.0	PN96_RS21420	>	L241F	CTC	TTC	missense	protein_coding	L	241	F	dihydrolipoamide acetyltransferase family protein
+NZ_CP009978_1429936_T_C_0.0	PN96_RS21465/PN96_RS21475	>/>				intergenic	intergenic				NAD-dependent epimerase/dehydratase family protein/sigma-54-dependent Fis family transcriptional regulator
+NZ_CP009978_1429957_T_C_0.0	PN96_RS21465/PN96_RS21475	>/>				intergenic	intergenic				NAD-dependent epimerase/dehydratase family protein/sigma-54-dependent Fis family transcriptional regulator
+NZ_CP009978_1429962__T_1.0	PN96_RS21465/PN96_RS21475	>/>				intergenic	intergenic				NAD-dependent epimerase/dehydratase family protein/sigma-54-dependent Fis family transcriptional regulator
+NZ_CP009978_1437475_T_C_0.0	PN96_RS21495	<	V468V	GTA	GTG	synonymous	protein_coding	V	468	V	alpha-galactosidase
+NZ_CP009978_1437876_C_T_0.0	PN96_RS21495	<	G335R	GGG	AGG	missense	protein_coding	G	335	R	alpha-galactosidase
+NZ_CP009978_1438197_G_A_0.0	PN96_RS21495	<	R228C	CGT	TGT	missense	protein_coding	R	228	C	alpha-galactosidase
+NZ_CP009978_1438968_G_T_0.0	PN96_RS21495/PN96_RS21500	</>				intergenic	intergenic				alpha-galactosidase/LacI family DNA-binding transcriptional regulator
+NZ_CP009978_1448813_A_G_0.0	PN96_RS21545	>	T140A	ACC	GCC	missense	protein_coding	T	140	A	DUF2860 family protein
+NZ_CP009978_1454315_A__-1.0	PN96_RS21565	<	F33Δ1	TTT	TTG	frameshift	protein_coding	F	33	Δ1	membrane protein
+NZ_CP009978_1463540_ACCGC...GTGCA (49 bp)__-49.0	PN96_RS21595	<	V402Δ49	GTT	CTG	frameshift	protein_coding	V	402	Δ49	sodium:alanine symporter family protein
+NZ_CP009978_1467165_T_C_0.0	PN96_RS21610/artP	</<				intergenic	intergenic				lysine/arginine/ornithine ABC transporter substrate-binding protein/arginine ABC transporter ATP-binding protein ArtP
+NZ_CP009978_1470722_C_T_0.0	PN96_RS21620/PN96_RS21630	</<				intergenic	intergenic				FAD-binding oxidoreductase/hypothetical protein
+NZ_CP009978_1473751_A_C_0.0	PN96_RS21635	<	L276R	CTA	CGA	missense	protein_coding	L	276	R	5'/3'-nucleotidase SurE
+NZ_CP009978_1482044_C_T_0.0	PN96_RS21675	<	A550A	GCG	GCA	synonymous	protein_coding	A	550	A	hypothetical protein
+NZ_CP009978_1486273_C_T_0.0	PN96_RS21685	<	A75T	GCC	ACC	missense	protein_coding	A	75	T	membrane dipeptidase
+NZ_CP009978_1486307_GATGAGATCGGCAT__-14.0	PN96_RS21685	<	I63Δ14	ATC	AAA	frameshift	protein_coding	I	63	Δ14	membrane dipeptidase
+NZ_CP009978_1494651_G_A_0.0	cyoA/PN96_RS21730	</<				intergenic	intergenic				ubiquinol oxidase subunit II/SDR family oxidoreductase
+NZ_CP009978_1495779_C_A_0.0	PN96_RS21730	<	A28A	GCG	GCT	synonymous	protein_coding	A	28	A	SDR family oxidoreductase
+NZ_CP009978_1504090_T_C_0.0	PN96_RS21770	>	L173S	TTG	TCG	missense	protein_coding	L	173	S	isovaleryl-CoA dehydrogenase
+NZ_CP009978_1515205_ATCACGACCACC__-12.0	PN96_RS21815	<	D463Δ12	GAT	AAG	aa_indel	protein_coding	D	463	Δ12	DEAD/DEAH box helicase
+NZ_CP009978_1516873___0.0	PN96_RS21815/fucO	</<	reversion			reversion	intergenic				DEAD/DEAH box helicase/lactaldehyde reductase
+NZ_CP009978_1516873_G_C_0.0	PN96_RS21815/fucO	</<				intergenic	intergenic				DEAD/DEAH box helicase/lactaldehyde reductase
+NZ_CP009978_1516873_GT_CC_0.0	PN96_RS21815/fucO	</<				intergenic	intergenic				DEAD/DEAH box helicase/lactaldehyde reductase
+NZ_CP009978_1523473_A_G_0.0	PN96_RS21840/mnhG	</<				intergenic	intergenic				DeoR/GlpR family DNA-binding transcription regulator/monovalent cation/H(+) antiporter subunit G
+NZ_CP009978_1525449_T_C_0.0	PN96_RS21860	<	I299V	ATC	GTC	missense	protein_coding	I	299	V	proton-conducting transporter membrane subunit
+NZ_CP009978_1525449___0.0	PN96_RS21860	<	reversion	ATC	TCC	reversion	protein_coding	I	299	I	proton-conducting transporter membrane subunit
+NZ_CP009978_1525449_TT_CC_0.0	PN96_RS21860	<	I299::0	ATC	GGT	aa_indel	protein_coding	I	299	::0	proton-conducting transporter membrane subunit
+NZ_CP009978_1525450___0.0	PN96_RS21860	<	reversion	AAA	AAA	reversion	protein_coding	K	298	K	proton-conducting transporter membrane subunit
+NZ_CP009978_1525450_T_C_0.0	PN96_RS21860	<	K298K	AAA	AAG	synonymous	protein_coding	K	298	K	proton-conducting transporter membrane subunit
+NZ_CP009978_1530835_G_A_0.0	PN96_RS21880/rnb	</>				intergenic	intergenic				universal stress protein/exoribonuclease II
+NZ_CP009978_1534657_ATAGA...TCCCT (119 bp)__-119.0	PN96_RS21895	>	δPN96_RS21900, ΔPN96_RS07185, δPN96_RS21895			large_deletion	protein_coding				phosphate ABC transporter substrate-binding protein
+NZ_CP009978_1535005_C_T_0.0	PN96_RS21900	<	A133T	GCC	ACC	missense	protein_coding	A	133	T	MaoC family dehydratase
+NZ_CP009978_1535471_AAACACTTTCGGGC__-14.0	PN96_RS21900/PN96_RS21905	</>				intergenic	intergenic				MaoC family dehydratase/tRNA-Ser
+NZ_CP009978_1538895_T×_T×_-1.0	PN96_RS21920	<	K293::0	AAA	AAC	aa_indel	protein_coding	K	293	::0	integrase domain-containing protein
+NZ_CP009978_1550514_C_A_0.0	zwf_2	<	T69T	ACG	ACT	synonymous	protein_coding	T	69	T	glucose-6-phosphate dehydrogenase
+NZ_CP009978_1557441_G_A_0.0	PN96_RS21990	>	A439A	GCG	GCA	synonymous	protein_coding	A	439	A	APC family permease
+NZ_CP009978_1559891_T_C_0.0	PN96_RS22005/PN96_RS22010	</>				intergenic	intergenic				DUF4440 domain-containing protein/SDR family NAD(P)-dependent oxidoreductase
+NZ_CP009978_1596682_T_C_0.0	PN96_RS24285	>				noncoding	pseudogene				incomplete%3B partial in the middle of a contig%3B missing N-terminus
+NZ_CP009978_1599864_A_C_0.0	PN96_RS22190	<	L338W	TTG	TGG	missense	protein_coding	L	338	W	TRAP transporter large permease
+NZ_CP009978_1600482_G_A_0.0	PN96_RS22190	<	S132L	TCA	TTA	missense	protein_coding	S	132	L	TRAP transporter large permease
+NZ_CP009978_1600962_A_G_0.0	PN96_RS22195	<	G140G	GGT	GGC	synonymous	protein_coding	G	140	G	TRAP transporter small permease
+NZ_CP009978_1601437_T_C_0.0	PN96_RS22200	<	E314G	GAG	GGG	missense	protein_coding	E	314	G	TRAP transporter substrate-binding protein
+NZ_CP009978_1602155_A_G_0.0	PN96_RS22200	<	F75L	TTT	CTT	missense	protein_coding	F	75	L	TRAP transporter substrate-binding protein
+NZ_CP009978_1607185__TCAAC_5.0	PN96_RS22220/PN96_RS22230	</<				intergenic	intergenic				LysR family transcriptional regulator/DUF2955 domain-containing protein
+NZ_CP009978_1607185_TCAAC__-5.0	PN96_RS22220/PN96_RS22230	</<				intergenic	intergenic				LysR family transcriptional regulator/DUF2955 domain-containing protein
+NZ_CP009978_1607190__TCAAC_5.0	PN96_RS22220/PN96_RS22230	</<				intergenic	intergenic				LysR family transcriptional regulator/DUF2955 domain-containing protein
+NZ_CP009978_1607194_C_T_0.0	PN96_RS22220/PN96_RS22230	</<				intergenic	intergenic				LysR family transcriptional regulator/DUF2955 domain-containing protein
+NZ_CP009978_1607199__ATCAA_5.0	PN96_RS22220/PN96_RS22230	</<				intergenic	intergenic				LysR family transcriptional regulator/DUF2955 domain-containing protein
+NZ_CP009978_1607214_CTCAG__-5.0	PN96_RS22220/PN96_RS22230	</<				intergenic	intergenic				LysR family transcriptional regulator/DUF2955 domain-containing protein
+NZ_CP009978_1619884_C_T_0.0	PN96_RS22285	>	A18A	GCC	GCT	synonymous	protein_coding	A	18	A	BamA/TamA family outer membrane protein
+NZ_CP009978_1620462_A_C_0.0	PN96_RS22285	>	E211A	GAA	GCA	missense	protein_coding	E	211	A	BamA/TamA family outer membrane protein
+NZ_CP009978_1620832_G_A_0.0	PN96_RS22285	>	V334V	GTG	GTA	synonymous	protein_coding	V	334	V	BamA/TamA family outer membrane protein
+NZ_CP009978_1620860_G_A_0.0	PN96_RS22285	>	E344K	GAG	AAG	missense	protein_coding	E	344	K	BamA/TamA family outer membrane protein
+NZ_CP009978_1624027_G_A_0.0	PN96_RS24290/PN96_RS22300	</<				intergenic	intergenic				GGDEF domain-containing protein/TSUP family transporter
+NZ_CP009978_1625268_G_A_0.0	pta_2	<	I250I	ATC	ATT	synonymous	protein_coding	I	250	I	phosphate acetyltransferase
+NZ_CP009978_1626093_A_G_0.0	pta_2/PN96_RS22310	</>				intergenic	intergenic				phosphate acetyltransferase/IclR family transcriptional regulator
+NZ_CP009978_1645447_G_T_0.0	dalD/PN96_RS22390	</>				intergenic	intergenic				D-arabinitol 4-dehydrogenase/sugar-binding transcriptional regulator
+NZ_CP009978_1654276_G_T_0.0	galK	<	R331R	CGC	CGA	synonymous	protein_coding	R	331	R	galactokinase
+NZ_CP009978_1657760_T_C_0.0	PN96_RS22440/PN96_RS22450	</<				intergenic	intergenic				UDP-glucose--hexose-1-phosphate uridylyltransferase/NAD(P)-dependent alcohol dehydrogenase
+NZ_CP009978_1665849_T_G_0.0	PN96_RS22475	<	K284T	AAA	ACA	missense	protein_coding	K	284	T	sarcosine oxidase subunit alpha
+NZ_CP009978_1666131_G_T_0.0	PN96_RS22475	<	A190E	GCA	GAA	missense	protein_coding	A	190	E	sarcosine oxidase subunit alpha
+NZ_CP009978_1670854_T_A_0.0	PN96_RS22495	<	T92S	ACG	TCG	missense	protein_coding	T	92	S	hybrid-cluster NAD(P)-dependent oxidoreductase
+NZ_CP009978_1680571_G_A_0.0	PN96_RS22535/PN96_RS22540	>/<				intergenic	intergenic				LysR family transcriptional regulator/DUF3012 domain-containing protein
+NZ_CP009978_1686201_G_A_0.0	PN96_RS22580/PN96_RS22585	>/<				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009978_1686437_G_A_0.0	PN96_RS22580/PN96_RS22585	>/<				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009978_1687053_C_T_0.0	PN96_RS22585	<	G986S	GGT	AGT	missense	protein_coding	G	986	S	hypothetical protein
+NZ_CP009978_1710927_G_A_0.0	PN96_RS22690	<	R165*	CGA	TGA	nonsense	protein_coding	R	165	*	GlxA family transcriptional regulator
+NZ_CP009978_1713875_G_A_0.0	PN96_RS22700	<	A320V	GCA	GTA	missense	protein_coding	A	320	V	iron-containing alcohol dehydrogenase
+NZ_CP009978_1714451_G_A_0.0	PN96_RS22700	<	A128V	GCG	GTG	missense	protein_coding	A	128	V	iron-containing alcohol dehydrogenase
+NZ_CP009978_1716775_T_C_0.0	PN96_RS22710	>	V75A	GTT	GCT	missense	protein_coding	V	75	A	MBL fold metallo-hydrolase
+NZ_CP009978_1726687_G_A_0.0	pcp	<	F141F	TTC	TTT	synonymous	protein_coding	F	141	F	pyroglutamyl-peptidase I
+NZ_CP009978_1734396_T_G_0.0	PN96_RS22795	>	C323W	TGT	TGG	missense	protein_coding	C	323	W	acetoacetate--CoA ligase
+NZ_CP009978_1736412_C_T_0.0	PN96_RS22805	>	I12I	ATC	ATT	synonymous	protein_coding	I	12	I	LysR family transcriptional regulator
+NZ_CP009978_1740071_C_T_0.0	elbB	>	T174I	ACC	ATC	missense	protein_coding	T	174	I	isoprenoid biosynthesis glyoxalase ElbB
+NZ_CP009978_1742083_A_G_0.0	PN96_RS22830	>	A86A	GCA	GCG	synonymous	protein_coding	A	86	A	PQQ-dependent sugar dehydrogenase
+NZ_CP009978_1753867_G_A_0.0	PN96_RS22890/PN96_RS22895	>/>				intergenic	intergenic				hypothetical protein/glutaredoxin
+NZ_CP009978_1759788_C_A_0.0	PN96_RS22935	>	L22L	CTC	CTA	synonymous	protein_coding	L	22	L	DUF2909 family protein
+NZ_CP009978_1761721_T_C_0.0	ctaD	<	H462R	CAC	CGC	missense	protein_coding	H	462	R	cytochrome c oxidase subunit I
+NZ_CP009978_1761917_C_T_0.0	ctaD	<	D397N	GAT	AAT	missense	protein_coding	D	397	N	cytochrome c oxidase subunit I
+NZ_CP009978_1777177_T_C_0.0	PN96_RS23015	<	D140G	GAC	GGC	missense	protein_coding	D	140	G	peptidoglycan DD-metalloendopeptidase family protein
+NZ_CP009978_1779836_G_A_0.0	PN96_RS23030	>	A186T	GCG	ACG	missense	protein_coding	A	186	T	YoaK family protein
+NZ_CP009978_1790217_A_G_0.0	PN96_RS23070/PN96_RS24325	</>				intergenic	intergenic				SgrR family transcriptional regulator/hypothetical protein
+NZ_CP009978_1797739_T_G_0.0	PN96_RS23105/PN96_RS23115	</>				intergenic	intergenic				hypothetical protein/hypothetical protein
+NZ_CP009978_1802154_G_T_0.0	PN96_RS23120	>	G50C	GGC	TGC	missense	protein_coding	G	50	C	TolC family protein
+NZ_CP009978_1806708_T_G_0.0	PN96_RS23130	>	I555M	ATT	ATG	missense	protein_coding	I	555	M	efflux RND transporter permease subunit
+NZ_CP009978_1807148_G_A_0.0	PN96_RS23130	>	G702D	GGC	GAC	missense	protein_coding	G	702	D	efflux RND transporter permease subunit
+NZ_CP009978_1817134_G_A_0.0	PN96_RS23175	>	W111*	TGG	TAG	nonsense	protein_coding	W	111	*	monovalent cation:proton antiporter-2 (CPA2) family protein
+NZ_CP009978_1818795_A_G_0.0	PN96_RS23175/PN96_RS23180	>/<				intergenic	intergenic				monovalent cation:proton antiporter-2 (CPA2) family protein/hypothetical protein
+NZ_CP009978_1819072_C_G_0.0	PN96_RS23180	<	V22L	GTA	CTA	missense	protein_coding	V	22	L	hypothetical protein
+NZ_CP009978_1819945_A_G_0.0	PN96_RS23185	>	T141A	ACA	GCA	missense	protein_coding	T	141	A	glycoside hydrolase family 3 protein
+NZ_CP009978_1834478_G__-1.0	PN96_RS23230|PN96_RS23235	>|>	*209Δ1|E4Δ1	TGA|GAA	TA|AAG	frameshift|frameshift	protein_coding|protein_coding	*|E	209|4	Δ1|Δ1	TRAP transporter small permease subunit|TRAP transporter large permease subunit
+NZ_CP009978_1834789_A_C_0.0	PN96_RS23235	>	S107S	TCA	TCC	synonymous	protein_coding	S	107	S	TRAP transporter large permease subunit
+NZ_CP009978_1836633_A_C_0.0	PN96_RS23245	<	I153S	ATC	AGC	missense	protein_coding	I	153	S	permease
+NZ_CP009978_1843337_T_C_0.0	alr_2/PN96_RS23275	</>				intergenic	intergenic				alanine racemase/D-amino-acid transaminase
+NZ_CP009978_1846313_C_T_0.0	PN96_RS23285	<	A116T	GCA	ACA	missense	protein_coding	A	116	T	dienelactone hydrolase family protein
+NZ_CP009978_1850004_ATCAG...TCCGG (459 bp)__-459.0	fdhA	>	ΔfdhA, δpflB			large_deletion	protein_coding				formaldehyde dehydrogenase%2C glutathione-independent
+NZ_CP009978_1856294_G_T_0.0	PN96_RS23330/ppiC	</<				intergenic	intergenic				YajD family HNH nuclease/peptidylprolyl isomerase PpiC
+NZ_CP009978_1858850_T_C_0.0	PN96_RS23350	<	V43V	GTA	GTG	synonymous	protein_coding	V	43	V	TetR family transcriptional regulator
+NZ_CP009978_1859098_A_C_0.0	PN96_RS23350/PN96_RS23355	</>				intergenic	intergenic				TetR family transcriptional regulator/DUF406 family protein
+NZ_CP009978_1867473_C_T_0.0	pyrC	>	A124V	GCA	GTA	missense	protein_coding	A	124	V	dihydroorotase
+NZ_CP009978_1870358_G_A_0.0	PN96_RS23410/PN96_RS23415	>/>				intergenic	intergenic				M14 family metallocarboxypeptidase/PolC-type DNA polymerase III
+NZ_CP009978_1885512_G_A_0.0	PN96_RS23470	>	W332*	TGG	TAG	nonsense	protein_coding	W	332	*	diguanylate cyclase
+NZ_CP009978_1888787_T_C_0.0	PN96_RS23485/PN96_RS23490	</>				intergenic	intergenic				NAD(P)/FAD-dependent oxidoreductase/AraC family transcriptional regulator
+NZ_CP009978_1904029_C__-1.0	PN96_RS23560	<	G174Δ1	GGT	GTT	frameshift	protein_coding	G	174	Δ1	DUF4105 domain-containing protein
+NZ_CP009978_1911072_G_T_0.0	PN96_RS23590	<	C40*	TGC	TGA	nonsense	protein_coding	C	40	*	hypothetical protein
+NZ_CP009978_1914309_G_A_0.0	PN96_RS23605/PN96_RS23610	</<				intergenic	intergenic				hypothetical protein/BCCT family transporter
